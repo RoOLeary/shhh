@@ -206,18 +206,31 @@ new class extends Component
             <flux:text>{{ __('Master weekly schedule') }} · Europe/Dublin</flux:text>
         </div>
 
-        <flux:button variant="primary" icon="plus"
+        
+        <div class="flex flex-wrap items-center gap-2">
+
+            @if(auth()->check())
+                <flux:modal.trigger name="schedule-api-inspector" class="rnal-sheet-640">
+                    <flux:button icon="code-bracket">
+                        {{ __('API Inspector') }}
+                    </flux:button>
+                </flux:modal.trigger>
+            @endif
+
+            <flux:button variant="primary" icon="plus"
             wire:click="newSlot">
             {{ __('Add broadcast slot') }}
         </flux:button>
+
+        </div>
+
     </div>
 
     <flux:modal
         name="broadcast-editor"
         variant="flyout"
         position="right"
-        wire:model.self="editing"
-        class="w-full sm:max-w-lg">
+        wire:model.self="editing" class="rnal-sheet-480">
 
         <div class="space-y-5">
             <flux:heading size="lg">
@@ -292,6 +305,139 @@ new class extends Component
             </div>
         </div>
     </flux:modal>
+
+    @if(auth()->check())
+
+        <flux:modal name="schedule-api-inspector"
+            variant="flyout"
+            position="right"
+            data-rnal-sheet
+            class="w-full sm:max-w-2xl">
+
+            <div class="space-y-5"
+                x-data="{
+                    endpoint: '/api/v1/schedule',
+                    output: '',
+                    status: '',
+                    duration: '',
+                    loading: false,
+                    copied: false,
+
+                    async inspect() {
+                        this.loading = true;
+                        this.output = '';
+                        this.status = '';
+                        this.duration = '';
+                        const start = performance.now();
+
+                        try {
+                            const response = await fetch(this.endpoint, {
+                                headers: { Accept: 'application/json' }
+                            });
+
+                            this.status = response.status;
+                            const body = await response.text();
+
+                            try {
+                                this.output = JSON.stringify(JSON.parse(body), null, 2);
+                            } catch {
+                                this.output = body;
+                            }
+                        } catch (error) {
+                            this.status = 'Error';
+                            this.output = error.message;
+                        } finally {
+                            this.duration = Math.round(performance.now() - start) + ' ms';
+                            this.loading = false;
+                        }
+                    },
+
+                    async copy() {
+                        await navigator.clipboard.writeText(this.output);
+                        this.copied = true;
+                        setTimeout(() => this.copied = false, 1500);
+                    }
+                }"
+                x-on:open.window="
+                    if ($event.target === $el.closest('dialog')) inspect()
+                ">
+
+                <div>
+                    <flux:heading size="xl">
+                        {{ __('API Inspector') }}
+                    </flux:heading>
+
+                    <flux:subheading>
+                        {{ __('Inspect the public broadcasting API.') }}
+                    </flux:subheading>
+                </div>
+
+                <flux:separator />
+
+                <flux:select x-model="endpoint"
+                    :label="__('Endpoint')">
+
+                    <flux:select.option value="/api/v1/schedule">
+                        GET /api/v1/schedule
+                    </flux:select.option>
+
+                    <flux:select.option value="/api/v1/schedule/today">
+                        GET /api/v1/schedule/today
+                    </flux:select.option>
+
+                    <flux:select.option value="/api/v1/schedule/week">
+                        GET /api/v1/schedule/week
+                    </flux:select.option>
+
+                    <flux:select.option value="/api/v1/broadcasts/now">
+                        GET /api/v1/broadcasts/now
+                    </flux:select.option>
+
+                </flux:select>
+
+                <div class="flex items-center gap-2">
+                    <flux:button variant="primary"
+                        icon="play"
+                        x-on:click="inspect()"
+                        x-bind:disabled="loading">
+                        {{ __('Send request') }}
+                    </flux:button>
+
+                    <flux:button icon="clipboard"
+                        x-on:click="copy()"
+                        x-bind:disabled="!output">
+                        <span x-show="!copied">{{ __('Copy JSON') }}</span>
+                        <span x-show="copied">{{ __('Copied') }}</span>
+                    </flux:button>
+                </div>
+
+                <div class="flex items-center gap-3 text-xs">
+                    <span class="rounded-md bg-zinc-100 px-2 py-1
+                        font-semibold dark:bg-zinc-800"
+                        x-text="status ? 'HTTP ' + status : 'GET'">
+                    </span>
+
+                    <span class="text-zinc-500" x-text="duration"></span>
+
+                    <span class="text-zinc-500" x-show="loading">
+                        {{ __('Loading...') }}
+                    </span>
+                </div>
+
+                <div class="rounded-lg border border-zinc-800 bg-zinc-950 p-4">
+                    <pre class="max-h-[65vh] overflow-auto whitespace-pre-wrap
+                        break-all font-mono text-xs leading-relaxed
+                        text-emerald-400"
+                        x-text="output || '// JSON response'"></pre>
+                </div>
+
+            </div>
+
+        </flux:modal>
+
+    @endif
+
+
 
     <flux:card class="space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">

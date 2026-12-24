@@ -20,10 +20,12 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('schedule', 'pages.schedule')->name('schedule');
     Route::livewire('shows', 'pages.shows')->name('shows');
     Route::livewire('presenters', 'pages.presenters')->name('presenters');
+    Route::livewire('presenters/create', 'pages.presenter-form')->name('presenters.create');
     Route::livewire('podcasts', 'pages.podcasts')->name('podcasts');
     Route::livewire('news', 'pages.news')->name('news');
     Route::livewire('media', 'pages.media')->name('media');
     Route::livewire('users', 'pages.users')->name('users');
+    Route::livewire('users/create', 'pages.user-form')->name('users.create');
 });
 
 require __DIR__.'/settings.php';
