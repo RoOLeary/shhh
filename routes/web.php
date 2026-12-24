@@ -6,6 +6,24 @@ Route::view('/', 'welcome')->name('home');
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
+    Route::livewire('shows/create', 'pages.programme-form')->name('shows.create');
+    Route::livewire('shows/{programme}/edit', 'pages.programme-form')->name('shows.edit');
+    Route::livewire('analytics', 'pages.analytics')->name('analytics');
+    Route::livewire('news/create', 'pages.post-form')->name('news.create');
+    Route::livewire('pages/create', 'pages.page-form')->name('pages.create');
+    Route::livewire('news-tags', 'pages.news-tags')->name('news-tags');
+    Route::livewire('news-categories', 'pages.news-categories')->name('news-categories');
+    Route::livewire('programme-categories', 'pages.programme-categories')->name('programme-categories');
+    Route::livewire('admin', 'pages.admin')->name('admin');
+    Route::livewire('pages', 'pages.pages')->name('pages');
+
+    Route::livewire('schedule', 'pages.schedule')->name('schedule');
+    Route::livewire('shows', 'pages.shows')->name('shows');
+    Route::livewire('presenters', 'pages.presenters')->name('presenters');
+    Route::livewire('podcasts', 'pages.podcasts')->name('podcasts');
+    Route::livewire('news', 'pages.news')->name('news');
+    Route::livewire('media', 'pages.media')->name('media');
+    Route::livewire('users', 'pages.users')->name('users');
 });
 
 require __DIR__.'/settings.php';

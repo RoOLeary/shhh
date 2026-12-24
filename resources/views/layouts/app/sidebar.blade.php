@@ -4,30 +4,102 @@
         @include('partials.head')
     </head>
     <body class="min-h-screen bg-white dark:bg-zinc-800">
-        <flux:sidebar sticky collapsible="mobile" class="border-e border-zinc-200 bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900">
+        <flux:sidebar sticky collapsible class="dark border-e border-zinc-800 bg-black dark:border-zinc-800 dark:bg-black">
             <flux:sidebar.header>
                 <x-app-logo :sidebar="true" href="{{ route('dashboard') }}" wire:navigate />
-                <flux:sidebar.collapse class="lg:hidden" />
+                <flux:sidebar.collapse />
             </flux:sidebar.header>
 
-            <flux:sidebar.nav>
-                <flux:sidebar.group :heading="__('Platform')" class="grid">
+            <flux:sidebar.nav class="gap-5">
+                <div class="flex flex-col gap-1.5">
+                    <div class="px-3 py-2 text-sm font-medium text-zinc-400 in-data-flux-sidebar-collapsed-desktop:hidden">
+                        {{ __('Platform') }}
+                    </div>
                     <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
-                </flux:sidebar.group>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                    <div class="px-3 py-2 text-sm font-medium text-zinc-400 in-data-flux-sidebar-collapsed-desktop:hidden">
+                        {{ __('Broadcasting') }}
+                    </div>
+                    <flux:sidebar.item icon="calendar-days" :href="route('schedule')" :current="request()->routeIs('schedule')" wire:navigate>
+                        {{ __('Programme schedule') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="signal" :href="route('shows')" :current="request()->routeIs('shows', 'shows.*', 'programme-categories')" wire:navigate>
+                        {{ __('Shows') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="microphone" :href="route('presenters')" :current="request()->routeIs('presenters')" wire:navigate>
+                        {{ __('Presenters') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="musical-note" :href="route('podcasts')" :current="request()->routeIs('podcasts')" wire:navigate>
+                        {{ __('Podcasts') }}
+                    </flux:sidebar.item>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                    <div class="px-3 py-2 text-sm font-medium text-zinc-400 in-data-flux-sidebar-collapsed-desktop:hidden">
+                        {{ __('Content') }}
+                    </div>
+                    <flux:sidebar.item icon="document-text" :href="route('pages')" :current="request()->routeIs('pages', 'pages.*')" wire:navigate>
+                        {{ __('Pages') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="newspaper" :href="route('news')" :current="request()->routeIs('news', 'news.*', 'news-categories', 'news-tags')" wire:navigate>
+                        {{ __('News & announcements') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="photo" :href="route('media')" :current="request()->routeIs('media')" wire:navigate>
+                        {{ __('Media library') }}
+                    </flux:sidebar.item>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                    <div class="px-3 py-2 text-sm font-medium text-zinc-400 in-data-flux-sidebar-collapsed-desktop:hidden">
+                        {{ __('Administration') }}
+                    </div>
+                    
+                    <flux:sidebar.item icon="chart-bar"
+                        :href="route('analytics')"
+                        :current="request()->routeIs('analytics')"
+                        wire:navigate>
+                        {{ __('Analytics') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="cog-6-tooth" :href="route('admin')" :current="request()->routeIs('admin')" wire:navigate>
+                        {{ __('Settings') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="users" :href="route('users')" :current="request()->routeIs('users')" wire:navigate>
+                        {{ __('Users') }}
+                    </flux:sidebar.item>
+                </div>
             </flux:sidebar.nav>
 
             <flux:spacer />
 
             <flux:sidebar.nav>
-                <flux:sidebar.item icon="folder-git-2" href="https://github.com/laravel/livewire-starter-kit" target="_blank">
-                    {{ __('Repository') }}
-                </flux:sidebar.item>
+                <flux:dropdown position="top" align="start">
+                    <flux:sidebar.item icon="globe-alt">
+                        {{ config('localisation.supported')[app()->getLocale()] ?? 'Gaeilge' }}
+                    </flux:sidebar.item>
 
-                <flux:sidebar.item icon="book-open-text" href="https://laravel.com/docs/starter-kits#livewire" target="_blank">
-                    {{ __('Documentation') }}
-                </flux:sidebar.item>
+                    <flux:menu>
+                        @foreach(config('localisation.supported') as $locale => $label)
+                            <form method="POST" action="{{ route('language.update') }}">
+                                @csrf
+                                <input type="hidden" name="locale" value="{{ $locale }}">
+
+                                <flux:menu.item
+                                    as="button"
+                                    type="submit"
+                                    :icon="app()->getLocale() === $locale ? 'check' : 'globe-alt'"
+                                    class="w-full"
+                                >
+                                    {{ $label }}
+                                </flux:menu.item>
+                            </form>
+                        @endforeach
+                    </flux:menu>
+                </flux:dropdown>
             </flux:sidebar.nav>
 
             <x-desktop-user-menu class="hidden lg:block" :name="auth()->user()->name" />
