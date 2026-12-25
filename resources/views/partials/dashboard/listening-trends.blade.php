@@ -35,8 +35,8 @@
 
         <defs>
             <linearGradient id="listener-fill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stop-color="#10b981" stop-opacity=".2"/>
-                <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#52a319" stop-opacity=".2"/>
+                <stop offset="100%" stop-color="#52a319" stop-opacity="0"/>
             </linearGradient>
         </defs>
 
@@ -62,13 +62,13 @@
         <path
             d="M42 165 L106 172 L170 176 L234 178 L298 174 L362 160 L426 128 L490 90 L554 29 L618 44"
             fill="none"
-            stroke="#10b981"
+            stroke="#52a319"
             stroke-width="2.5"
             stroke-linejoin="round"
             stroke-linecap="round"
         />
 
-        <circle cx="618" cy="44" r="4" fill="#10b981"/>
+        <circle cx="618" cy="44" r="4" fill="#52a319"/>
 
         <g class="fill-zinc-500" font-size="10">
             <text x="42" y="211">00:00</text>

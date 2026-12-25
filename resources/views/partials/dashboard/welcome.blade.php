@@ -62,13 +62,57 @@
                     hourCycle: 'h23'
                 }).format(now);
 
-                this.date = new Intl.DateTimeFormat(locale, {
-                    timeZone: timezone,
-                    weekday: 'long',
-                    day: 'numeric',
-                    month: 'long',
-                    year: 'numeric'
-                }).format(now);
+                if (this.locale === 'ga') {
+                    const weekdays = {
+                        Sunday: 'Dé Domhnaigh',
+                        Monday: 'Dé Luain',
+                        Tuesday: 'Dé Máirt',
+                        Wednesday: 'Dé Céadaoin',
+                        Thursday: 'Déardaoin',
+                        Friday: 'Dé hAoine',
+                        Saturday: 'Dé Sathairn'
+                    };
+
+                    const months = [
+                        'Eanáir',
+                        'Feabhra',
+                        'Márta',
+                        'Aibreán',
+                        'Bealtaine',
+                        'Meitheamh',
+                        'Iúil',
+                        'Lúnasa',
+                        'Meán Fómhair',
+                        'Deireadh Fómhair',
+                        'Samhain',
+                        'Nollaig'
+                    ];
+
+                    const parts = Object.fromEntries(
+                        new Intl.DateTimeFormat('en-GB', {
+                            timeZone: timezone,
+                            weekday: 'long',
+                            day: 'numeric',
+                            month: 'numeric',
+                            year: 'numeric'
+                        }).formatToParts(now).map(
+                            part => [part.type, part.value]
+                        )
+                    );
+
+                    this.date = weekdays[parts.weekday]
+                        + ', ' + parts.day
+                        + ' ' + months[Number(parts.month) - 1]
+                        + ' ' + parts.year;
+                } else {
+                    this.date = new Intl.DateTimeFormat('en-IE', {
+                        timeZone: timezone,
+                        weekday: 'long',
+                        day: 'numeric',
+                        month: 'long',
+                        year: 'numeric'
+                    }).format(now);
+                }
             },
             init() {
                 this.update();
@@ -80,7 +124,7 @@
         }"
     >
         <div class="space-y-2">
-            <flux:heading size="xl" style="color: #52a319;">
+            <flux:heading size="xl" style="color: var(--color-rnal);">
                 <span x-text="greeting"></span>,
                 {{ $firstName }}!
             </flux:heading>

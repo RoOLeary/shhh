@@ -51,7 +51,7 @@ new class extends Component
                     {{ $value }}
                 </div>
 
-                <div class="flex items-center gap-1 text-sm text-emerald-600 dark:text-emerald-400">
+                <div class="flex items-center gap-1 text-sm text-rnal-dark dark:text-rnal">
                     <flux:icon.arrow-trending-up class="size-4" />
                     {{ $change }}
                 </div>

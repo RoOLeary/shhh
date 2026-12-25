@@ -74,7 +74,7 @@ new class extends Component
                 <div class="h-1.5 overflow-hidden rounded-full
                     bg-zinc-200 dark:bg-zinc-700">
 
-                    <div class="h-full rounded-full bg-emerald-500"
+                    <div class="h-full rounded-full bg-rnal"
                         style="width: {{ $progress }}%">
                     </div>
                 </div>

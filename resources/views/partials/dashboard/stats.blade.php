@@ -32,7 +32,7 @@
             </div>
 
             <div class="flex items-center gap-2 text-xs">
-                <span class="font-medium text-emerald-600 dark:text-emerald-400">
+                <span class="font-medium text-rnal-dark dark:text-rnal">
                     {{ $change }}
                 </span>
 

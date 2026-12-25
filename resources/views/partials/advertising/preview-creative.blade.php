@@ -6,7 +6,7 @@
     <div
         x-bind:style="'aspect-ratio: ' + placements[placement].ratio"
         class="relative flex w-full items-center justify-center
-            overflow-hidden rounded-lg bg-lime-100 text-lime-950">
+            overflow-hidden rounded-lg bg-rnal/15 text-rnal-dark">
 
         <template x-if="preview">
             <img :src="preview"

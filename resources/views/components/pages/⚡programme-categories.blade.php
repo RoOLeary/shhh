@@ -175,7 +175,7 @@ new class extends Component
     <flux:separator />
 
     @if(session('category_saved'))
-        <div class="rounded-lg bg-emerald-500/10 p-3 text-sm text-emerald-600 dark:text-emerald-400">
+        <div class="rounded-lg bg-rnal/10 p-3 text-sm text-rnal-dark dark:text-rnal">
             {{ session('category_saved') }}
         </div>
     @endif

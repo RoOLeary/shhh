@@ -41,7 +41,7 @@
                 </div>
 
                 <div class="min-w-0 flex-1">
-                    <div class="truncate text-sm font-medium hover:text-[#52a319]">
+                    <div class="truncate text-sm font-medium hover:text-rnal">
                         {{ $broadcast['programme']->title }}
                     </div>
 
@@ -57,7 +57,7 @@
 
                 <span @class([
                     'size-2 shrink-0 rounded-full',
-                    'bg-emerald-500' => $type === 'live',
+                    'bg-rnal' => $type === 'live',
                     'bg-violet-500' => $type === 'recorded',
                     'bg-amber-500' => $type === 'repeat',
                     'bg-zinc-500' => !in_array($type, ['live', 'recorded', 'repeat']),

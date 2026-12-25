@@ -45,7 +45,7 @@
                 <a
                     href="{{ route('shows.edit', $current['programme_id']) }}"
                     wire:navigate
-                    class="mt-1 block text-2xl font-semibold hover:text-[#52a319]">
+                    class="mt-1 block text-2xl font-semibold hover:text-rnal">
                     {{ $current['programme']->title }}
                 </a>
 

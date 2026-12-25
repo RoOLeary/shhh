@@ -127,7 +127,7 @@ new class extends Component
         </div>
 
         @if(session('ticker_saved'))
-            <flux:text class="text-green-600 dark:text-green-400">
+            <flux:text class="text-rnal-dark dark:text-rnal">
                 {{ session('ticker_saved') }}
             </flux:text>
         @endif

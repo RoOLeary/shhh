@@ -233,8 +233,8 @@ new class extends Component
     </div>
 
     @if(session('programme_saved'))
-        <div class="rounded-lg border border-green-300 bg-green-50
-            p-3 text-sm text-green-800 dark:bg-green-950 dark:text-green-200">
+        <div class="rounded-lg border border-rnal bg-rnal/5
+            p-3 text-sm text-rnal-dark dark:bg-rnal/10 dark:text-rnal-hover">
             {{ session('programme_saved') }}
         </div>
     @endif

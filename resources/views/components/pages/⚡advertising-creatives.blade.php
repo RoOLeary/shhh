@@ -68,10 +68,10 @@ new class extends Component {};
     <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
 
         @foreach([
-            ['Foras na Gaeilge', 'Bí linn.', 'mobile', '1080 × 360', 'bg-lime-100 text-lime-950'],
+            ['Foras na Gaeilge', 'Bí linn.', 'mobile', '1080 × 360', 'bg-rnal/15 text-rnal-dark'],
             ['Gael Linn', 'Gaeilge gach lá.', 'mobile', '1080 × 1080', 'bg-blue-100 text-blue-950'],
             ['Oireachtas', 'Ceol agus cultúr.', 'web', '1440 × 360', 'bg-orange-100 text-orange-950'],
-            ['Foras na Gaeilge', 'Ár dteanga.', 'web', '300 × 250', 'bg-emerald-100 text-emerald-950'],
+            ['Foras na Gaeilge', 'Ár dteanga.', 'web', '300 × 250', 'bg-rnal/15 text-rnal-dark'],
             ['Gael Linn', 'Labhair Gaeilge.', 'web', '728 × 90', 'bg-violet-100 text-violet-950'],
             ['Oireachtas', 'Bí páirteach.', 'mobile', '1080 × 270', 'bg-rose-100 text-rose-950'],
         ] as [$advertiser, $headline, $type, $dimensions, $colour])

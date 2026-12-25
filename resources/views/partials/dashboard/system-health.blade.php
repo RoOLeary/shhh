@@ -20,9 +20,9 @@
             <span class="text-sm">{{ __($service) }}</span>
 
             <div class="flex items-center gap-2">
-                <span class="size-2 rounded-full bg-emerald-500"></span>
+                <span class="size-2 rounded-full bg-rnal"></span>
 
-                <span class="text-xs text-emerald-600 dark:text-emerald-400">
+                <span class="text-xs text-rnal-dark dark:text-rnal">
                     {{ __('Operational') }}
                 </span>
             </div>

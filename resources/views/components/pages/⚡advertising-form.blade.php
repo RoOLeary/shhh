@@ -179,7 +179,7 @@ new class extends Component
 
             <div class="flex h-48 items-end gap-2">
                 @foreach([22,35,29,48,42,63,52,75,60,82,72,95,84,100] as $height)
-                    <div class="flex-1 rounded-t bg-emerald-500/60"
+                    <div class="flex-1 rounded-t bg-rnal/60"
                         style="height: {{ $height }}%"></div>
                 @endforeach
             </div>

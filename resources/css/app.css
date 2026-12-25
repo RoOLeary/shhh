@@ -23,16 +23,21 @@
     --color-zinc-900: #171717;
     --color-zinc-950: #0a0a0a;
 
-    --color-accent: var(--color-neutral-800);
-    --color-accent-content: var(--color-neutral-800);
-    --color-accent-foreground: var(--color-white);
+    /* Raidió na Life brand */
+    --color-rnal: #52a319;
+    --color-rnal-hover: #65b82b;
+    --color-rnal-dark: #3b7a12;
+
+    --color-accent: var(--color-rnal);
+    --color-accent-content: var(--color-rnal-dark);
+    --color-accent-foreground: var(--color-black);
 }
 
 @layer theme {
     .dark {
-        --color-accent: var(--color-white);
-        --color-accent-content: var(--color-white);
-        --color-accent-foreground: var(--color-neutral-800);
+        --color-accent: var(--color-rnal);
+        --color-accent-content: var(--color-rnal);
+        --color-accent-foreground: var(--color-black);
     }
 }
 
@@ -192,4 +197,23 @@ dialog.rnal-sheet-480 {
 dialog.rnal-sheet-640 {
     width: min(100%, 640px) !important;
     max-width: 640px !important;
+}
+
+
+/* Raidió na Life — active sidebar navigation */
+
+[data-flux-sidebar] [data-flux-sidebar-item][data-current],
+[data-flux-sidebar] [aria-current="page"] {
+    background-color: rgb(82 163 25 / 0.12) !important;
+    color: var(--color-rnal) !important;
+}
+
+[data-flux-sidebar] [data-flux-sidebar-item][data-current] svg,
+[data-flux-sidebar] [aria-current="page"] svg {
+    color: var(--color-rnal) !important;
+}
+
+[data-flux-sidebar] [data-flux-sidebar-item][data-current]:hover,
+[data-flux-sidebar] [aria-current="page"]:hover {
+    background-color: rgb(82 163 25 / 0.18) !important;
 }

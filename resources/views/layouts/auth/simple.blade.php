@@ -3,19 +3,60 @@
     <head>
         @include('partials.head')
     </head>
-    <body class="min-h-screen bg-white antialiased dark:bg-linear-to-b dark:from-neutral-950 dark:to-neutral-900">
-        <div class="bg-background flex min-h-svh flex-col items-center justify-center gap-6 p-6 md:p-10">
-            <div class="flex w-full max-w-sm flex-col gap-2">
-                <a href="{{ route('home') }}" class="flex flex-col items-center gap-2 font-medium" wire:navigate>
-                    <span class="flex h-9 w-9 mb-1 items-center justify-center rounded-md">
-                        <x-app-logo-icon class="size-9 fill-current text-black dark:text-white" />
-                    </span>
-                    <span class="sr-only">{{ config('app.name', 'Laravel') }}</span>
-                </a>
-                <div class="flex flex-col gap-6">
-                    {{ $slot }}
+
+    <body class="min-h-dvh bg-black text-white antialiased">
+
+        <div class="flex min-h-dvh flex-col">
+
+            <main class="flex flex-1 items-center justify-center px-6 py-12">
+
+                <div class="flex w-full max-w-sm flex-col">
+
+                    <a href="{{ route('home') }}"
+                        class="mb-8 flex justify-center"
+                        wire:navigate>
+
+                        <img
+                            src="{{ asset('loginscreen.png') }}"
+                            alt="Raidió na Life"
+                            class="h-auto w-full max-w-[280px] object-contain"
+                        />
+
+                    </a>
+
+                    <div class="mb-8 text-center">
+                        <p class="text-xs font-medium uppercase tracking-[0.2em] text-zinc-400">
+                            {{ __('Management platform') }}
+                        </p>
+
+                        <div class="mx-auto mt-5 h-px w-12 bg-rnal"></div>
+                    </div>
+
+                    <div class="flex flex-col gap-6">
+                        {{ $slot }}
+                    </div>
+
                 </div>
-            </div>
+
+            </main>
+
+            <footer class="space-y-2 px-6 py-8 text-center text-xs text-zinc-500">
+
+                <p>
+                    &copy; {{ now()->year }} Raidió na Life.
+                    {{ __('All rights reserved.') }}
+                </p>
+
+                <p>
+                    {{ __('Designed and developed by') }}
+                    <a href="https://busylittlepixels.com"
+                        class="text-zinc-400 transition-colors hover:text-white">
+                        Busylittlepixels.
+                    </a>
+                </p>
+
+            </footer>
+
         </div>
 
         @persist('toast')
@@ -25,5 +66,6 @@
         @endpersist
 
         @fluxScripts
+
     </body>
 </html>

@@ -428,7 +428,7 @@ new class extends Component
                 <div class="rounded-lg border border-zinc-800 bg-zinc-950 p-4">
                     <pre class="max-h-[65vh] overflow-auto whitespace-pre-wrap
                         break-all font-mono text-xs leading-relaxed
-                        text-emerald-400"
+                        text-rnal"
                         x-text="output || '// JSON response'"></pre>
                 </div>
 
@@ -665,7 +665,7 @@ new class extends Component
                                         @js(substr($slot->starts_at, 0, 5)),
                                         @js(substr($slot->ends_at, 0, 5))
                                     ) && @js($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
-                                        ? 'ring-2 ring-inset ring-emerald-500'
+                                        ? 'ring-2 ring-inset ring-rnal'
                                         : ''"
                                     class="absolute inset-x-1 overflow-hidden rounded-md
                                         border-l-4 p-2 text-left text-xs hover:brightness-95
@@ -685,9 +685,9 @@ new class extends Component
                                             )"
                                             class="mt-1 flex items-center gap-1
                                                 text-[10px] font-bold uppercase
-                                                text-emerald-700 dark:text-emerald-400">
+                                                text-rnal-dark dark:text-rnal">
                                             <span class="size-1.5 shrink-0 animate-pulse
-                                                rounded-full bg-emerald-500
+                                                rounded-full bg-rnal
                                                 motion-reduce:animate-none"></span>
                                             {{ __('On air') }}
                                         </div>
@@ -754,7 +754,7 @@ new class extends Component
                                 @js(substr($slot->starts_at, 0, 5)),
                                 @js(substr($slot->ends_at, 0, 5))
                             ) && @js($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
-                                ? 'ring-2 ring-inset ring-emerald-500'
+                                ? 'ring-2 ring-inset ring-rnal'
                                 : ''"
                             class="flex w-full items-center gap-4 rounded-lg
                                 p-3 text-left hover:bg-zinc-100 dark:hover:bg-zinc-800">
@@ -778,10 +778,10 @@ new class extends Component
                                         @js(substr($slot->ends_at, 0, 5))
                                     )"
                                     class="flex items-center gap-1.5 text-xs
-                                        font-semibold text-emerald-600
-                                        dark:text-emerald-400">
+                                        font-semibold text-rnal-dark
+                                        dark:text-rnal">
                                     <span class="size-2 animate-pulse rounded-full
-                                        bg-emerald-500 motion-reduce:animate-none"></span>
+                                        bg-rnal motion-reduce:animate-none"></span>
                                     {{ __('On air') }}
                                 </span>
                             @endif
