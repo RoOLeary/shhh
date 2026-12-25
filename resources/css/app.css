@@ -65,58 +65,68 @@ select:focus[data-flux-control] {
     @apply size-4;
 } */
 
-/* Smooth navigation transitions */
+/* Raidió na Life — navigation transitions */
 
-@view-transition {
-    navigation: auto;
+[data-flux-sidebar] {
+    view-transition-name: rnal-sidebar;
 }
 
-::view-transition-old(root) {
-    animation: 120ms ease-in both rnal-page-out;
+[data-flux-main] {
+    view-transition-name: rnal-content;
 }
 
-::view-transition-new(root) {
-    animation: 220ms ease-out both rnal-page-in;
+[data-flux-sidebar] a {
+    transition:
+        background-color 150ms ease,
+        color 150ms ease;
+}
+
+/* Keep the application shell stationary */
+
+::view-transition-old(root),
+::view-transition-new(root),
+::view-transition-old(rnal-sidebar),
+::view-transition-new(rnal-sidebar) {
+    animation: none;
+}
+
+::view-transition-old(rnal-sidebar) {
+    opacity: 0;
+}
+
+::view-transition-group(rnal-sidebar),
+::view-transition-group(rnal-content) {
+    animation: none;
+}
+
+/* Content-only crossfade */
+
+::view-transition-old(rnal-content) {
+    animation: rnal-page-out 100ms ease-out both;
+}
+
+::view-transition-new(rnal-content) {
+    animation: rnal-page-in 180ms ease-out both;
 }
 
 @keyframes rnal-page-out {
-    from {
-        opacity: 1;
-    }
-    to {
-        opacity: 0;
-    }
+    from { opacity: 1; }
+    to { opacity: 0; }
 }
 
 @keyframes rnal-page-in {
-    from {
-        opacity: 0;
-        transform: translateY(5px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    ::view-transition-old(root),
-    ::view-transition-new(root) {
-        animation: none !important;
-    }
-}
-
-@keyframes rnal-content-enter {
     from { opacity: 0; }
     to { opacity: 1; }
 }
 
-[data-rnal-enter] {
-    animation: rnal-content-enter 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
 @media (prefers-reduced-motion: reduce) {
-    [data-rnal-enter] {
+    [data-flux-sidebar] a {
+        transition: none;
+    }
+
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
         animation: none !important;
     }
 }

@@ -24,3 +24,5 @@
     \Illuminate\Support\Facades\Route::get('schedule/date', [$controller, 'date']);
     \Illuminate\Support\Facades\Route::get('broadcasts/now', [$controller, 'now']);
 });
+
+Route::get('/v1/ticker', \App\Http\Controllers\Api\V1\TickerController::class);

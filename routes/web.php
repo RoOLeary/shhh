@@ -24,6 +24,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('podcasts', 'pages.podcasts')->name('podcasts');
     Route::livewire('news', 'pages.news')->name('news');
     Route::livewire('media', 'pages.media')->name('media');
+    Route::livewire('advertising', 'pages.advertising')->name('advertising');
+    Route::livewire('advertising/create', 'pages.advertising-form')->name('advertising.create');
+    Route::livewire('advertising/placements', 'pages.advertising-placements')->name('advertising.placements');
+    Route::livewire('advertising/creatives', 'pages.advertising-creatives')->name('advertising.creatives');
+
     Route::livewire('users', 'pages.users')->name('users');
     Route::livewire('users/create', 'pages.user-form')->name('users.create');
 });

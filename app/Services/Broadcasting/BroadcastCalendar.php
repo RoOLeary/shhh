@@ -115,6 +115,10 @@ class BroadcastCalendar
             'next' => $broadcasts->first(fn ($broadcast) =>
                 CarbonImmutable::parse($broadcast['starts_at'])->gt($now)
             ),
+            'upcoming' => $broadcasts->filter(fn ($broadcast) =>
+                CarbonImmutable::parse($broadcast['starts_at'])->gt($now)
+            )->take(4)->values(),
+
         ];
     }
 }

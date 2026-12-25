@@ -1,13 +1,69 @@
+// Raidió na Life — coordinated navigation transitions
 
-// Raidió na Life — navigation transitions
-document.addEventListener('livewire:navigated', () => {
-    const main = document.querySelector('[data-flux-main], main');
+let resumingNavigation = false;
+let navigationPending = false;
 
-    if (!main) return;
+document.addEventListener('livewire:navigate', (event) => {
+    if (resumingNavigation) return;
 
-    main.removeAttribute('data-rnal-enter');
+    if (
+        !document.startViewTransition ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+        event.detail.history
+    ) {
+        return;
+    }
 
-    requestAnimationFrame(() => {
-        main.setAttribute('data-rnal-enter', '');
+    if (navigationPending) {
+        event.preventDefault();
+        return;
+    }
+
+    event.preventDefault();
+
+    const url = event.detail.url.href;
+
+    navigationPending = true;
+
+    const transition = document.startViewTransition(() => {
+        return new Promise((resolve) => {
+            let timeout;
+
+            const finish = () => {
+                clearTimeout(timeout);
+
+                document.removeEventListener(
+                    'livewire:navigated',
+                    finish
+                );
+
+                resolve();
+            };
+
+            document.addEventListener(
+                'livewire:navigated',
+                finish,
+                { once: true }
+            );
+
+            timeout = setTimeout(finish, 1500);
+
+            resumingNavigation = true;
+
+            try {
+                window.Livewire.navigate(url);
+            } catch (error) {
+                finish();
+                throw error;
+            } finally {
+                resumingNavigation = false;
+            }
+        });
     });
+
+    transition.finished
+        .catch(() => {})
+        .finally(() => {
+            navigationPending = false;
+        });
 });

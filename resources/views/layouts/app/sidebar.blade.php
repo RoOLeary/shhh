@@ -52,6 +52,13 @@
                     <flux:sidebar.item icon="photo" :href="route('media')" :current="request()->routeIs('media')" wire:navigate>
                         {{ __('Media library') }}
                     </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="megaphone"
+                        :href="route('advertising')"
+                        :current="request()->routeIs('advertising', 'advertising.*')"
+                        wire:navigate>
+                        {{ __('Advertising') }}
+                    </flux:sidebar.item>
                 </div>
 
                 <div class="flex flex-col gap-1.5">

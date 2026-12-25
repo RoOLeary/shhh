@@ -1,6 +1,7 @@
 <?php
 
 use App\Models\Programme;
+use App\Models\ProgrammeCategory;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
@@ -9,6 +10,8 @@ use Livewire\Component;
 new class extends Component
 {
     public ?Programme $programme = null;
+
+    public array $categoryIds = [];
 
     public array $content = [
         'ga' => [
@@ -36,7 +39,12 @@ new class extends Component
             return;
         }
 
-        $this->programme = $programme->load('translations');
+        $this->programme = $programme->load('translations', 'categories');
+
+        $this->categoryIds = $programme->categories
+            ->pluck('id')
+            ->map(fn ($id) => (string) $id)
+            ->all();
 
         foreach ($this->content as $locale => $fields) {
             $translation = $programme->translations
@@ -57,6 +65,16 @@ new class extends Component
         ] as $field) {
             $this->{$field} = $programme->{$field};
         }
+    }
+
+    public function with(): array
+    {
+        return [
+            'categories' => ProgrammeCategory::with('translations')
+                ->get()
+                ->sortBy('name')
+                ->values(),
+        ];
     }
 
     public function saveDraft(): void
@@ -90,6 +108,8 @@ new class extends Component
 
         $rules = [
             'status' => 'required|in:draft,published,archived',
+            'categoryIds' => 'array',
+            'categoryIds.*' => 'integer|distinct|exists:programme_categories,id',
             'is_featured' => 'boolean',
             'comments_enabled' => 'boolean',
             'messages_enabled' => 'boolean',
@@ -156,6 +176,8 @@ new class extends Component
                     $fields
                 );
             }
+
+            $programme->categories()->sync($this->categoryIds);
 
             $this->programme = $programme;
         });
@@ -405,7 +427,29 @@ new class extends Component
 <flux:card class="space-y-4">
                 <flux:heading size="lg">{{ __('Categories') }}</flux:heading>
 
-                <flux:text>{{ __('No categories available') }}</flux:text>
+                @if($categories->isNotEmpty())
+                    <flux:text>
+                        {{ __('Select one or more categories') }}
+                    </flux:text>
+
+                    <div class="grid gap-3 sm:grid-cols-2">
+                        @foreach($categories as $category)
+                            <div wire:key="programme-category-{{ $category->id }}">
+                                <flux:checkbox
+                                    wire:model="categoryIds"
+                                    value="{{ $category->id }}"
+                                    :label="$category->name" />
+                            </div>
+                        @endforeach
+                    </div>
+
+                    <flux:error name="categoryIds" />
+                    <flux:error name="categoryIds.*" />
+                @else
+                    <flux:text>
+                        {{ __('No categories available') }}
+                    </flux:text>
+                @endif
 
                 <flux:button icon="tag" size="sm"
                     :href="route('programme-categories')" wire:navigate>

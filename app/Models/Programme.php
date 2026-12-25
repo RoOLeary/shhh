@@ -5,6 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Programme extends Model
 {
@@ -31,6 +32,14 @@ class Programme extends Model
     public function translations(): HasMany
     {
         return $this->hasMany(ProgrammeTranslation::class);
+    }
+
+    public function categories(): BelongsToMany
+    {
+        return $this->belongsToMany(
+            ProgrammeCategory::class,
+            'programme_category'
+        );
     }
 
     public function scheduleSlots(): HasMany

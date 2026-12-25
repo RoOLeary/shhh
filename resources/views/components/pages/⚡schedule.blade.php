@@ -97,7 +97,7 @@ new class extends Component
             'day_of_week' => 'required|integer|between:1,7',
             'starts_at' => 'required|date_format:H:i',
             'ends_at' => 'required|date_format:H:i|after:starts_at',
-            'broadcast_type' => 'required|in:live,recorded,repeat',
+            'broadcast_type' => 'required|in:live,recorded,repeat,off_air',
             'notes' => 'nullable|string|max:2000',
         ]);
 
@@ -269,6 +269,7 @@ new class extends Component
                 <flux:select.option value="live">{{ __('Live broadcast') }}</flux:select.option>
                 <flux:select.option value="recorded">{{ __('Pre-recorded') }}</flux:select.option>
                 <flux:select.option value="repeat">{{ __('Repeat broadcast') }}</flux:select.option>
+                <flux:select.option value="off_air">{{ __('Off air') }}</flux:select.option>
             </flux:select>
 
             <flux:textarea :label="__('Scheduling notes')"
@@ -439,6 +440,8 @@ new class extends Component
 
 
 
+    <livewire:dashboard.broadcast-now />
+
     <flux:card class="space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
 
@@ -467,9 +470,74 @@ new class extends Component
         </flux:text>
     </flux:card>
 
-    <div x-data="{ view: 'week' }" class="space-y-4">
+    <div
+        x-data="{
+            view: 'week',
+            today: '',
+            clock: '',
+            minutes: 0,
+            timer: null,
 
-        <div class="flex gap-2">
+            updateClock() {
+                const parts = new Intl.DateTimeFormat('en-GB', {
+                    timeZone: 'Europe/Dublin',
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    hourCycle: 'h23'
+                }).formatToParts(new Date());
+
+                const values = Object.fromEntries(
+                    parts.map(part => [part.type, part.value])
+                );
+
+                this.today = values.year + '-' + values.month + '-' + values.day;
+                this.clock = values.hour + ':' + values.minute;
+                this.minutes = Number(values.hour) * 60 + Number(values.minute);
+            },
+
+            isOnAir(date, start, end) {
+                return date === this.today
+                    && this.clock >= start
+                    && this.clock < end;
+            },
+
+            scrollToNow(smooth = true) {
+                this.$nextTick(() => {
+                    const grid = this.$refs.timetable;
+
+                    if (!grid || this.view !== 'week') return;
+
+                    const marker = Array.from(
+                        grid.querySelectorAll('[data-calendar-date]')
+                    ).find(el => el.dataset.calendarDate === this.today);
+
+                    if (!marker) return;
+
+                    grid.scrollTo({
+                        top: Math.max(0, (this.minutes / 60 * 64) - 64),
+                        behavior: smooth && !window.matchMedia(
+                            '(prefers-reduced-motion: reduce)'
+                        ).matches ? 'smooth' : 'auto'
+                    });
+                });
+            },
+
+            init() {
+                this.updateClock();
+                this.scrollToNow(false);
+                this.timer = setInterval(() => this.updateClock(), 1000);
+            },
+
+            destroy() {
+                clearInterval(this.timer);
+            }
+        }"
+        class="space-y-4">
+
+        <div class="flex flex-wrap items-center gap-2">
             @foreach(['week' => 'Week', 'list' => 'List'] as $key => $label)
                 <button type="button"
                     x-on:click="view = '{{ $key }}'"
@@ -480,16 +548,34 @@ new class extends Component
                     {{ __($label) }}
                 </button>
             @endforeach
+
+            <div class="ml-auto">
+                <flux:button
+                    size="sm"
+                    icon="clock"
+                    x-on:click="
+                        view = 'week';
+                        await $wire.currentWeek();
+                        updateClock();
+                        scrollToNow();
+                    ">
+                    {{ __('Go to now') }}
+                </flux:button>
+            </div>
         </div>
 
         {{-- Weekly timetable --}}
-        <div x-show="view === 'week'" class="overflow-x-auto rounded-xl
+        <div x-show="view === 'week'"
+            x-ref="timetable"
+            class="max-h-[70vh] overflow-auto rounded-xl
             border border-zinc-200 dark:border-zinc-700">
 
             <div class="min-w-[1000px]">
 
-                <div class="grid grid-cols-[64px_repeat(7,minmax(0,1fr))]
-                    border-b border-zinc-200 dark:border-zinc-700">
+                <div class="sticky top-0 z-30 grid
+                    grid-cols-[64px_repeat(7,minmax(0,1fr))]
+                    border-b border-zinc-200 bg-white
+                    dark:border-zinc-700 dark:bg-zinc-900">
                     <div></div>
 
                     @foreach($days as $number => $day)
@@ -532,7 +618,8 @@ new class extends Component
                     </div>
 
                     @foreach($days as $number => $day)
-                        <div @class([
+                        <div data-calendar-date="{{ $calendarDates->get($number)->toDateString() }}"
+                            @class([
                             'relative border-l border-zinc-200 dark:border-zinc-700',
                             'bg-blue-50/40 dark:bg-blue-950/10' =>
                                 $calendarDates->get($number)->toDateString() === $todayDate,
@@ -564,6 +651,7 @@ new class extends Component
                                     $colour = match($slot->broadcast_type) {
                                         'recorded' => 'bg-violet-100 text-violet-900 border-violet-500 dark:bg-violet-950 dark:text-violet-200',
                                         'repeat' => 'bg-amber-100 text-amber-900 border-amber-500 dark:bg-amber-950 dark:text-amber-200',
+                                        'off_air' => 'bg-zinc-200 text-zinc-600 border-zinc-400 dark:bg-zinc-800 dark:text-zinc-400',
                                         default => 'bg-blue-100 text-blue-900 border-blue-500 dark:bg-blue-950 dark:text-blue-200',
                                     };
                                 @endphp
@@ -572,6 +660,13 @@ new class extends Component
                                     wire:key="slot-{{ $slot->id }}"
                                     wire:click="editSlot({{ $slot->id }})"
                                     style="top: {{ $top }}px; height: {{ $height }}px"
+                                    x-bind:class="isOnAir(
+                                        @js($calendarDates->get($number)->toDateString()),
+                                        @js(substr($slot->starts_at, 0, 5)),
+                                        @js(substr($slot->ends_at, 0, 5))
+                                    ) && @js($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
+                                        ? 'ring-2 ring-inset ring-emerald-500'
+                                        : ''"
                                     class="absolute inset-x-1 overflow-hidden rounded-md
                                         border-l-4 p-2 text-left text-xs hover:brightness-95
                                         {{ $colour }}">
@@ -580,6 +675,24 @@ new class extends Component
                                         {{ $slot->programme->title }}
                                     </div>
 
+                                    @if($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
+                                        <div
+                                            x-cloak
+                                            x-show="isOnAir(
+                                                @js($calendarDates->get($number)->toDateString()),
+                                                @js(substr($slot->starts_at, 0, 5)),
+                                                @js(substr($slot->ends_at, 0, 5))
+                                            )"
+                                            class="mt-1 flex items-center gap-1
+                                                text-[10px] font-bold uppercase
+                                                text-emerald-700 dark:text-emerald-400">
+                                            <span class="size-1.5 shrink-0 animate-pulse
+                                                rounded-full bg-emerald-500
+                                                motion-reduce:animate-none"></span>
+                                            {{ __('On air') }}
+                                        </div>
+                                    @endif
+
                                     <div class="mt-1 opacity-75">
                                         {{ substr($slot->starts_at, 0, 5) }}
                                         –
@@ -587,6 +700,29 @@ new class extends Component
                                     </div>
                                 </button>
                             @endforeach
+
+                            {{-- Current Dublin time --}}
+                            @if($calendarDates->get($number)->toDateString() === $todayDate)
+                                <div
+                                    x-bind:style="'top: ' + (minutes / 60 * 64) + 'px'"
+                                    class="pointer-events-none absolute inset-x-0 z-20">
+
+                                    <div class="relative h-px w-full bg-red-500/80">
+
+                                        <span class="absolute -left-[3px] -top-[3px]
+                                            size-[7px] rounded-full bg-red-500">
+                                        </span>
+
+                                        <span
+                                            class="absolute right-2 bottom-1
+                                                text-[10px] font-medium
+                                                tabular-nums text-red-500"
+                                            x-text="clock">
+                                        </span>
+
+                                    </div>
+                                </div>
+                            @endif
 
                         </div>
                     @endforeach
@@ -613,6 +749,13 @@ new class extends Component
                     @forelse($broadcastSlots->get($number, collect()) as $slot)
                         <button type="button"
                             wire:click="editSlot({{ $slot->id }})"
+                            x-bind:class="isOnAir(
+                                @js($calendarDates->get($number)->toDateString()),
+                                @js(substr($slot->starts_at, 0, 5)),
+                                @js(substr($slot->ends_at, 0, 5))
+                            ) && @js($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
+                                ? 'ring-2 ring-inset ring-emerald-500'
+                                : ''"
                             class="flex w-full items-center gap-4 rounded-lg
                                 p-3 text-left hover:bg-zinc-100 dark:hover:bg-zinc-800">
 
@@ -625,6 +768,23 @@ new class extends Component
                             <span class="flex-1 text-sm font-medium">
                                 {{ $slot->programme->title }}
                             </span>
+
+                            @if($slot->programme->status === 'published' && $slot->broadcast_type !== 'off_air')
+                                <span
+                                    x-cloak
+                                    x-show="isOnAir(
+                                        @js($calendarDates->get($number)->toDateString()),
+                                        @js(substr($slot->starts_at, 0, 5)),
+                                        @js(substr($slot->ends_at, 0, 5))
+                                    )"
+                                    class="flex items-center gap-1.5 text-xs
+                                        font-semibold text-emerald-600
+                                        dark:text-emerald-400">
+                                    <span class="size-2 animate-pulse rounded-full
+                                        bg-emerald-500 motion-reduce:animate-none"></span>
+                                    {{ __('On air') }}
+                                </span>
+                            @endif
 
                             <flux:icon.pencil-square class="size-4 text-zinc-400" />
                         </button>

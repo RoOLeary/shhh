@@ -27,16 +27,14 @@
 
         <flux:separator />
 
+        {{-- Welcome panel --}}
+        @include('partials.dashboard.welcome')
+
         {{-- Broadcasting --}}
-        <div class="grid items-start gap-6 xl:grid-cols-3">
+        <livewire:dashboard.broadcasting />
 
-            <div class="xl:col-span-2">
-                @include('partials.dashboard.on-air')
-            </div>
-
-            @include('partials.dashboard.up-next')
-
-        </div>
+        {{-- App ticker --}}
+        <livewire:dashboard.ticker />
 
         {{-- Key metrics --}}
         @include('partials.dashboard.stats')
