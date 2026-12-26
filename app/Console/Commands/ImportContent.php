@@ -14,6 +14,7 @@ class ImportContent extends Command
     protected $signature = 'rnal:import-content
         {file=storage/app/exports/rnal-content.json}
         {--dry-run}
+        {--update : Update conflicting existing records}
         {--force}';
 
     protected $description = 'Import Raidió na Life content';
@@ -22,6 +23,7 @@ class ImportContent extends Command
     {
         $path = base_path($this->argument('file'));
         $dryRun = $this->option('dry-run');
+        $allowUpdate = $this->option('update');
 
         if (! File::exists($path)) {
             $this->error('Import file not found: ' . $path);
@@ -74,6 +76,7 @@ class ImportContent extends Command
 
             foreach (ExportContent::TABLES as $table) {
                 $inserted = 0;
+                $updated = 0;
                 $skipped = 0;
 
                 $columns = Schema::getColumnListing($table);
@@ -122,6 +125,8 @@ class ImportContent extends Command
                         ->first();
 
                     if ($existing) {
+                        $changes = [];
+
                         foreach ($row as $column => $value) {
                             $current = $existing->{$column};
 
@@ -130,15 +135,33 @@ class ImportContent extends Command
                                 : (string) $value === (string) $current;
 
                             if (! $same) {
-                                throw new RuntimeException(
-                                    "Conflict in {$table}: " .
-                                    json_encode($identity) .
-                                    " ({$column})"
-                                );
+                                if (! $allowUpdate) {
+                                    throw new RuntimeException(
+                                        "Conflict in {$table}: " .
+                                        json_encode($identity) .
+                                        " ({$column})"
+                                    );
+                                }
+
+                                $changes[$column] = $value;
                             }
                         }
 
-                        $skipped++;
+                        if ($changes !== []) {
+                            DB::table($table)
+                                ->where($identity)
+                                ->update($changes);
+
+                            $this->line(
+                                "Updated {$table}: " .
+                                json_encode($identity) .
+                                " (" . implode(', ', array_keys($changes)) . ")"
+                            );
+
+                            $updated++;
+                        } else {
+                            $skipped++;
+                        }
 
                         continue;
                     }
@@ -148,7 +171,7 @@ class ImportContent extends Command
                     $inserted++;
                 }
 
-                $summary[] = [$table, $inserted, $skipped];
+                $summary[] = [$table, $inserted, $updated, $skipped];
             }
 
             if ($dryRun) {
@@ -158,7 +181,7 @@ class ImportContent extends Command
             }
 
             $this->table(
-                ['Table', 'Inserted', 'Already exists'],
+                ['Table', 'Inserted', 'Updated', 'Unchanged'],
                 $summary
             );
 
