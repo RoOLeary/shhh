@@ -26,3 +26,18 @@
 });
 
 Route::get('/v1/ticker', \App\Http\Controllers\Api\V1\TickerController::class);
+
+
+// Public presenter directory
+
+Route::prefix('v1')->group(function () {
+    Route::get('presenters', [
+        \App\Http\Controllers\Api\V1\PresenterController::class,
+        'index',
+    ]);
+
+    Route::get('presenters/{slug}', [
+        \App\Http\Controllers\Api\V1\PresenterController::class,
+        'show',
+    ]);
+});
