@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Api\V1;
 use App\Http\Controllers\Controller;
 use App\Models\Programme;
 use App\Models\ScheduleSlot;
+use App\Http\Resources\V1\ProgrammeResource;
 
 class BroadcastController extends Controller
 {
@@ -12,7 +13,12 @@ class BroadcastController extends Controller
     {
         return Programme::query()
             ->where('status', 'published')
-            ->with('translations');
+            ->with([
+                'translations',
+                'categories.translations',
+                'presenters' => fn ($query) =>
+                    $query->where('status', 'published'),
+            ]);
     }
 
     private function slots()
@@ -29,17 +35,16 @@ class BroadcastController extends Controller
 
     public function programmesIndex()
     {
-        return response()->json([
-            'data' => $this->programmes()->get(),
-        ]);
+        return ProgrammeResource::collection(
+            $this->programmes()->get()
+        );
     }
 
     public function programmeShow(int $id)
     {
-        return response()->json([
-            'data' => $this->programmes()
-                ->findOrFail($id),
-        ]);
+        return new ProgrammeResource(
+            $this->programmes()->findOrFail($id)
+        );
     }
 
     public function programmeSchedule(int $id)
