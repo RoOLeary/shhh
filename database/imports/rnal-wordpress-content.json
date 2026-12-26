@@ -1,0 +1,2506 @@
+{
+  "format": "rnal-wordpress-content",
+  "version": 1,
+  "exported_at": "2026-12-26T11:35:26.416Z",
+  "source": "https://raidionalife.ie",
+  "timezone": "Europe/Dublin",
+  "programmes": [
+    {
+      "wordpress_id": 4925,
+      "slug": "beo-beoga",
+      "title": "Beo Beoga",
+      "excerpt": "Beo Beoga á chur i láthair ag Emer Nic Róibín gach maidin Aoine idir 9r.n. agus 10r.n. agus láithreoirí éagsúla ina teannta ó sheachtain go seachtain. Ar an gclár seo, déanfar plé ar scannáin agus sruthú, imeachtaí shóisialta, cúrsaí siamsaíochta agus réimse eile ábhar; an ceol, an teicneolaíocht agus cúrsaí",
+      "description": "Beo Beoga á chur i láthair ag Emer Nic Róibín gach maidin Aoine idir 9r.n. agus 10r.n. agus láithreoirí éagsúla ina teannta ó sheachtain go seachtain. Ar an gclár seo, déanfar plé ar scannáin agus sruthú, imeachtaí shóisialta, cúrsaí siamsaíochta agus réimse eile ábhar; an ceol, an teicneolaíocht agus cúrsaí pop chultúir ina measc.",
+      "source_content_html": "<p><span data-olk-copy-source=\"MessageBody\">Beo Beoga á chur i láthair ag Emer Nic Róibín gach maidin Aoine idir 9r.n. agus 10r.n. agus láithreoirí éagsúla ina teannta ó sheachtain go seachtain. </span></p>\n<p><span data-olk-copy-source=\"MessageBody\">Ar an gclár seo, déanfar plé ar scannáin agus sruthú, imeachtaí shóisialta, cúrsaí siamsaíochta agus réimse eile ábhar; an ceol, an teicneolaíocht agus cúrsaí pop chultúir ina measc.</span></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/beo-beoga/",
+      "featured_media_id": 4926,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/beobeoga-pamphleid-craol-768x960.png",
+      "categories": []
+    },
+    {
+      "wordpress_id": 4919,
+      "slug": "pas-domhanda",
+      "title": "Pas Domhanda",
+      "excerpt": "Tagaigí ar aistear le ceol, bia agus fíricí faoin Aontas Eorpach le “Pas Domhanda”, seó úr-nua ar Raidió na Life. Pas Domhanda: Clár taistil agus ceoil curtha i láthair ag Neil Farren. Craoltar é Dé Domhnaigh ag a 17:00 agus Dé Luain ag a 09:00 (athchraoladh).",
+      "description": "Tagaigí ar aistear le ceol, bia agus fíricí faoin Aontas Eorpach le “Pas Domhanda”, seó úr-nua ar Raidió na Life. Pas Domhanda: Clár taistil agus ceoil curtha i láthair ag Neil Farren. Craoltar é Dé Domhnaigh ag a 17:00 agus Dé Luain ag a 09:00 (athchraoladh).",
+      "source_content_html": "<div data-ogsc=\"rgb(0, 0, 0)\" data-olk-copy-source=\"MessageBody\">Tagaigí ar aistear le ceol, bia agus fíricí faoin Aontas Eorpach le “Pas Domhanda”, seó úr-nua ar Raidió na Life.</div>\n<div data-ogsc=\"rgb(0, 0, 0)\"></div>\n<div data-ogsc=\"rgb(0, 0, 0)\">Pas Domhanda: Clár taistil agus ceoil curtha i láthair ag Neil Farren. Craoltar é Dé Domhnaigh ag a 17:00 agus Dé Luain ag a 09:00 (athchraoladh).</div>\n",
+      "source_url": "https://www.raidionalife.ie/shows/pas-domhanda/",
+      "featured_media_id": 4921,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/20260805_170511-768x1024.jpg",
+      "categories": []
+    },
+    {
+      "wordpress_id": 4863,
+      "slug": "roth-breise",
+      "title": "Roth Breise",
+      "excerpt": "Seó ceoil é Roth Breise a chuireann seánra ceoil nua chun cinn chuile seachtain. Casfar roth le 200+ seánraí ceoil air, pé seánra a phiocann an roth, beidh éisteoirí ag éisteacht leis don uair a chloig le píosa staire ón láithreoir, Emer Nic Róibín, chomh maith.",
+      "description": "Seó ceoil é Roth Breise a chuireann seánra ceoil nua chun cinn chuile seachtain. Casfar roth le 200+ seánraí ceoil air, pé seánra a phiocann an roth, beidh éisteoirí ag éisteacht leis don uair a chloig le píosa staire ón láithreoir, Emer Nic Róibín, chomh maith.",
+      "source_content_html": "<p><span data-olk-copy-source=\"MessageBody\">Seó ceoil é Roth Breise a chuireann seánra ceoil nua chun cinn chuile seachtain. Casfar roth le 200+ seánraí ceoil air, pé seánra a phiocann an roth, beidh éisteoirí ag éisteacht leis don uair a chloig le píosa staire ón láithreoir, Emer Nic Róibín, chomh maith.</span></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/roth-breise/",
+      "featured_media_id": 4871,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg",
+      "categories": [
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 4856,
+      "slug": "callan",
+      "title": "Callán",
+      "excerpt": "Clár cheoil ailtéarnach seachtainiúil curtha i láthair ag Cara Nic Giolla Chomhaill Díríonn Callán go príomha ar bhannaí agus ar cheoltóirí neamhspleácha Éireannacha Bígí linn ó 22:30-00:00 achan Déardaoin do rogha ceoil úrnua ailtéarnach, léirmheas ar ghigeanna, féilte agus neart eile.",
+      "description": "Clár cheoil ailtéarnach seachtainiúil curtha i láthair ag Cara Nic Giolla Chomhaill Díríonn Callán go príomha ar bhannaí agus ar cheoltóirí neamhspleácha Éireannacha Bígí linn ó 22:30-00:00 achan Déardaoin do rogha ceoil úrnua ailtéarnach, léirmheas ar ghigeanna, féilte agus neart eile.",
+      "source_content_html": "<div class=\"x_elementToProof\" data-olk-copy-source=\"MessageBody\">Clár cheoil ailtéarnach seachtainiúil curtha i láthair ag Cara Nic Giolla Chomhaill</div>\n<div class=\"x_elementToProof\">Díríonn Callán go príomha ar bhannaí agus ar cheoltóirí neamhspleácha Éireannacha</div>\n<div>Bígí linn ó 22:30-00:00 achan Déardaoin do rogha ceoil úrnua ailtéarnach, léirmheas ar ghigeanna, féilte agus neart eile.</div>\n",
+      "source_url": "https://www.raidionalife.ie/shows/callan/",
+      "featured_media_id": 4857,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/callan-meirge-768x384.png",
+      "categories": []
+    },
+    {
+      "wordpress_id": 4840,
+      "slug": "ceol-clasaiceach-le-conal",
+      "title": "Ceol Clasaiceach le Conal",
+      "excerpt": "Gach seachtain casann Conal cluas ar chumadóirí cáiliúla agus ar chumadóirí nach bhfuil an oiread sin clú orthu.",
+      "description": "Gach seachtain casann Conal cluas ar chumadóirí cáiliúla agus ar chumadóirí nach bhfuil an oiread sin clú orthu.",
+      "source_content_html": "<p>Gach seachtain casann Conal cluas ar chumadóirí cáiliúla agus ar chumadóirí nach bhfuil an oiread sin clú orthu.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/ceol-clasaiceach-le-conal/",
+      "featured_media_id": 4849,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Classic_music-768x480.jpg",
+      "categories": []
+    },
+    {
+      "wordpress_id": 4735,
+      "slug": "an-meangadh-beag-le-cunla",
+      "title": "An Meangadh Beag le Cúnla",
+      "excerpt": "Fáilte isteach go dtí An Meangadh Beag le Cúnla ní Bhraonáin Morris gach Céadaoin! Meascán idir ceol is comhrá atá sa gclár seo le haíonna iontacha, agus léitear tuismeá na seachtaine chomh maith. Bí linn!",
+      "description": "Fáilte isteach go dtí An Meangadh Beag le Cúnla ní Bhraonáin Morris gach Céadaoin! Meascán idir ceol is comhrá atá sa gclár seo le haíonna iontacha, agus léitear tuismeá na seachtaine chomh maith. Bí linn!",
+      "source_content_html": "<div dir=\"auto\">Fáilte isteach go dtí An Meangadh Beag le Cúnla ní Bhraonáin Morris gach Céadaoin! Meascán idir ceol is comhrá atá sa gclár seo le haíonna iontacha, agus léitear tuismeá na seachtaine chomh maith. Bí linn!</div>\n<div dir=\"auto\"></div>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-beag-le-cunla/",
+      "featured_media_id": 4736,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_9863-scaled-e1760611811940-554x756.jpeg",
+      "categories": []
+    },
+    {
+      "wordpress_id": 4729,
+      "slug": "an-meangadh-beag-le-katie",
+      "title": "An Meangadh Beag le Katie",
+      "excerpt": "Bígí liomsa, Katie Ní Mhoráin, don Meangadh Beag gach Máirt! Ar an seó seo, atá á léiriú agam féin, bíonn neart ceoil neamhspleách/ailtéarnach nó indie-alt, ceol nua, agus ceol nach mbíonn le cloisteáil ar stáisiúin raidió eile. Bíonn neart plé faoin saol, scéalta beaga, smaointe fánacha, agus níos mó fós",
+      "description": "Bígí liomsa, Katie Ní Mhoráin, don Meangadh Beag gach Máirt! Ar an seó seo, atá á léiriú agam féin, bíonn neart ceoil neamhspleách/ailtéarnach nó indie-alt, ceol nua, agus ceol nach mbíonn le cloisteáil ar stáisiúin raidió eile. Bíonn neart plé faoin saol, scéalta beaga, smaointe fánacha, agus níos mó fós le cloisteáil ar an gclár. Is spás é An Meangadh Beag le bheith spraíúil, dearfach, agus ceol a roinnt lena chéile. Bígí liom gach Máirt ag 15:30 le haghaidh neart craic agus ceoil!",
+      "source_content_html": "<p>Bígí liomsa, Katie Ní Mhoráin, don Meangadh Beag gach Máirt! Ar an seó seo, atá á léiriú agam féin, bíonn neart ceoil neamhspleách/ailtéarnach nó indie-alt, ceol nua, agus ceol nach mbíonn le cloisteáil ar stáisiúin raidió eile. Bíonn neart plé faoin saol, scéalta beaga, smaointe fánacha, agus níos mó fós le cloisteáil ar an gclár. Is spás é An Meangadh Beag le bheith spraíúil, dearfach, agus ceol a roinnt lena chéile. Bígí liom gach Máirt ag 15:30 le haghaidh neart craic agus ceoil!</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-beag-le-katie/",
+      "featured_media_id": 4730,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/copy_1660D9BA-42C3-4DCC-9F53-273074B7122A-e1760713511382-768x953.png",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 4561,
+      "slug": "feisteas-an-s-lae",
+      "title": "Feisteas An S-Lae",
+      "excerpt": "Lean Mary Kate Ní Artáin ar aistear an fhaisin, ag nascadh foinn agus feistis.",
+      "description": "Ó The Cure go Avril Lavigne, ó Doc Martens go sálaí arda, cuirtear féiniúlacht agus éagsúlacht in iúl sa mheascra. Lean Mary Kate Ní Artáin ar aistear an fhaisin, ag nascadh foinn agus feistis. Rug ar do smideadh dorcha más gotach tú, do Converse clasaiceach más punc-racadóir tú, agus foghlaim conas a chuireann an ceol lenár roghanna fheistis gach lá. Aimsigí Feisteas bhur S-Lae!’",
+      "source_content_html": "<p><span data-olk-copy-source=\"MessageBody\">Ó The Cure go Avril Lavigne, ó Doc Martens go sálaí arda, cuirtear féiniúlacht agus éagsúlacht in iúl sa mheascra. Lean Mary Kate Ní Artáin ar aistear an fhaisin, ag nascadh foinn agus feistis. Rug ar do smideadh dorcha más gotach tú, do Converse clasaiceach más punc-racadóir tú, agus foghlaim conas a chuireann an ceol lenár roghanna fheistis gach lá. Aimsigí Feisteas bhur S-Lae!&#8217;</span></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/feisteas-an-s-lae/",
+      "featured_media_id": 4562,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 4172,
+      "slug": "an-meangadh-beag-le-roisin",
+      "title": "An Meangadh Beag le Róisín",
+      "excerpt": "Is féidir éisteacht le Róisín Ní Mhaoláin ar An Meangadh Beag gach Déardaoin idir a 15:30 agus 16:30. Bíonn neart ceol le cloisteáil ar an gclár agus bíonn neart cairde sa stiúideo le bheith ag plé gach rud a bhaineann le cúrsaí pop chultúr Tiktok Instagram",
+      "description": "Is féidir éisteacht le Róisín Ní Mhaoláin ar An Meangadh Beag gach Déardaoin idir a 15:30 agus 16:30. Bíonn neart ceol le cloisteáil ar an gclár agus bíonn neart cairde sa stiúideo le bheith ag plé gach rud a bhaineann le cúrsaí pop chultúr Tiktok Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"4172\" class=\"elementor elementor-4172\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-408c60a9 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"408c60a9\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-58068ac\" data-id=\"58068ac\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-13bd9f1a elementor-widget elementor-widget-text-editor\" data-id=\"13bd9f1a\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\tIs féidir éisteacht le Róisín Ní Mhaoláin ar An Meangadh Beag gach Déardaoin idir a 15:30 agus 16:30.\r\n\r\nBíonn neart ceol le cloisteáil ar an gclár agus bíonn neart cairde sa stiúideo le bheith ag plé gach rud a bhaineann le cúrsaí pop chultúr\r\n\r\n&nbsp;\r\n\r\n<iframe src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;autoplay=1&amp;feed=%2Froisinjoe%2Fplaylists%2Fan-meangadh-beag%2F\" width=\"100%\" height=\"60\" frameborder=\"0\"></iframe>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-3802046 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"3802046\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1312582\" data-id=\"1312582\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-f4b4342 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"f4b4342\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-tiktok elementor-repeater-item-6dca9ad\" href=\"https://www.tiktok.com/@roisin.na.gaillimhe?lang=en-GB\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Tiktok</span>\n\t\t\t\t\t\t<i class=\"fab fa-tiktok\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-babbd64\" href=\"https://www.instagram.com/roisin.na.gaillimhe\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-beag-le-roisin/",
+      "featured_media_id": 4173,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/001e8555-1200-768x432.webp",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3876,
+      "slug": "truflais",
+      "title": "Truflais",
+      "excerpt": "Idir shuairc agus duairc. Idir rave agus séimh. Trialach traidisiúnta. Ní Truflais go dtí é. Conchúr Ó Faoláin agus/nó Caomhán Ó hÓgáin a chuireann i láthair. Éist siar: https://linktr.ee/Truflais Link Instagram",
+      "description": "Idir shuairc agus duairc. Idir rave agus séimh. Trialach traidisiúnta. Ní Truflais go dtí é. Conchúr Ó Faoláin agus/nó Caomhán Ó hÓgáin a chuireann i láthair. Éist siar: https://linktr.ee/Truflais Link Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"3876\" class=\"elementor elementor-3876\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-1fb1f6cd elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"1fb1f6cd\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4480935a\" data-id=\"4480935a\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-5e9df618 elementor-widget elementor-widget-text-editor\" data-id=\"5e9df618\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\tIdir shuairc agus duairc. Idir rave agus séimh. Trialach traidisiúnta. Ní Truflais go dtí é.\r\n\r\nConchúr Ó Faoláin agus/nó Caomhán Ó hÓgáin a chuireann i láthair.\r\n\r\nÉist siar: <a href=\"https://linktr.ee/Truflais\" target=\"_blank\" rel=\"noopener noreferrer\" data-auth=\"NotApplicable\" data-linkindex=\"1\">https://linktr.ee/Truflais</a>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-13e1417 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"13e1417\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-af0a2f3\" data-id=\"af0a2f3\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-edf71f0 elementor-widget elementor-widget-html\" data-id=\"edf71f0\" data-element_type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t<iframe width=\"100%\" height=\"60\" src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FRnaL_CAC%2F\" frameborder=\"0\" allow=\"encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;\" ></iframe>\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-18568e6 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"18568e6\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d6ecd44\" data-id=\"d6ecd44\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-cc608b9 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"cc608b9\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-link elementor-repeater-item-43ec2cb\" href=\"https://linktr.ee/Truflais?utm_source=linktree_profile_share&#038;ltsid=6346ec4a-396c-4893-8533-dbfe538e2ec5\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Link</span>\n\t\t\t\t\t\t<i class=\"fas fa-link\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-647526a\" href=\"https://www.instagram.com/truflais_rnal/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/truflais/",
+      "featured_media_id": 3877,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/truflais_beag-768x1024.jpg",
+      "categories": [
+        {
+          "wordpress_id": 786,
+          "name": "Ceol"
+        },
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3968,
+      "slug": "taomtha-sa-traidisiun",
+      "title": "Taomtha Sa Traidisiún",
+      "excerpt": "",
+      "description": "",
+      "source_content_html": "",
+      "source_url": "https://www.raidionalife.ie/shows/taomtha-sa-traidisiun/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 47,
+          "name": "Ceol Traidisiúnta"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3945,
+      "slug": "ollchlar-eadra",
+      "title": "Ollchlár Eadra",
+      "excerpt": "Scoth na n-agallamh ón gclár nuachta le Cara Nic Giolla Chomhaill.",
+      "description": "Scoth na n-agallamh ón gclár nuachta le Cara Nic Giolla Chomhaill.",
+      "source_content_html": "<p>Scoth na n-agallamh ón gclár nuachta le Cara Nic Giolla Chomhaill.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/ollchlar-eadra/",
+      "featured_media_id": 4209,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/EadraOllchlar-768x768.webp",
+      "categories": [
+        {
+          "wordpress_id": 790,
+          "name": "Nuacht & Cúrsaí Reatha"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3939,
+      "slug": "bfheidir",
+      "title": "B’fhéidir",
+      "excerpt": "",
+      "description": "",
+      "source_content_html": "",
+      "source_url": "https://www.raidionalife.ie/shows/bfheidir/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3934,
+      "slug": "currach",
+      "title": "Currach",
+      "excerpt": "",
+      "description": "",
+      "source_content_html": "",
+      "source_url": "https://www.raidionalife.ie/shows/currach/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3929,
+      "slug": "spiosra-an-tsaoil",
+      "title": "Spíosra an tSaoil",
+      "excerpt": "Meascán teangacha, uirlisí, stíleanna ceoil agus cultúr.",
+      "description": "Is í an éagsúlacht Spíosra an tSaoil agus sin atá á cur i láthair ag Andrea de Brún lena clár ceoil domhanda seachtainiúil. Meascán teangacha, uirlisí, stíleanna ceoil agus cultúr a bheidh i ndán duit. Tiúnáil isteach chun aithne a chur ar cheoltóirí nua ó gach cearn den domhan.",
+      "source_content_html": "<p>Is í an éagsúlacht Spíosra an tSaoil agus sin atá á cur i láthair ag Andrea de Brún lena clár ceoil domhanda seachtainiúil. Meascán teangacha, uirlisí, stíleanna ceoil agus cultúr a bheidh i ndán duit. Tiúnáil isteach chun aithne a chur ar cheoltóirí nua ó gach cearn den domhan.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/spiosra-an-tsaoil/",
+      "featured_media_id": 3952,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Spiosrai-768x1024.jpg",
+      "categories": [
+        {
+          "wordpress_id": 43,
+          "name": "Ceol Domhanda"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3871,
+      "slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "excerpt": "Is scríbhneoir amhráin é Oisín Mac Cóil (Oisín McCole) atá lonnaithe i mBÁC 7. Tá suim aige i ngach saghas ceoil agus in innealtóireacht fuaime. Leis an gclár ‘An Rud is Annamh’ roghnaíonn sé téama nua gach seachtain. Idir an cheol agus na focail fánacha cruthaíonn sé spás taitneamhach don",
+      "description": "Is scríbhneoir amhráin é Oisín Mac Cóil (Oisín McCole) atá lonnaithe i mBÁC 7. Tá suim aige i ngach saghas ceoil agus in innealtóireacht fuaime. Leis an gclár ‘An Rud is Annamh’ roghnaíonn sé téama nua gach seachtain. Idir an cheol agus na focail fánacha cruthaíonn sé spás taitneamhach don éisteoir éalú ón mbailitheacht.",
+      "source_content_html": "<p>Is scríbhneoir amhráin é Oisín Mac Cóil (Oisín McCole) atá lonnaithe i mBÁC 7. Tá suim aige i ngach saghas ceoil agus in innealtóireacht fuaime. Leis an gclár &#8216;An Rud is Annamh&#8217; roghnaíonn sé téama nua gach seachtain. Idir an cheol agus na focail fánacha cruthaíonn sé spás taitneamhach don éisteoir éalú ón mbailitheacht.</p>\n<p>&nbsp;</p>\n<p><iframe title=\"An Rud Is Annamh - Séasúr 2\" width=\"100%\" height=\"180\" src=\"https://www.mixcloud.com/widget/iframe/?feed=https%3A%2F%2Fwww.mixcloud.com%2FRudIsAnnamh02%2F&amp;hide_cover=1\" frameborder=\"0\"></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-rud-is-annamh/",
+      "featured_media_id": 3872,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-768x1157.jpg",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3915,
+      "slug": "an-meangadh-mor-deardaoin",
+      "title": "An Meangadh Mór Déardaoin",
+      "excerpt": "Is é Seanán Ó Coistín a chuireann an Meangadh Mór i láthair gach Déardaoin. Is as Cill Choca, Contae Cill Dara dó. Thosaigh sé ag craoladh ar Raidió na Life in 1999. Ó shin, tá cláir éagsúla curtha i láthair aige. Más mian leat ceol spleodrach ó na 1960idí go",
+      "description": "Is é Seanán Ó Coistín a chuireann an Meangadh Mór i láthair gach Déardaoin. Is as Cill Choca, Contae Cill Dara dó. Thosaigh sé ag craoladh ar Raidió na Life in 1999. Ó shin, tá cláir éagsúla curtha i láthair aige. Más mian leat ceol spleodrach ó na 1960idí go dtí an lá inniu a chloisteáil, éist le Seanán ar a 16.30 gach Déardaoin",
+      "source_content_html": "<p>Is é Seanán Ó Coistín a chuireann an Meangadh Mór i láthair gach Déardaoin. Is as Cill Choca, Contae Cill Dara dó. Thosaigh sé ag craoladh ar Raidió na Life in 1999. Ó shin, tá cláir éagsúla curtha i láthair aige. Más mian leat ceol spleodrach ó na 1960idí go dtí an lá inniu a chloisteáil, éist le Seanán ar a 16.30 gach Déardaoin</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-mor-deardaoin/",
+      "featured_media_id": 3919,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/senan-e1721306629155-768x577.png",
+      "categories": []
+    },
+    {
+      "wordpress_id": 3862,
+      "slug": "blas-na-cathrach",
+      "title": "Blas na Cathrach",
+      "excerpt": "Cúrsaí reatha, siamsaíocht, caint agus comhráite spéisiúla le muintir Bhaile Átha Cliath, curtha i láthair ag Joe Breathnach.",
+      "description": "Cúrsaí reatha, siamsaíocht, caint agus comhráite spéisiúla le muintir Bhaile Átha Cliath, curtha i láthair ag Joe Breathnach.",
+      "source_content_html": "<p>Cúrsaí reatha, siamsaíocht, caint agus comhráite spéisiúla le muintir Bhaile Átha Cliath, curtha i láthair ag Joe Breathnach.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/blas-na-cathrach/",
+      "featured_media_id": 3908,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/BlasNaCathrach1200-600-768x461.png",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        },
+        {
+          "wordpress_id": 790,
+          "name": "Nuacht & Cúrsaí Reatha"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3853,
+      "slug": "seisiun-na-mban",
+      "title": "Seisiún na mBan",
+      "excerpt": "Sraith meascaithe ó mhuintir BLINTA! (Baineann, Leispiach, Idir-ghnéas, Neamh-dhéanartha, Treas-ghnéasach, A-inscne). Is ardán é don phobal ar gach leibhéal, mór le rá nó úr ar an bhfód! Tá fáilte roimh mhuintir áitiúil agus idirnáisiúnta, agus fáilte roimh gach aon stíl chomh maith. Tá mixes faighte againn ó Yasmin Gardezi, MeltX,",
+      "description": "Sraith meascaithe ó mhuintir BLINTA! (Baineann, Leispiach, Idir-ghnéas, Neamh-dhéanartha, Treas-ghnéasach, A-inscne). Is ardán é don phobal ar gach leibhéal, mór le rá nó úr ar an bhfód! Tá fáilte roimh mhuintir áitiúil agus idirnáisiúnta, agus fáilte roimh gach aon stíl chomh maith. Tá mixes faighte againn ó Yasmin Gardezi, MeltX, Becky, Aoife Nic Canna, Karen Reddy, Sally Cinnamon, PuzzyWrangler, MAV666, DJ MAV, Cinquidea, DANU, Chord Memory, Ambit, Nebulah, Lyndz, Mx Pinky, Hello Clitty, Skiddly Rot, Surka, Lolz, Máthair, Tara, Queen Beats, Kelsey, Laynee, Jass: Minute, Noisy Chili, Jenn Hession i measc neart neart eile! Bíonn ‘An Aclú’ ar siúil gach seachtain mar intro don meascadh atá le teacht ó aoi speisialta na hoíche! Tá Seisiún na mBan stiúrtha, léirithe agus óstaithe ag Ailbhe Ní Riain. Le teacht ar an gclár nó le teacht i dteagmháil linn ⬇️ Soundcloud Mixcloud Envelope Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"3853\" class=\"elementor elementor-3853\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-68893a68 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"68893a68\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6730e90d\" data-id=\"6730e90d\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-e827b60 elementor-widget elementor-widget-text-editor\" data-id=\"e827b60\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<p>Sraith meascaithe ó mhuintir BLINTA! (Baineann, Leispiach, Idir-ghnéas, Neamh-dhéanartha, Treas-ghnéasach, A-inscne). Is ardán é don phobal ar gach leibhéal, mór le rá nó úr ar an bhfód! Tá fáilte roimh mhuintir áitiúil agus idirnáisiúnta, agus fáilte roimh gach aon stíl chomh maith. Tá mixes faighte againn ó Yasmin Gardezi, MeltX, Becky, Aoife Nic Canna, Karen Reddy, Sally Cinnamon, PuzzyWrangler, MAV666, DJ MAV, Cinquidea, DANU, Chord Memory, Ambit, Nebulah, Lyndz, Mx Pinky, Hello Clitty, Skiddly Rot, Surka, Lolz, Máthair, Tara, Queen Beats, Kelsey, Laynee, Jass: Minute, Noisy Chili, Jenn Hession i measc neart neart eile!</p><p>Bíonn &#8216;An Aclú&#8217; ar siúil gach seachtain mar intro don meascadh atá le teacht ó aoi speisialta na hoíche!</p><p>Tá Seisiún na mBan stiúrtha, léirithe agus óstaithe ag Ailbhe Ní Riain.</p><p><span style=\"font-size: 18px;\">Le teacht ar an gclár nó le teacht i dteagmháil linn ⬇️</span></p>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-3787e3c elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"3787e3c\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-286c0be\" data-id=\"286c0be\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-b10b5f6 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"b10b5f6\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-soundcloud elementor-repeater-item-45c347b\" href=\"https://soundcloud.com/user-779814021?utm_source=clipboard&#038;utm_medium=text&#038;utm_campaign=social_sharing\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Soundcloud</span>\n\t\t\t\t\t\t<i class=\"fab fa-soundcloud\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-mixcloud elementor-repeater-item-79dae11\" href=\"https://www.mixcloud.com/Seisi%C3%BAn_na_mBan/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Mixcloud</span>\n\t\t\t\t\t\t<i class=\"fab fa-mixcloud\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-envelope elementor-repeater-item-8261357\" href=\"mailto:seisiunnamban@gmail.com\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Envelope</span>\n\t\t\t\t\t\t<i class=\"fas fa-envelope\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-61f0554\" href=\"https://www.instagram.com/seisiun_na_mban/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/seisiun-na-mban/",
+      "featured_media_id": 3848,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/SnM-Logo-SoundCloud-001-2.png",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 49,
+          "name": "Druma agus Dord"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 2506,
+      "slug": "airnean",
+      "title": "Airneán",
+      "excerpt": "SEACHAIN! Rithimí neamh-Ghaelacha ós do chomhair, le Cúán de Búrca (Tintreach Leictreach) agus James Shannon (Velvet Bán). Ceol chomh funcaí sin go bhfuil gearáin oifigúla faighte ag oifig Raidió na Life ina thaobh. Éist ar do phriacal féin… Instagram",
+      "description": "SEACHAIN! Rithimí neamh-Ghaelacha ós do chomhair, le Cúán de Búrca (Tintreach Leictreach) agus James Shannon (Velvet Bán). Ceol chomh funcaí sin go bhfuil gearáin oifigúla faighte ag oifig Raidió na Life ina thaobh. Éist ar do phriacal féin… Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"2506\" class=\"elementor elementor-2506\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-76d903c7 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"76d903c7\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3e9a3884\" data-id=\"3e9a3884\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-82e67a2 elementor-widget elementor-widget-text-editor\" data-id=\"82e67a2\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\r\n<p class=\"wp-block-paragraph\">SEACHAIN! Rithimí neamh-Ghaelacha ós do chomhair, le Cúán de Búrca (Tintreach Leictreach) agus James Shannon (Velvet Bán). Ceol chomh funcaí sin go bhfuil gearáin oifigúla faighte ag oifig Raidió na Life ina thaobh. Éist ar do phriacal féin&#8230;</p>\r\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-bca796a elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"bca796a\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4d5648b\" data-id=\"4d5648b\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-14a2129 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"14a2129\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-715987a\" href=\"https://www.instagram.com/airneanrnal?utm_source=ig_web_button_share_sheet&#038;igsh=MWd4NjE2YmRtNXZ2Nw==\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/airnean/",
+      "featured_media_id": 3678,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/airnean-16-6-768x288.png",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        },
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 70,
+          "name": "Hip Hap / Rap"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 2360,
+      "slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "excerpt": "Ceol éadrom ó thíortha éagsúla, i dteangacha éagsúla. Plé ar scéalta reatha agus polaitíocht ó am go ham.",
+      "description": "Ceol éadrom ó thíortha éagsúla, i dteangacha éagsúla. Plé ar scéalta reatha agus polaitíocht ó am go ham.",
+      "source_content_html": "<p>Ceol éadrom ó thíortha éagsúla, i dteangacha éagsúla. Plé ar scéalta reatha agus polaitíocht ó am go ham.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/rithim-na-cathrach/",
+      "featured_media_id": 4224,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-768x368.jpg",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        },
+        {
+          "wordpress_id": 790,
+          "name": "Nuacht & Cúrsaí Reatha"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 2350,
+      "slug": "eadra",
+      "title": "Eadra",
+      "excerpt": "Plé ar chursaí nuachta an lae le Cara Nic Giolla Chomhaill .",
+      "description": "Plé ar chursaí nuachta an lae le Cara Nic Giolla Chomhaill .",
+      "source_content_html": "<p>Plé ar chursaí nuachta an lae le Cara Nic Giolla Chomhaill<br />\n.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/eadra/",
+      "featured_media_id": 4156,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-768x768.png",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        },
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        },
+        {
+          "wordpress_id": 790,
+          "name": "Nuacht & Cúrsaí Reatha"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 2345,
+      "slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "excerpt": "Irischlár Raidió na Life ina mbíonn plé ar chultúr agus na healaíona chomh maith le tuairiscí ar na scéalta nuachta is mó a chuireann pobal na cathrach spéis ann. Curtha i láthair ag Rossa Ó Sioradáin. Más mian leat teagmháil a dhéanamh leis an bhfoireann léiriúcháin, seol teachtaireacht chuig beo@raidionalife.ie.",
+      "description": "Irischlár Raidió na Life ina mbíonn plé ar chultúr agus na healaíona chomh maith le tuairiscí ar na scéalta nuachta is mó a chuireann pobal na cathrach spéis ann. Curtha i láthair ag Rossa Ó Sioradáin. Más mian leat teagmháil a dhéanamh leis an bhfoireann léiriúcháin, seol teachtaireacht chuig beo@raidionalife.ie. Glac páirt sa chomhrá ar líne trí tuít a chur chugainn ar Twitter leis an haischlib #FiosFeasa.",
+      "source_content_html": "<p>Irischlár Raidió na Life ina mbíonn plé ar chultúr agus na healaíona chomh maith le tuairiscí ar na scéalta nuachta is mó a chuireann pobal na cathrach spéis ann. Curtha i láthair ag Rossa Ó Sioradáin.</p>\n<p>Más mian leat teagmháil a dhéanamh leis an bhfoireann léiriúcháin, seol teachtaireacht chuig beo@raidionalife.ie.</p>\n<p>Glac páirt sa chomhrá ar líne trí tuít a chur chugainn ar Twitter leis an haischlib #FiosFeasa.</p>\n<p>&nbsp;</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/fios-feasa/",
+      "featured_media_id": 4208,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-768x768.webp",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 250,
+      "slug": "an-uair-is-fionnuaire",
+      "title": "An Uair is Fionnuaire",
+      "excerpt": "Tiúnáil isteach le haghaidh uair a’ chloig de ghalántacht! Gach oíche Dhomhnaigh cloisfidh tú meascán stuif, ó hip hap, RnB, ceol damhsa agus leictreonaice go snagcheol go ceol Laidineach – gan teorainn leis an ré lena mbaineann. Tar ar thuras ó chroílár an cheoil sól, iomlán an bhealaigh chuig imeall",
+      "description": "Tiúnáil isteach le haghaidh uair a’ chloig de ghalántacht! Gach oíche Dhomhnaigh cloisfidh tú meascán stuif, ó hip hap, RnB, ceol damhsa agus leictreonaice go snagcheol go ceol Laidineach – gan teorainn leis an ré lena mbaineann. Tar ar thuras ó chroílár an cheoil sól, iomlán an bhealaigh chuig imeall an Fhuncmaisféir, áit nach nós le fuaimeanna an lae inniu crochadh thart. Lig do scíth, déan dreas búgaíála agus faigh amach cad ‘tá ag tarlú sa bhaile mór. Síochán!",
+      "source_content_html": "<p>Tiúnáil isteach le haghaidh uair a’ chloig de ghalántacht! Gach oíche Dhomhnaigh cloisfidh tú meascán stuif, ó hip hap, RnB, ceol damhsa agus leictreonaice go snagcheol go ceol Laidineach – gan teorainn leis an ré lena mbaineann. Tar ar thuras ó chroílár an cheoil sól, iomlán an bhealaigh chuig imeall an Fhuncmaisféir, áit nach nós le fuaimeanna an lae inniu crochadh thart. Lig do scíth, déan dreas búgaíála agus faigh amach cad ‘tá ag tarlú sa bhaile mór. Síochán!</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-uair-is-fionnuaire/",
+      "featured_media_id": 3683,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/gradient-16-9-768x288.png",
+      "categories": [
+        {
+          "wordpress_id": 42,
+          "name": "Ceol Dioscó"
+        },
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 241,
+      "slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "excerpt": "",
+      "description": "",
+      "source_content_html": "",
+      "source_url": "https://www.raidionalife.ie/shows/chuile-chearn/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 43,
+          "name": "Ceol Domhanda"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 238,
+      "slug": "scealta-agus-beilte",
+      "title": "Scéalta agus Béilte",
+      "excerpt": "Ar an meán, itheann duine amháin os cionn 1000 béile in aghaidh na bliana – bíodh siad leo fhéin, i gcomhluadar cairde, agus ithe béilte beir leat nó sa mbaile le teaghlach. Tá an bia ag croílár an tsaoil agus baineann siad le scéal agus saol an duine agus an",
+      "description": "Ar an meán, itheann duine amháin os cionn 1000 béile in aghaidh na bliana – bíodh siad leo fhéin, i gcomhluadar cairde, agus ithe béilte beir leat nó sa mbaile le teaghlach. Tá an bia ag croílár an tsaoil agus baineann siad le scéal agus saol an duine agus an phobail. Sa tsraith seo labhraíonn Doireann Breathnach le haíonna speisialta faoi na béilte is mó a d’fhág rian orthu, agus na scéalta a ghabhann leo.",
+      "source_content_html": "<p>Ar an meán, itheann duine amháin os cionn 1000 béile in aghaidh na bliana – bíodh siad leo fhéin, i gcomhluadar cairde, agus ithe béilte beir leat nó sa mbaile le teaghlach.</p>\n<p>Tá an bia ag croílár an tsaoil agus baineann siad le scéal agus saol an duine agus an phobail. Sa tsraith seo labhraíonn Doireann Breathnach le haíonna speisialta faoi na béilte is mó a d’fhág rian orthu, agus na scéalta a ghabhann leo.</p>\n<p><iframe title=\"Scéalta agus Béilte by Raidió na Life\" width=\"1170\" height=\"450\" scrolling=\"no\" frameborder=\"no\" src=\"https://w.soundcloud.com/player/?visual=true&#038;url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F1332149410&#038;show_artwork=true&#038;maxheight=1000&#038;maxwidth=1170\"></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/scealta-agus-beilte/",
+      "featured_media_id": 1833,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/scealta-beilte.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 229,
+      "slug": "atticus-ceol-on-ailear",
+      "title": "Atticus – Ceol ón Áiléar",
+      "excerpt": "Gach seachtain, déantar ceiliúradh ar scoth an cheoil a bhíodh le cloisteáil i mBaile Átha Cliath sna seachtóidí agus ar an gcineál ceoil atá le cloisteáil ar cheirníní. Tá seans go gcloisfear Luther Vandross, Bobby Womack, Dexter Wansel, The Jones Girls, Lonnie Liston Smith, Roy Ayers chomh maith le ceol",
+      "description": "Gach seachtain, déantar ceiliúradh ar scoth an cheoil a bhíodh le cloisteáil i mBaile Átha Cliath sna seachtóidí agus ar an gcineál ceoil atá le cloisteáil ar cheirníní. Tá seans go gcloisfear Luther Vandross, Bobby Womack, Dexter Wansel, The Jones Girls, Lonnie Liston Smith, Roy Ayers chomh maith le ceol dioscó agus sól go mór mór ó Philadelphia – The Philly Sound ó Gamble & Huff.",
+      "source_content_html": "<p>Gach seachtain, déantar ceiliúradh ar scoth an cheoil a bhíodh le cloisteáil i mBaile Átha Cliath sna seachtóidí agus ar an gcineál ceoil atá le cloisteáil ar cheirníní.</p>\n<p>Tá seans go gcloisfear Luther Vandross, Bobby Womack, Dexter Wansel, The Jones Girls, Lonnie Liston Smith, Roy Ayers<br />\nchomh maith le ceol dioscó agus sól go mór mór ó Philadelphia – The Philly Sound ó Gamble &amp; Huff.</p>\n<p><iframe width=\"100%\" height=\"120\" src=\"https://www.mixcloud.com/widget/iframe/?hide_cover=1&#038;feed=%2Fatticus1064%2Fatticus-cl%C3%A1r-284-010320120%2F\" frameborder=\"0\" ></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/atticus-ceol-on-ailear/",
+      "featured_media_id": 1847,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/record1-500x500-1.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 42,
+          "name": "Ceol Dioscó"
+        },
+        {
+          "wordpress_id": 50,
+          "name": "Pop / Rac"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 217,
+      "slug": "rogha-an-phiobaire",
+      "title": "Rogha an Phíobaire",
+      "excerpt": "Is clár é Rogha an Phíobaire de cheol agus amhránaíocht traidisiúnta as Éirinn, Albain, Ceap Bhreatainn agus tíortha eile, measctha le ceol Bluegrass, ceol tíre agus fiú pop anois is arís. Léiríonn an clár an ceol a bhfuil dúil agam féin ann agus tá súil agam go mbaineann éisteoirí an",
+      "description": "Is clár é Rogha an Phíobaire de cheol agus amhránaíocht traidisiúnta as Éirinn, Albain, Ceap Bhreatainn agus tíortha eile, measctha le ceol Bluegrass, ceol tíre agus fiú pop anois is arís. Léiríonn an clár an ceol a bhfuil dúil agam féin ann agus tá súil agam go mbaineann éisteoirí an chláir taitneamh as mo rogha.",
+      "source_content_html": "<p>Is clár é Rogha an Phíobaire de cheol agus amhránaíocht traidisiúnta as Éirinn, Albain, Ceap Bhreatainn agus tíortha eile, measctha le ceol Bluegrass, ceol tíre agus fiú pop anois is arís. Léiríonn an clár an ceol a bhfuil dúil agam féin ann agus tá súil agam go mbaineann éisteoirí an chláir taitneamh as mo rogha.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/rogha-an-phiobaire/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 47,
+          "name": "Ceol Traidisiúnta"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 214,
+      "slug": "an-taobh-eile",
+      "title": "An Taobh Eile",
+      "excerpt": "Gach Satharn, meán oíche go dtí a haon a chlog. Cuireann Sam Ó Guibhne an clár i láthair ag seinm ceoil leictreonaigh nach mbíonn le cloisteáil go minic sna clubanna nó ar an raidió. Is féidir leis an lucht éisteachta a bheith ag súil le ceol Íostempo, Dubstep, Teicneó, Ceol",
+      "description": "Gach Satharn, meán oíche go dtí a haon a chlog. Cuireann Sam Ó Guibhne an clár i láthair ag seinm ceoil leictreonaigh nach mbíonn le cloisteáil go minic sna clubanna nó ar an raidió. Is féidir leis an lucht éisteachta a bheith ag súil le ceol Íostempo, Dubstep, Teicneó, Ceol Tí, Electro Swing, Snagcheol, Ceol Suaimhneasach, Avant Garde agus gach saghas ceoil eile le gnéithe leictreonacha.",
+      "source_content_html": "<p>Gach Satharn, meán oíche go dtí a haon a chlog. Cuireann Sam Ó Guibhne an clár i láthair ag seinm ceoil leictreonaigh nach mbíonn le cloisteáil go minic sna clubanna nó ar an raidió. Is féidir leis an lucht éisteachta a bheith ag súil le ceol Íostempo, Dubstep, Teicneó, Ceol Tí, Electro Swing, Snagcheol, Ceol Suaimhneasach, Avant Garde agus gach saghas ceoil eile le gnéithe leictreonacha.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-taobh-eile/",
+      "featured_media_id": 4218,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Sam-O-Guibhne-1.png",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 212,
+      "slug": "pcp-ina-shui",
+      "title": "PCP ina Shuí",
+      "excerpt": "Ag seinm meascán mearaí den cheol damhsa is nua-aimseartha dá bhfuil le cloisteáil. Ina theannta sin, ruathar rua siar bóithrín staire an damhsacheol chun cuairt a thabhairt ar Calypso féin, chomh maith le Caibre, Klaidhsmir, agus eile nach iad. Seó thar a bheith caol le leathan le neart nodanna stylisticallaí",
+      "description": "Ag seinm meascán mearaí den cheol damhsa is nua-aimseartha dá bhfuil le cloisteáil. Ina theannta sin, ruathar rua siar bóithrín staire an damhsacheol chun cuairt a thabhairt ar Calypso féin, chomh maith le Caibre, Klaidhsmir, agus eile nach iad. Seó thar a bheith caol le leathan le neart nodanna stylisticallaí i dtreo céillithe saor-chead isteach nó fág a’Bealach. Cloisfidh sibh aíonna mora le rá agus níos mó, ar na caschláir; ealaíontóirí ar nós Marcach Céirníní an Phutóg Scaoilte, Arainn ‘na Hucht mar Thaibhse Aaron, Má, Micillín Uafásach, Neil Langers Maith-go- Leor, agus daoine eile nar chualathas riamh orthu a beag nó a mhór mar Dj Rupture, Aaron Spectre, IF, Mike Dread agus Neil Landstrom",
+      "source_content_html": "<p>Ag seinm meascán mearaí den cheol damhsa is nua-aimseartha dá bhfuil le cloisteáil.</p>\n<p>Ina theannta sin, ruathar rua siar bóithrín staire an damhsacheol chun cuairt a thabhairt ar Calypso féin, chomh maith le Caibre, Klaidhsmir, agus eile nach iad.</p>\n<p>Seó thar a bheith caol le leathan le neart nodanna stylisticallaí i dtreo céillithe saor-chead isteach nó fág a’Bealach.</p>\n<p>Cloisfidh sibh aíonna mora le rá agus níos mó, ar na caschláir; ealaíontóirí ar nós Marcach Céirníní an Phutóg Scaoilte, Arainn ‘na Hucht mar Thaibhse Aaron, Má, Micillín Uafásach, Neil Langers Maith-go- Leor, agus daoine eile nar chualathas riamh orthu a beag nó a mhór mar Dj Rupture, Aaron Spectre, IF, Mike Dread agus Neil Landstrom</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/pcp-ina-shui/",
+      "featured_media_id": 4215,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/sandro-katalina-k1bO_VTiZSs-unsplash-scaled-1-1-768x467.jpg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 210,
+      "slug": "gach-treo",
+      "title": "Gach Treo",
+      "excerpt": "Cuireann an t-iar-Ollamh Anthony Cummins an clár ceoil domhanda Gach Treo i láthair gach Céadaoin ag meán lae, agus bíonn athchraoladh den chlár le cloisteáil gach maidin Déardaoin ag 11 r.n. agus arís ag 2 i.n. ar an Domhnach. Thosaigh Anthony mar láithreoir ar Raidió na Life in 2009 agus",
+      "description": "Cuireann an t-iar-Ollamh Anthony Cummins an clár ceoil domhanda Gach Treo i láthair gach Céadaoin ag meán lae, agus bíonn athchraoladh den chlár le cloisteáil gach maidin Déardaoin ag 11 r.n. agus arís ag 2 i.n. ar an Domhnach. Thosaigh Anthony mar láithreoir ar Raidió na Life in 2009 agus é ag obair mar léachtóir leighis i gColáiste Ríoga na Máinliá in Éirinn (CRM) i mBaile Átha Cliath. Chuaigh sé ar iasacht ó CRM go hOllscoil Perdana i Kuala Lumpur sa Mhalaeisia mar Ollamh Leighis Teaghlaigh idir 2014 & 2021. Lean sé ar aghaidh ag craoladh le Raidió na Life i rith an ama go raibh sé thar lear. D’fhill sé ar Éirinn in 2021 agus leanann sé ag cur Gach Treo i láthair ar Raidió na Life, leis an mbailiúchán ceoil domhanda is fearr a chloisfidh tú ar an raidió! Má tá iarratais agaibh seol chuig Anthony iad ag gachtreo@raidionalife.ie nó ar Twitter ag @Gach_Treo . Is féidir teacht ar sheinnliostaí na gclár ar Spotify .",
+      "source_content_html": "<p>Cuireann an t-iar-Ollamh Anthony Cummins an clár ceoil domhanda Gach Treo i láthair gach Céadaoin ag meán lae, agus bíonn athchraoladh den chlár le cloisteáil gach maidin Déardaoin ag 11 r.n. agus arís ag 2 i.n. ar an Domhnach.</p>\n<p>Thosaigh Anthony mar láithreoir ar Raidió na Life in 2009 agus é ag obair mar léachtóir leighis i gColáiste Ríoga na Máinliá in Éirinn (CRM) i mBaile Átha Cliath. Chuaigh sé ar iasacht ó CRM go hOllscoil Perdana i Kuala Lumpur sa Mhalaeisia mar Ollamh Leighis Teaghlaigh idir 2014 &amp; 2021. Lean sé ar aghaidh ag craoladh le Raidió na Life i rith an ama go raibh sé thar lear. D’fhill sé ar Éirinn in 2021 agus leanann sé ag cur Gach Treo i láthair ar Raidió na Life, leis an mbailiúchán ceoil domhanda is fearr a chloisfidh tú ar an raidió!</p>\n<p>Má tá iarratais agaibh seol chuig Anthony iad ag <a href=\"mailto:gachtreo@raidionalife.ie\">gachtreo@raidionalife.ie</a> nó ar Twitter ag <a href=\"https://twitter.com/gach_treo?lang=en\" target=\"_blank\" rel=\"noopener\">@Gach_Treo</a>.</p>\n<p>Is féidir teacht ar sheinnliostaí na gclár ar <a href=\"https://open.spotify.com/user/anthonygc?si=ef5bf5ac13254e94\" target=\"_blank\" rel=\"noopener\">Spotify</a>.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/gach-treo/",
+      "featured_media_id": 2534,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/AnthonyCummins-1-768x1407.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 43,
+          "name": "Ceol Domhanda"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 208,
+      "slug": "e-s-p",
+      "title": "E.S.P.",
+      "excerpt": "Gach seachtain ar E.S.P. cloisfidh tú an druma agus dord is fearr, le roinnt dubplates, ceol neamh-eisithe, agus ceol old skool caite isteach freisin. Leis an eolas is déanaí faoi céard atá ar siúl timpeall na tíre, agus meascáin taispeántais ó DJanna ó Éirinn, an Ríocht Aontaithe, agus ar fud",
+      "description": "Gach seachtain ar E.S.P. cloisfidh tú an druma agus dord is fearr, le roinnt dubplates , ceol neamh-eisithe, agus ceol old skool caite isteach freisin. Leis an eolas is déanaí faoi céard atá ar siúl timpeall na tíre, agus meascáin taispeántais ó DJanna ó Éirinn, an Ríocht Aontaithe, agus ar fud na cruinne, is ceann de na cláir Éireannacha Druma agus Dord is fearr é, ar an idirlíon nó ar an raidió.",
+      "source_content_html": "<p>Gach seachtain ar E.S.P. cloisfidh tú an druma agus dord is fearr, le roinnt <em>dubplates</em>, ceol neamh-eisithe, agus ceol <em>old skool</em> caite isteach freisin. Leis an eolas is déanaí faoi céard atá ar siúl timpeall na tíre, agus meascáin taispeántais ó DJanna ó Éirinn, an Ríocht Aontaithe, agus ar fud na cruinne, is ceann de na cláir Éireannacha Druma agus Dord is fearr é, ar an idirlíon nó ar an raidió.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/e-s-p/",
+      "featured_media_id": 88,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/pawel-czerwinski-fPN1w7bIuNU-unsplash-scaled-1-768x512.jpg",
+      "categories": [
+        {
+          "wordpress_id": 67,
+          "name": null
+        },
+        {
+          "wordpress_id": 59,
+          "name": null
+        }
+      ]
+    },
+    {
+      "wordpress_id": 206,
+      "slug": "an-fhuaim",
+      "title": "An Fhuaim",
+      "excerpt": "Tá An Fhuaim ar cheann den líon beag cláracha Drum n Bass ar na haertonnta, agus ceann de seónna dá leithéid is faide ar an bhfód. Is é Executive Steve atá i mbun láithreoireacht ar an gclár. Bí ag súil le scoth na oldskool flavas meascaithe le heisiúintí nua chomh",
+      "description": "Tá An Fhuaim ar cheann den líon beag cláracha Drum n Bass ar na haertonnta, agus ceann de seónna dá leithéid is faide ar an bhfód. Is é Executive Steve atá i mbun láithreoireacht ar an gclár. Bí ag súil le scoth na oldskool flavas meascaithe le heisiúintí nua chomh maith le rianta neamheisithe ó cheoltóirí dúchasacha agus Sasanacha. Ó am go chéile bíonn am sa sceideal d’aíonna a sheinneann cuid den cheol is fearr den tsaghas sin in Éirinn faoi láthair.",
+      "source_content_html": "<p>Tá An Fhuaim ar cheann den líon beag cláracha Drum n Bass ar na haertonnta, agus ceann de seónna dá leithéid is faide ar an bhfód. Is é Executive Steve atá i mbun láithreoireacht ar an gclár. Bí ag súil le scoth na oldskool flavas meascaithe le heisiúintí nua chomh maith le rianta neamheisithe ó cheoltóirí dúchasacha agus Sasanacha. Ó am go chéile bíonn am sa sceideal d’aíonna a sheinneann cuid den cheol is fearr den tsaghas sin in Éirinn faoi láthair.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-fhuaim/",
+      "featured_media_id": 85,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-ZE-a3E9aU3U-unsplash-1-scaled-1-768x512.jpg",
+      "categories": [
+        {
+          "wordpress_id": 49,
+          "name": "Druma agus Dord"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 202,
+      "slug": "mo-cheol-thu",
+      "title": "Mo Cheol Thú",
+      "excerpt": "Is sraith raidió nua ar Raidió na Life é Mo Cheol Thú, a théann amach gach oíche Aoine ag 7 i.n. Labhraíonn an láithreoir Seán Ó Dubhchon le haoi speisialta gach seachtain faoi roinnt de na hamhráin is tábhachtaí dóibh sa saol. Insíonn na haíonna scéalta na n-amhrán dúinn sula",
+      "description": "Is sraith raidió nua ar Raidió na Life é Mo Cheol Thú, a théann amach gach oíche Aoine ag 7 i.n. Labhraíonn an láithreoir Seán Ó Dubhchon le haoi speisialta gach seachtain faoi roinnt de na hamhráin is tábhachtaí dóibh sa saol. Insíonn na haíonna scéalta na n-amhrán dúinn sula n-éistimid leis na hamhráin iad féin. Cloisimid faoin bhrí agus tábhacht na n-amhrán go léir agus muid ag cur aithne níos fearr ar na haíonna speisialta sa chathaoir.",
+      "source_content_html": "<p>Is sraith raidió nua ar Raidió na Life é Mo Cheol Thú, a théann amach gach oíche Aoine ag 7 i.n. Labhraíonn an láithreoir Seán Ó Dubhchon le haoi speisialta gach seachtain faoi roinnt de na hamhráin is tábhachtaí dóibh sa saol. Insíonn na haíonna scéalta na n-amhrán dúinn sula n-éistimid leis na hamhráin iad féin. Cloisimid faoin bhrí agus tábhacht na n-amhrán go léir agus muid ag cur aithne níos fearr ar na haíonna speisialta sa chathaoir.</p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/rnl/mo-cheol-thu-le-ruairi-egan?utm_source=clipboard&amp;utm_campaign=wtshare&amp;utm_medium=widget&amp;utm_content=https%253A%252F%252Fsoundcloud.com%252Frnl%252Fmo-cheol-thu-le-ruairi-egan&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true\" width=\"100%\" height=\"auto\" frameborder=\"no\" scrolling=\"no\"></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/mo-cheol-thu/",
+      "featured_media_id": 29,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Mo-Cheol-Thú-Logo-1.png",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 191,
+      "slug": "failte-an-aingil",
+      "title": "Fáilte an Aingil",
+      "excerpt": "Rogha ceoil den scoth ó bhanríon an cheoil Aingeal Nic Aodha. Tá Aingeal ag láithriú le Raidió na Life le tamall fada. Ar an gclár seo, cloisfidh tú rogha áiltéarnach agus ceol den scoth!",
+      "description": "Rogha ceoil den scoth ó bhanríon an cheoil Aingeal Nic Aodha. Tá Aingeal ag láithriú le Raidió na Life le tamall fada. Ar an gclár seo, cloisfidh tú rogha áiltéarnach agus ceol den scoth!",
+      "source_content_html": "<p>Rogha ceoil den scoth ó bhanríon an cheoil Aingeal Nic Aodha. Tá Aingeal ag láithriú le Raidió na Life le tamall fada. Ar an gclár seo, cloisfidh tú rogha áiltéarnach agus ceol den scoth!</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/failte-an-aingil/",
+      "featured_media_id": 1601,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6585RNALIFECcrop.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 195,
+      "slug": "ar-an-imeall",
+      "title": "Ar an Imeall",
+      "excerpt": "Á chur i láthair ag Liam Mac Gabhann ar Raidió na Life ón mbliain 1998, tá Ar an Imeall ar cheann de na cláir raidió is uathúla dá bhfuil le cloisteáil ar na haerthonnta in Éirinn. Cloistear gach saghas ceoil ar Ar an Imeall – rac agus roll, rithim agus",
+      "description": "Á chur i láthair ag Liam Mac Gabhann ar Raidió na Life ón mbliain 1998, tá Ar an Imeall ar cheann de na cláir raidió is uathúla dá bhfuil le cloisteáil ar na haerthonnta in Éirinn. Cloistear gach saghas ceoil ar Ar an Imeall – rac agus roll, rithim agus gormacha, soul agus snagcheol, hip hap agus ceol Afracach, punc agus func; ceirníní ó thús an fichiú haois go dtí an lá atá inniu ann. Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"195\" class=\"elementor elementor-195\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-3761006c elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"3761006c\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-45c7b218\" data-id=\"45c7b218\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-3f1cfa4e elementor-widget elementor-widget-text-editor\" data-id=\"3f1cfa4e\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div class=\"x_elementToProof\">Á chur i láthair ag Liam Mac Gabhann ar Raidió na Life ón mbliain 1998, tá <em>Ar an Imeall</em> ar cheann de na cláir raidió is uathúla dá bhfuil le cloisteáil ar na haerthonnta in Éirinn.</div><div class=\"x_elementToProof\">Cloistear gach saghas ceoil ar <em>Ar an Imeall</em> – rac agus roll, rithim agus gormacha, soul agus snagcheol, hip hap agus ceol Afracach, punc agus func; ceirníní ó thús an fichiú haois go dtí an lá atá inniu ann.</div>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-9924b9f elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"9924b9f\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9866b9f\" data-id=\"9866b9f\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-f0ddbb6 elementor-widget elementor-widget-html\" data-id=\"f0ddbb6\" data-element_type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t<iframe width=\"100%\" height=\"60\" src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fliam-smith2%2F\" frameborder=\"0\" allow=\"encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;\" ></iframe>\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-1331467 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"1331467\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9f3a56f\" data-id=\"9f3a56f\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-8ce45ea elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"8ce45ea\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-31e017f\" href=\"https://www.instagram.com/liamsmithmacgabhann?utm_source=ig_web_button_share_sheet&#038;igsh=cmgzaWgyOGJzMzN2\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/ar-an-imeall/",
+      "featured_media_id": 1633,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6512RNALIFEcrop.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 792,
+          "name": "Eicléictiúil"
+        },
+        {
+          "wordpress_id": 50,
+          "name": "Pop / Rac"
+        },
+        {
+          "wordpress_id": 55,
+          "name": "Snagcheol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 182,
+      "slug": "ceol-le-fear-an-phortaigh",
+      "title": "Ceol le Fear an Phortaigh",
+      "excerpt": "Is meascán leathan de cheol a bhíonn le cloisteáil ar an gclár seo. Go hiondúil bíonn ceol tíre (folk) na hÉireann, ceol traidisiúnta agus amhráin ar an sean-nós le cloisteáil. Tá seans maith go gcloisfí ceol tíre/tuaithe (country), rac agus pop agus go leor eile. Tá dúil ag Niall san",
+      "description": "Tá meascán leathan ceoil ag an seó Ceol le Fear an Phortaigh a bhíonn á chur i láthair ag Niall Ó Hurlin. Ach de ghnáth cloisfear ceol folk na hÉireann, ceol trad agus sean nós. Anois s’ aríst, cloisfear ceol tíre, rac, pop agus rap caithe isteach isteach. Is as Laois é Niall. Is breá leis toastie cáise, caife, piontaí, pocannaí, agus a bheith ag siúl ar an bportach lena chuid madraí agus a bhean. Instagram",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"182\" class=\"elementor elementor-182\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-310c85f elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"310c85f\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4611ae98\" data-id=\"4611ae98\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-5b48c637 elementor-widget elementor-widget-text-editor\" data-id=\"5b48c637\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<div>Tá meascán leathan ceoil ag an seó Ceol le Fear an Phortaigh a bhíonn á chur i láthair ag Niall Ó Hurlin. Ach de ghnáth cloisfear ceol folk na hÉireann, ceol trad agus sean nós. Anois s’ aríst, cloisfear ceol tíre, rac, pop agus rap caithe isteach isteach.</div>\r\n<div></div>\r\n<div>Is as Laois é Niall. Is breá leis <em>toastie</em> cáise, caife, piontaí, pocannaí, agus a bheith ag siúl ar an bportach lena chuid madraí agus a bhean.</div>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-5cc0152 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"5cc0152\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b1f743d\" data-id=\"b1f743d\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-5a303c1 elementor-widget elementor-widget-html\" data-id=\"5a303c1\" data-element_type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t<iframe width=\"100%\" height=\"60\" src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2Fniall-%25C3%25B3-hurlin%2F\" frameborder=\"0\" allow=\"encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;\" ></iframe>\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-3ece6e1 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"3ece6e1\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8e1f75b\" data-id=\"8e1f75b\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-c77853f elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"c77853f\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-6d19863\" href=\"https://www.instagram.com/niallohurlin?igsh=dTdpcno5bWhzbmJn&#038;utm_source=qr\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/ceol-le-fear-an-phortaigh/",
+      "featured_media_id": 2528,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/NaillOHurlin-768x960.png",
+      "categories": [
+        {
+          "wordpress_id": 786,
+          "name": "Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 173,
+      "slug": "an-spota-dubh",
+      "title": "An Spota Dubh",
+      "excerpt": "Éist leis an Spota Dubh, Clár spóirt le Cárthach Bán Breathnach agus Cian Ó Griallais gach maidin Aoine. Bíonn agallaimh le haíonna ó shaol an spóirt. cómhrá agus neart eile acu ag plé scéalta spóirt na seachtaine. Bíonn an clár ar fáil ar iTunes agus ar Soundcloud chomh maith. Raidió",
+      "description": "Éist leis an Spota Dubh, Clár spóirt le Cárthach Bán Breathnach agus Cian Ó Griallais gach maidin Aoine. Bíonn agallaimh le haíonna ó shaol an spóirt. cómhrá agus neart eile acu ag plé scéalta spóirt na seachtaine. Bíonn an clár ar fáil ar iTunes agus ar Soundcloud chomh maith. Raidió na Life · An Spota Dubh",
+      "source_content_html": "<p>Éist leis an Spota Dubh, Clár spóirt le Cárthach Bán Breathnach agus Cian Ó Griallais gach maidin Aoine.</p>\n<p>Bíonn agallaimh le haíonna ó shaol an spóirt. cómhrá agus neart eile acu ag plé scéalta spóirt na seachtaine.</p>\n<p>Bíonn an clár ar fáil ar iTunes agus ar Soundcloud chomh maith.</p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/432751959&amp;color=%2352a319&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true\" width=\"100%\" height=\"300\" frameborder=\"no\" scrolling=\"no\"></iframe></p>\n<div style=\"font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;\"><a style=\"color: #cccccc; text-decoration: none;\" title=\"Raidió na Life\" href=\"https://soundcloud.com/rnl\" target=\"_blank\" rel=\"noopener\">Raidió na Life</a> · <a style=\"color: #cccccc; text-decoration: none;\" title=\"An Spota Dubh\" href=\"https://soundcloud.com/rnl/sets/an-spota-dubh\" target=\"_blank\" rel=\"noopener\">An Spota Dubh</a></div>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-spota-dubh/",
+      "featured_media_id": 1953,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/sporta-dubh-500.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        },
+        {
+          "wordpress_id": 56,
+          "name": "Spórt"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 168,
+      "slug": "snn-scribhneoiri-na-namhran",
+      "title": "SNN – Scríbhneoirí na nAmhrán",
+      "excerpt": "Ar an gclár seo, cloistear na cumadóirí is fearr sa réimse amhránaí/scríbhneoir – daoine cosúil le Paul Simon, Dylan, Joni Mitchell, Jimmy McCarthy, Randy Newman, Jimmy Webb, agus na mílte eile nach iad. Craoltar an clár seo ar stáisiúin raidió phobail ar fud na tíre.",
+      "description": "Ar an gclár seo, cloistear na cumadóirí is fearr sa réimse amhránaí/scríbhneoir – daoine cosúil le Paul Simon, Dylan, Joni Mitchell, Jimmy McCarthy, Randy Newman, Jimmy Webb, agus na mílte eile nach iad. Craoltar an clár seo ar stáisiúin raidió phobail ar fud na tíre.",
+      "source_content_html": "<p>Ar an gclár seo, cloistear na cumadóirí is fearr sa réimse amhránaí/scríbhneoir – daoine cosúil le Paul Simon, Dylan, Joni Mitchell, Jimmy McCarthy, Randy Newman, Jimmy Webb, agus na mílte eile nach iad.</p>\n<p>Craoltar an clár seo ar stáisiúin raidió phobail ar fud na tíre.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/snn-scribhneoiri-na-namhran/",
+      "featured_media_id": 4221,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/diane-picchiottino-CCTFUpja7mo-unsplash-scaled-1-1536x1024-1-768x512.jpg",
+      "categories": [
+        {
+          "wordpress_id": 786,
+          "name": "Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 166,
+      "slug": "tuairisc",
+      "title": "Tuairisc",
+      "excerpt": "Le cúig bliana déag anuas tá Eoin Ó Fearghail agus Liam Mac Amhlaigh ag cíoradh na nuachta, idir phlé agus dhíospóireacht, chun lón intinne a sholáthar d’éisteoirí an stáisiúin go seachtainiúil ar a 7:00 i.n gach Máirt. Ní fhanann aon chuid de chúrsaí reatha na tíre slán ó ghrinn anailís",
+      "description": "Le cúig bliana déag anuas tá Eoin Ó Fearghail agus Liam Mac Amhlaigh ag cíoradh na nuachta, idir phlé agus dhíospóireacht, chun lón intinne a sholáthar d’éisteoirí an stáisiúin go seachtainiúil ar a 7:00 i.n gach Máirt. Ní fhanann aon chuid de chúrsaí reatha na tíre slán ó ghrinn anailís na beirte. Dírítear ar chúrsaí reatha, polaitíocht dhomhanda, na meáin chumarsáide, cúrsaí oideachais, spórt agus na healaíona. B’uathu siúd a tháinig an tsraith cláracha Cinnirí sa bhliain 2008, Leoin an Tíogair & Cultúr na Cathrach sa bhliain 2010 agus Oidhreacht an Rachmais sa bhliain 2011 ar Raidió na Life 106.4 FM agus cuireadh tús lena ngaol leis an stáisiún le clár amháin seachtainiúil sa tsraith An Meangadh Mór in 2001. Bígí linn uair sa tseachtain don tráchtaireacht is leithne sna meáin ar shaol reatha na tíre.",
+      "source_content_html": "<p>Le cúig bliana déag anuas tá Eoin Ó Fearghail agus Liam Mac Amhlaigh ag cíoradh na nuachta, idir phlé agus dhíospóireacht, chun lón intinne a sholáthar d’éisteoirí an stáisiúin go seachtainiúil ar a 7:00 i.n gach Máirt.</p>\n<p>Ní fhanann aon chuid de chúrsaí reatha na tíre slán ó ghrinn anailís na beirte.</p>\n<p>Dírítear ar chúrsaí reatha, polaitíocht dhomhanda, na meáin chumarsáide, cúrsaí oideachais, spórt agus na healaíona.</p>\n<p>B’uathu siúd a tháinig an tsraith cláracha <em>Cinnirí</em> sa bhliain 2008, <em>Leoin an Tíogair</em> &amp; <em>Cultúr na Cathrach</em> sa bhliain 2010 agus <em>Oidhreacht an Rachmais</em> sa bhliain 2011 ar Raidió na Life 106.4 FM agus cuireadh tús lena ngaol leis an stáisiún le clár amháin seachtainiúil sa tsraith <em>An Meangadh Mór</em> in 2001.</p>\n<p>Bígí linn uair sa tseachtain don tráchtaireacht is leithne sna meáin ar shaol reatha na tíre.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/tuairisc/",
+      "featured_media_id": 1759,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 790,
+          "name": "Nuacht & Cúrsaí Reatha"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 164,
+      "slug": "brusanta-binn",
+      "title": "Brusanta Binn",
+      "excerpt": "Cloisfidh sibh ceol ar ardchaighdeán ar Brusanta Binn, ó eisiúintí úrnua ceoil tí go seoda dioscó, gach rian dírithe i gconaí ar an urlár rince. Léim isteach! Tá cáil ar Echo Tango as fuinneamh agus spiorad a chuid seónna, a chuireann sluaite fud fad na cathrach i mbun damhsa.",
+      "description": "Cloisfidh sibh ceol ar ardchaighdeán ar Brusanta Binn, ó eisiúintí úrnua ceoil tí go seoda dioscó, gach rian dírithe i gconaí ar an urlár rince. Léim isteach! Tá cáil ar Echo Tango as fuinneamh agus spiorad a chuid seónna, a chuireann sluaite fud fad na cathrach i mbun damhsa.",
+      "source_content_html": "<p>Cloisfidh sibh ceol ar ardchaighdeán ar Brusanta Binn, ó eisiúintí úrnua ceoil tí go seoda dioscó, gach rian dírithe i gconaí ar an urlár rince. Léim isteach! Tá cáil ar Echo Tango as fuinneamh agus spiorad a chuid seónna, a chuireann sluaite fud fad na cathrach i mbun damhsa.</p>\n<p><iframe src=\"https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;feed=%2Fgarret-dunne%2F\" width=\"100%\" height=\"120\" frameborder=\"0\"></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/brusanta-binn/",
+      "featured_media_id": 150,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Garret-Dunne-1-768x512.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 153,
+      "slug": "an-meangadh-mor",
+      "title": "An Meangadh Mór",
+      "excerpt": "Seó am tiomána Raidió na Life is ea An Meangadh Mór atá á chraoladh ar an stáisiún ón Luan go dtí an Aoine ó 4:30 i.n. go dtína 6 i.n. ó bhlianta tosaí an stáisiúin. Bíonn nuacht, tráchteolas, scoth an cheoil agus go leor eile le cloisteáil ar an gclár,",
+      "description": "Seó am tiomána Raidió na Life is ea An Meangadh Mór atá á chraoladh ar an stáisiún ón Luan go dtí an Aoine ó 4:30 i.n. go dtína 6 i.n. ó bhlianta tosaí an stáisiúin. Bíonn nuacht, tráchteolas, scoth an cheoil agus go leor eile le cloisteáil ar an gclár, a chuireann láithreoir éagsúil i láthair chuile lá.",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"153\" class=\"elementor elementor-153\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-13eab559 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"13eab559\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1ad47e2c\" data-id=\"1ad47e2c\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-4d2f3161 elementor-widget elementor-widget-text-editor\" data-id=\"4d2f3161\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<p>Seó am tiomána Raidió na Life is ea An Meangadh Mór atá á chraoladh ar an stáisiún ón Luan go dtí an Aoine ó 4:30 i.n. go dtína 6 i.n. ó bhlianta tosaí an stáisiúin.</p><p>Bíonn nuacht, tráchteolas, scoth an cheoil agus go leor eile le cloisteáil ar an gclár, a chuireann láithreoir éagsúil i láthair chuile lá.</p>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-f89dc4f elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"f89dc4f\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-9b077e5\" data-id=\"9b077e5\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap\">\n\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-4c6430d elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"4c6430d\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-95517e7\" data-id=\"95517e7\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-091f2a6 elementor-widget elementor-widget-text-editor\" data-id=\"091f2a6\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<iframe width=\"100%\" height=\"60\" src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&#038;mini=1&#038;light=1&#038;feed=%2Fmeangadhmor%2F\" frameborder=\"0\" allow=\"encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;\" ></iframe>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-mor/",
+      "featured_media_id": 80,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-bKESVqfxass-unsplash-scaled-1-768x512.jpg",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 149,
+      "slug": "an-meangadh-beag",
+      "title": "An Meangadh Beag",
+      "excerpt": "Cuireann An Meangadh Beag tús deas réchúiseach le do thráthnóna, le tú a ullmhú don Meangadh Mór a thiocfaidh ar d’aghaidh, agus a thiocfaidh ar an aer, ina dhiaidh! Seó ceoil don chuid is mó, le beagáinín cainte, is ea An Meangadh Beag. Craoltar An Meangadh Beag óna 3:30 go",
+      "description": "Cuireann An Meangadh Beag tús deas réchúiseach le do thráthnóna, le tú a ullmhú don Meangadh Mór a thiocfaidh ar d’aghaidh, agus a thiocfaidh ar an aer, ina dhiaidh! Seó ceoil don chuid is mó, le beagáinín cainte, is ea An Meangadh Beag. Craoltar An Meangadh Beag óna 3:30 go dtí na 4:30 gach lá ón Luan go dtí an Aoine, le láithreoir éagsúil os comhair an mhicreafóin gach lá. Pop-cheol agus rac-cheol don chuid is mó a bhíonn le cloisteáil ar an gclár. Má tá suim agat a bheith linn mar chraoltóir ar an Meangadh Beag, déan teagmháil linn inniu.",
+      "source_content_html": "<p>Cuireann An Meangadh Beag tús deas réchúiseach le do thráthnóna, le tú a ullmhú don Meangadh Mór a thiocfaidh ar d’aghaidh, agus a thiocfaidh ar an aer, ina dhiaidh!</p>\n<p>Seó ceoil don chuid is mó, le beagáinín cainte, is ea An Meangadh Beag. Craoltar An Meangadh Beag óna 3:30 go dtí na 4:30 gach lá ón Luan go dtí an Aoine, le láithreoir éagsúil os comhair an mhicreafóin gach lá. Pop-cheol agus rac-cheol don chuid is mó a bhíonn le cloisteáil ar an gclár.</p>\n<p>Má tá suim agat a bheith linn mar chraoltóir ar an Meangadh Beag, déan teagmháil linn inniu.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/an-meangadh-beag/",
+      "featured_media_id": 1917,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/aron-visuals-bZZp1PmHI0E-unsplash-768x528.jpg",
+      "categories": [
+        {
+          "wordpress_id": 40,
+          "name": "Caint & Ceol"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 139,
+      "slug": "guth-aduaidh-scoth-raidio-failte",
+      "title": "Guth Aduaidh – Scoth na Seachtaine Raidió Fáilte",
+      "excerpt": "Irischlár le hEoghan Ó Néill ó Raidió Fáilte. Cuireann Eoghan bailiúchán de na scéalta móra a bhí á gclúdach ar Raidió Fáilte i rith na seachtaine inár láthair ar Raidió na Life. Bíonn béim faoi leith ar na scéalta reatha atá ag dó na geirbe i mBéal Feirste agus i",
+      "description": "Irischlár le hEoghan Ó Néill ó Raidió Fáilte. Cuireann Eoghan bailiúchán de na scéalta móra a bhí á gclúdach ar Raidió Fáilte i rith na seachtaine inár láthair ar Raidió na Life. Bíonn béim faoi leith ar na scéalta reatha atá ag dó na geirbe i mBéal Feirste agus i dTuaisceart Éireann. Sa chomhthogra seo idir Raidió na Life agus Raidió Fáilte, tugaimid Guth Aduaidh go lucht éisteachta Bhaile Átha Cliath. Instagram Link",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"139\" class=\"elementor elementor-139\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-25bf77dd elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"25bf77dd\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1753519d\" data-id=\"1753519d\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-cb96fd8 elementor-widget elementor-widget-text-editor\" data-id=\"cb96fd8\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\tIrischlár le hEoghan Ó Néill ó Raidió Fáilte. Cuireann Eoghan bailiúchán de na scéalta móra a bhí á gclúdach ar Raidió Fáilte i rith na seachtaine inár láthair ar Raidió na Life. Bíonn béim faoi leith ar na scéalta reatha atá ag dó na geirbe i mBéal Feirste agus i dTuaisceart Éireann.\r\n\r\nSa chomhthogra seo idir Raidió na Life agus Raidió Fáilte, tugaimid Guth Aduaidh go lucht éisteachta Bhaile Átha Cliath.\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-a1e090f elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"a1e090f\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e444931\" data-id=\"e444931\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-e9fc1b5 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"e9fc1b5\" data-element_type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-0edbea8\" href=\"https://www.instagram.com/raidiofailte/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<i class=\"fab fa-instagram\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-link elementor-repeater-item-6991911\" href=\"https://raidiofailte.com/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Link</span>\n\t\t\t\t\t\t<i class=\"fas fa-link\"></i>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/guth-aduaidh-scoth-raidio-failte/",
+      "featured_media_id": 1288,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/107FM-logo.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 794,
+          "name": null
+        }
+      ]
+    },
+    {
+      "wordpress_id": 133,
+      "slug": "ar-chruth-an-phiorra",
+      "title": "Ar Chruth an Phiorra",
+      "excerpt": "Cuireann an buíon ‘Pear’ – beirt DJ ó Bhaile Átha Cliath, Fionn Ó Fathaigh agus Naomhán Jio, an clár ‘Ar Chruth an Phiorra’ i láthair gach oíche Luain ag a 10 ar Raidió na Life. Sa bhreis ar a gcuid seiteanna féin a sheinm ar an gclár, tugann Fionn agus",
+      "description": "Cuireann an buíon ‘Pear’ – beirt DJ ó Bhaile Átha Cliath, Fionn Ó Fathaigh agus Naomhán Jio, an clár ‘Ar Chruth an Phiorra’ i láthair gach oíche Luain ag a 10 ar Raidió na Life. Sa bhreis ar a gcuid seiteanna féin a sheinm ar an gclár, tugann Fionn agus Naomhán aíonna isteach chuig an stiúideo ó ar fud Bhaile Átha Cliath chun an clár a chomhláithriú leo freisin. Ó Dioscó go Ceol Tí (House) go Teicneó agus gach rud idir eatarthu – bíonn sé go léir le cloisteáil ar ‘Ar Chruth an Phiorra’.",
+      "source_content_html": "<p>Cuireann an buíon ‘Pear’ – beirt DJ ó Bhaile Átha Cliath, Fionn Ó Fathaigh agus Naomhán Jio, an clár ‘Ar Chruth an Phiorra’ i láthair gach oíche Luain ag a 10 ar Raidió na Life. Sa bhreis ar a gcuid seiteanna féin a sheinm ar an gclár, tugann Fionn agus Naomhán aíonna isteach chuig an stiúideo ó ar fud Bhaile Átha Cliath chun an clár a chomhláithriú leo freisin. Ó Dioscó go Ceol Tí (House) go Teicneó agus gach rud idir eatarthu – bíonn sé go léir le cloisteáil ar ‘Ar Chruth an Phiorra’.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/ar-chruth-an-phiorra/",
+      "featured_media_id": 134,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Ar-Chruth-Phiorra.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 126,
+      "slug": "baile-func",
+      "title": "Baile Func",
+      "excerpt": "Is é Caomhán Mac Con Iomaire láithreoir Baile Func, clár a dhíríonn ar cheol sa stíl func! Gach Domhnach ag a 6, cloisfidh sibh réimse leathan func ó na seascaidí go dtí na hochtóidí. Beidh grúpaí ar nós ‘Parliament’, ‘Sly and the Family Stone’, ‘Commodores’, ‘Stevie Wonder’ agus ‘The Gap",
+      "description": "Is é Caomhán Mac Con Iomaire láithreoir Baile Func , clár a dhíríonn ar cheol sa stíl func! Gach Domhnach ag a 6, cloisfidh sibh réimse leathan func ó na seascaidí go dtí na hochtóidí. Beidh grúpaí ar nós ‘Parliament’, ‘Sly and the Family Stone’, ‘Commodores’, ‘Stevie Wonder’ agus ‘The Gap Band’ le cloisteáil gach seachtain chomh maith le grúpaí func iontacha eile.",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"126\" class=\"elementor elementor-126\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-642e133 elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"642e133\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5ce348f1\" data-id=\"5ce348f1\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-7bc120e elementor-widget elementor-widget-text-editor\" data-id=\"7bc120e\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<p>Is é Caomhán Mac Con Iomaire láithreoir <i>Baile Func</i>, clár a dhíríonn ar cheol sa stíl func! Gach Domhnach ag a 6, cloisfidh sibh réimse leathan func ó na seascaidí go dtí na hochtóidí. Beidh grúpaí ar nós ‘Parliament’, ‘Sly and the Family Stone’, ‘Commodores’, ‘Stevie Wonder’ agus ‘The Gap Band’ le cloisteáil gach seachtain chomh maith le grúpaí func iontacha eile.</p><p><iframe title=\"Caomhán Mac Con Iomaire\" width=\"100%\" height=\"180\" src=\"https://www.mixcloud.com/widget/iframe/?feed=https%3A%2F%2Fwww.mixcloud.com%2Fcaomh%25C3%25A1n-mac-con-iomaire%2F&amp;hide_cover=1\" frameborder=\"0\"></iframe></p>\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/baile-func/",
+      "featured_media_id": 127,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/baile-func.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 784,
+          "name": "Ceol Func"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 123,
+      "slug": "amhrain-aoibhin",
+      "title": "Amhráin Aoibhín",
+      "excerpt": "Clár lán de cheol ailtéarnach le béim faoi leith ar cheoltóirí Éireannacha, eolas faoi gigeanna áitiúla, agallaimh agus seisiún beo sa stiúideo. Téigh i dteagmháil trí rp nó gliog @officialleevee má tá demo agat gur mhaith leat a chloisteáil ar na haerthonnta nó teacht isteach do seisiún beo!",
+      "description": "Clár lán de cheol ailtéarnach le béim faoi leith ar cheoltóirí Éireannacha, eolas faoi gigeanna áitiúla, agallaimh agus seisiún beo sa stiúideo. Téigh i dteagmháil trí rp nó gliog @officialleevee má tá demo agat gur mhaith leat a chloisteáil ar na haerthonnta nó teacht isteach do seisiún beo!",
+      "source_content_html": "<p>Clár lán de cheol ailtéarnach le béim faoi leith ar cheoltóirí Éireannacha, eolas faoi gigeanna áitiúla, agallaimh agus seisiún beo sa stiúideo. Téigh i dteagmháil trí rp nó gliog @officialleevee má tá demo agat gur mhaith leat a chloisteáil ar na haerthonnta nó teacht isteach do seisiún beo!</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/amhrain-aoibhin/",
+      "featured_media_id": 124,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/amhrain-aoibhin-768x768.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        },
+        {
+          "wordpress_id": 50,
+          "name": "Pop / Rac"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 120,
+      "slug": "mall-iseal",
+      "title": "Mall Íseal",
+      "excerpt": "Cuireann Alan Ó Cuilinn seó ceoil i láthair gach Máirt ina mbíonn réimse leathan ceoil le cloisteáil ag brath ar an aimsir!",
+      "description": "Cuireann Alan Ó Cuilinn seó ceoil i láthair gach Máirt ina mbíonn réimse leathan ceoil le cloisteáil ag brath ar an aimsir!",
+      "source_content_html": "<p>Cuireann Alan Ó Cuilinn seó ceoil i láthair gach Máirt ina mbíonn  réimse  leathan ceoil le cloisteáil  ag brath ar an aimsir!</p>\n<p><iframe src=\"https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;feed=%2Fanmalliseal%2Fmall220524%2F\" width=\"100%\" height=\"60\" frameborder=\"0\"></iframe></p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/mall-iseal/",
+      "featured_media_id": 121,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/anton-ponomarev-vyzDsy5whUo-unsplash-760x507-1-756x504.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 778,
+          "name": "Disco"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 115,
+      "slug": "electricitat",
+      "title": "Electricitat",
+      "excerpt": "Electricitat (Leictreachas en irlandès) és un programa musical setmanal presentat en català a Raidió na Life, Dublín. Està enfocat en la música independent, abarcant des de l’electrònica fins a la música rock o folk i altres gèneres. El programa posa èmfasi en les novetats internacionals, amb una forta aposta pels",
+      "description": "Electricitat (Leictreachas en irlandès) és un programa musical setmanal presentat en català a Raidió na Life, Dublín. Està enfocat en la música independent, abarcant des de l’electrònica fins a la música rock o folk i altres gèneres. El programa posa èmfasi en les novetats internacionals, amb una forta aposta pels artistes irlandesos i la vibrant escena de concerts a la capital de la República d’Irlanda. Clár ceoil seachtainiúil a chuirtear i láthair trí Chatalóinis is ea Electricitat (Leictreachas), le fócas speisialta ar cheol neamhspleách, ag clúdú seánraí ó rac-cheol go ceol leictreonach agus ceol tíre. Cuirtear béim ar leith ar eisiúintí nua idirnáisiúnta, le fócas ar leith ar cheoltóirí Éireannacha agus ar dhomhan an cheoil bheo i mBaile Átha Cliath.",
+      "source_content_html": "\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"115\" class=\"elementor elementor-115\">\n\t\t\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-6111385b elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"6111385b\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-c78f8ca\" data-id=\"c78f8ca\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-110dbb62 elementor-widget elementor-widget-text-editor\" data-id=\"110dbb62\" data-element_type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\tElectricitat (Leictreachas en irlandès) és un programa musical setmanal presentat en català a Raidió na Life, Dublín. Està enfocat en la música independent, abarcant des de l’electrònica fins a la música rock o folk i altres gèneres. El programa posa èmfasi en les novetats internacionals, amb una forta aposta pels artistes irlandesos i la vibrant escena de concerts a la capital de la República d’Irlanda.\r\n\r\nClár ceoil seachtainiúil a chuirtear i láthair trí Chatalóinis is ea Electricitat (Leictreachas), le fócas speisialta ar cheol neamhspleách, ag clúdú seánraí ó rac-cheol go ceol leictreonach agus ceol tíre. Cuirtear béim ar leith ar eisiúintí nua idirnáisiúnta, le fócas ar leith ar cheoltóirí Éireannacha agus ar dhomhan an cheoil bheo i mBaile Átha Cliath.\r\n\r\n&nbsp;\r\n\r\n&nbsp;\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t<section class=\"elementor-section elementor-top-section elementor-element elementor-element-dda3aaf elementor-section-boxed elementor-section-height-default elementor-section-height-default\" data-id=\"dda3aaf\" data-element_type=\"section\">\n\t\t\t\t\t\t<div class=\"elementor-container elementor-column-gap-default\">\n\t\t\t\t\t<div class=\"elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a897ddf\" data-id=\"a897ddf\" data-element_type=\"column\">\n\t\t\t<div class=\"elementor-widget-wrap elementor-element-populated\">\n\t\t\t\t\t\t<div class=\"elementor-element elementor-element-80b6130 elementor-widget elementor-widget-html\" data-id=\"80b6130\" data-element_type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t<div class=\"elementor-widget-container\">\n\t\t\t<iframe width=\"100%\" height=\"60\" src=\"https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&autoplay=1&feed=%2Felectricitat%2F\" frameborder=\"0\" allow=\"encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;\" ></iframe>\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t</div>\n\t\t</section>\n\t\t\t\t</div>\n\t\t",
+      "source_url": "https://www.raidionalife.ie/shows/electricitat/",
+      "featured_media_id": 31,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/electricitat-768x614.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 112,
+      "slug": "scoth-seachtaine",
+      "title": "Fios Feasa: Scoth na Seachtaine",
+      "excerpt": "Gach seachtain tugann Rossa Ó Sioradáin sracfhéachaint siar ar a rogha agallaimh agus scéalta ó chláir chainte Raidió na Life. Bíonn an uile ghné le cloisteáil ar Scoth na Seachtaine, idir scéalta nuachta, gné-scéalta, agallaimh le daoine móra le rá, seisiúin bheo sa stiúideo agus a lán scéalta eile nach",
+      "description": "Gach seachtain tugann Rossa Ó Sioradáin sracfhéachaint siar ar a rogha agallaimh agus scéalta ó chláir chainte Raidió na Life. Bíonn an uile ghné le cloisteáil ar Scoth na Seachtaine, idir scéalta nuachta, gné-scéalta, agallaimh le daoine móra le rá, seisiúin bheo sa stiúideo agus a lán scéalta eile nach iad. Is deis atá i Scoth na Seachtaine d’éinne a chaill amach ar chlár nó ar mhír le linn na seachtaine iad féin a thabhairt suas chun dáta ar na hábhair a craoladh ar an stáisiún i gcaitheamh na seachtaine. Más maith leat teagmháil a dhéanamh leis an bhfoireann faoin gclár, seol ríomhphost chuig rossa@raidionalife.ie.",
+      "source_content_html": "<p>Gach seachtain tugann Rossa Ó Sioradáin sracfhéachaint siar ar a rogha agallaimh agus scéalta ó chláir chainte Raidió na Life.</p>\n<p>Bíonn an uile ghné le cloisteáil ar Scoth na Seachtaine, idir scéalta nuachta, gné-scéalta, agallaimh le daoine móra le rá, seisiúin bheo sa stiúideo agus a lán scéalta eile nach iad.</p>\n<p>Is deis atá i Scoth na Seachtaine d’éinne a chaill amach ar chlár nó ar mhír le linn na seachtaine iad féin a thabhairt suas chun dáta ar na hábhair a craoladh ar an stáisiún i gcaitheamh na seachtaine.</p>\n<p>Más maith leat teagmháil a dhéanamh leis an bhfoireann faoin gclár, seol ríomhphost chuig rossa@raidionalife.ie.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/scoth-seachtaine/",
+      "featured_media_id": null,
+      "artwork_url": null,
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 109,
+      "slug": "clair-choimisiunaithe",
+      "title": "Cláir Choimisiúnaithe",
+      "excerpt": "Tá líon mór clár coimisiúnaithe léirithe ag Raidió na Life thar na blianta le cúnamh maoinithe ón táille ceadúnas teililfíse trí chiste craolacháin Fuaim agus Fís, arna riaradh ag Coimisiún na Meán (Údarás Craolacháin na hÉireann roimhe). Ón mbliain 2005, tá na cláir seo a leanas léirithe ag Raidió na",
+      "description": "Tá líon mór clár coimisiúnaithe léirithe ag Raidió na Life thar na blianta le cúnamh maoinithe ón táille ceadúnas teililfíse trí chiste craolacháin Fuaim agus Fís, arna riaradh ag Coimisiún na Meán (Údarás Craolacháin na hÉireann roimhe). Ón mbliain 2005, tá na cláir seo a leanas léirithe ag Raidió na Life le tacaíocht ón gciste: Mo Ghaelscoil Cultúr an Chiúnais Pobail Ghaeilge Éire 2016 Féilte Miasanna na Meánmhara Línte Life In Ómós do Phroinsias Ó Maonaigh Seó an Phobail Raidió na nÓg (Sraith 1 agus 2) Ceathrar le Ceithre Scór Dúnmharú a Mhuirnín Béalealaín An Stráinséir Filíocht na hArdteistiméireachta Prós (Plus) na hArdteistiméireachta An Caifé Liteartha Fuaimrian Nóra An tAthair Seosamh Mallin I Roinn dá gCuid Féin Is Ait an Mac an Saol An Cuimhin Leat? Sruth Ama",
+      "source_content_html": "<p>Tá líon mór clár coimisiúnaithe léirithe ag Raidió na Life thar na blianta le cúnamh maoinithe ón táille ceadúnas teililfíse trí chiste craolacháin Fuaim agus Fís, arna riaradh ag Coimisiún na Meán (Údarás Craolacháin na hÉireann roimhe).</p>\n<p>Ón mbliain 2005, tá na cláir seo a leanas léirithe ag Raidió na Life le tacaíocht ón gciste:</p>\n<ul>\n<li><em>Mo Ghaelscoil</em></li>\n<li><em>Cultúr an Chiúnais</em></li>\n<li><em>Pobail Ghaeilge</em></li>\n<li><em>Éire 2016</em></li>\n<li><em>Féilte</em></li>\n<li><em>Miasanna na Meánmhara</em></li>\n<li><em>Línte Life</em></li>\n<li><em>In Ómós do Phroinsias Ó Maonaigh</em></li>\n<li><em>Seó an Phobail</em></li>\n<li><em>Raidió na nÓg (Sraith 1 agus 2)</em></li>\n<li><em>Ceathrar le Ceithre Scór</em></li>\n<li><em>Dúnmharú a Mhuirnín</em></li>\n<li><em>Béalealaín</em></li>\n<li><em>An Stráinséir</em></li>\n<li><em>Filíocht na hArdteistiméireachta</em></li>\n<li><em>Prós (Plus) na hArdteistiméireachta</em></li>\n<li><em>An Caifé Liteartha</em></li>\n<li><em>Fuaimrian</em></li>\n<li><em>Nóra</em></li>\n<li><em>An tAthair Seosamh Mallin</em></li>\n<li><em>I Roinn dá gCuid Féin</em></li>\n<li><em>Is Ait an Mac an Saol</em></li>\n<li><em>An Cuimhin Leat?</em></li>\n<li><em>Sruth Ama</em></li>\n</ul>\n",
+      "source_url": "https://www.raidionalife.ie/shows/clair-choimisiunaithe/",
+      "featured_media_id": 110,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/micophone-purple-background-768x432.jpg",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 106,
+      "slug": "neuromantek",
+      "title": "Neuromantek",
+      "excerpt": "D’fhás Raidió Neuromantek as an gclub leictreonach seachtainiúil a reachtáladh i dtithe tábhairne éagsúla thart timpeall ar Bhaile Átha Cliath ó mhí Eanair 2002 go dtí mí na Nollag 2003, go hiondúil thuas staighre sa Thomas House. Tar éis don chlub teacht chun deiridh, chuir an bheirt a bhunaigh an",
+      "description": "D’fhás Raidió Neuromantek as an gclub leictreonach seachtainiúil a reachtáladh i dtithe tábhairne éagsúla thart timpeall ar Bhaile Átha Cliath ó mhí Eanair 2002 go dtí mí na Nollag 2003, go hiondúil thuas staighre sa Thomas House. Tar éis don chlub teacht chun deiridh, chuir an bheirt a bhunaigh an club, Dee Harvey agus Paul Watts tús leis an gclár raidió. I ndiaidh tamaill sheas Mick, deartháir Dee, agus Krossie isteach mar láitheoirí ar an gclár. Ón am sin ar aghaidh bhí aidhm ag an gclár ceol a sheinm nach raibh le cloisteáil ar chláracha eile (nó ceol nach raibh sé de mhisneach acu a sheinm), ag súil go gcloisfeadh ár n-éisteoirí rud éigin a thaithneodh leo sa phróiseas.",
+      "source_content_html": "<p>D’fhás Raidió Neuromantek as an gclub leictreonach seachtainiúil a reachtáladh i dtithe tábhairne éagsúla thart timpeall ar Bhaile Átha Cliath ó mhí Eanair 2002 go dtí mí na Nollag 2003, go hiondúil thuas staighre sa Thomas House. Tar éis don chlub teacht chun deiridh, chuir an bheirt a bhunaigh an club,</p>\n<p>Dee Harvey agus Paul Watts tús leis an gclár raidió. I ndiaidh tamaill sheas Mick, deartháir Dee, agus Krossie isteach mar láitheoirí ar an gclár. Ón am sin ar aghaidh bhí aidhm ag an gclár ceol a sheinm nach raibh le cloisteáil ar chláracha eile (nó ceol nach raibh sé de mhisneach acu a sheinm), ag súil go gcloisfeadh ár n-éisteoirí rud éigin a thaithneodh leo sa phróiseas.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/neuromantek/",
+      "featured_media_id": 76,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/alexander-popov-JhYnL-BiP18-unsplash-scaled-1-768x512.jpg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 778,
+          "name": "Disco"
+        },
+        {
+          "wordpress_id": 70,
+          "name": "Hip Hap / Rap"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 103,
+      "slug": "on-ioslach",
+      "title": "Ón Íoslach",
+      "excerpt": "Is clár ceoil sheachtainiúil é Ón Íoslach a théann ar seachrán chuig an íoslach glórach ina gcloistear rogha rianta ó na seánraí Grime, R&amp;G, Leictreonach agus House. Is é Dónal Ó Gallachóir a chuireann an clár i láthair agus déanann sé an seinnliosta ilchineálach a cheapadh gach seachtain. &lt;iframe",
+      "description": "Is clár ceoil sheachtainiúil é Ón Íoslach a théann ar seachrán chuig an íoslach glórach ina gcloistear rogha rianta ó na seánraí Grime, R&amp;G, Leictreonach agus House. Is é Dónal Ó Gallachóir a chuireann an clár i láthair agus déanann sé an seinnliosta ilchineálach a cheapadh gach seachtain. &lt;iframe width=”100%” height=”60″ src=”https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FDonalOG%2F” frameborder=”0″ &gt;&lt;/iframe&gt;",
+      "source_content_html": "<p>Is clár ceoil sheachtainiúil é Ón Íoslach a théann ar seachrán chuig an íoslach glórach ina gcloistear rogha rianta ó na seánraí Grime, R&amp;amp;G, Leictreonach agus House. Is é Dónal Ó Gallachóir a chuireann an clár i láthair agus déanann sé an seinnliosta ilchineálach a cheapadh gach seachtain.</p>\n<p>&nbsp;</p>\n<p>&lt;iframe width=&#8221;100%&#8221; height=&#8221;60&#8243; src=&#8221;https://www.mixcloud.com/widget/iframe/?hide_cover=1&amp;mini=1&amp;feed=%2FDonalOG%2F&#8221; frameborder=&#8221;0&#8243; &gt;&lt;/iframe&gt;</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/on-ioslach/",
+      "featured_media_id": 104,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/ÓnÍos-768x768.jpeg",
+      "categories": [
+        {
+          "wordpress_id": 44,
+          "name": "Ceol Leictreonach / Damhsa"
+        },
+        {
+          "wordpress_id": 49,
+          "name": "Druma agus Dord"
+        },
+        {
+          "wordpress_id": 51,
+          "name": "Neamhspleách / Ailtéarnach"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 100,
+      "slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "excerpt": "Is clár é Fada is Fairsing a tosaíodh ar Raidió na Life sa bhliain 2013 agus atá dírithe ar éispéiris daoine le Gaeilge fud fad na cruinne ó scéalta nuachta, go himeachtaí Gaeilge, agus scéalta pearsanta nó saoil daoine. Oibríonn Lisa Nic an Bhreithimh (sí/í) i gcúrsaí cumarsáide agus gníomhaíochta",
+      "description": "Is clár é Fada is Fairsing a tosaíodh ar Raidió na Life sa bhliain 2013 agus atá dírithe ar éispéiris daoine le Gaeilge fud fad na cruinne ó scéalta nuachta, go himeachtaí Gaeilge, agus scéalta pearsanta nó saoil daoine. Oibríonn Lisa Nic an Bhreithimh (sí/í) i gcúrsaí cumarsáide agus gníomhaíochta i mBaile Átha Cliath, áit arb as di ó dhúchas. Tá sí mar dheonaí le Raidió na Life ó bhí 2013 ann ag obair ar chláir tuairisce agus cúrsaí reatha. Oibríonn sí ar chúrsaí cumarsáide agus feasachta leis na catharnachtaí LADTA+ Equality for Children agus ShoutOut freisin. Raidió na Life · Fada is Fairsing",
+      "source_content_html": "<p>Is clár é Fada is Fairsing a tosaíodh ar Raidió na Life sa bhliain 2013 agus atá dírithe ar éispéiris daoine le Gaeilge fud fad na cruinne ó scéalta nuachta, go himeachtaí Gaeilge, agus scéalta pearsanta nó saoil daoine.</p>\n<p>Oibríonn Lisa Nic an Bhreithimh (sí/í) i gcúrsaí cumarsáide agus gníomhaíochta i mBaile Átha Cliath, áit arb as di ó dhúchas. Tá sí mar dheonaí le Raidió na Life ó bhí 2013 ann ag obair ar chláir tuairisce agus cúrsaí reatha. Oibríonn sí ar chúrsaí cumarsáide agus feasachta leis na catharnachtaí LADTA+ Equality for Children agus ShoutOut freisin.</p>\n<p><iframe src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/300758411&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true\" width=\"100%\" height=\"450\" frameborder=\"no\" scrolling=\"no\"></iframe></p>\n<div style=\"font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;\"><a style=\"color: #cccccc; text-decoration: none;\" title=\"Raidió na Life\" href=\"https://soundcloud.com/rnl\" target=\"_blank\" rel=\"noopener\">Raidió na Life</a> · <a style=\"color: #cccccc; text-decoration: none;\" title=\"Fada is Fairsing\" href=\"https://soundcloud.com/rnl/sets/fada-is-fairsing\" target=\"_blank\" rel=\"noopener\">Fada is Fairsing</a></div>\n",
+      "source_url": "https://www.raidionalife.ie/shows/fada-is-fairsing/",
+      "featured_media_id": 2396,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-768x768.jpg",
+      "categories": [
+        {
+          "wordpress_id": 39,
+          "name": "Caint"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 97,
+      "slug": "teach-na-tine-firehouse-skank",
+      "title": "Teach na Tine le Firehouse Skank",
+      "excerpt": "Tagann céad Roots Reggae Sound System na hÉireann ar an aer le scoth an Roots Reggae chuile seachtain. Curtha i láthair de réir uainíochta ag T-Woc, Tuathal, Enda Starr agus Dub Paul, beidh Firehouse Skank ag casadh togha an Reggae, ó Jamaican Foundation go stíleanna an 21ú Aois. Beidh aoí-roghnóirí",
+      "description": "Tagann céad Roots Reggae Sound System na hÉireann ar an aer le scoth an Roots Reggae chuile seachtain. Curtha i láthair de réir uainíochta ag T-Woc, Tuathal, Enda Starr agus Dub Paul, beidh Firehouse Skank ag casadh togha an Reggae, ó Jamaican Foundation go stíleanna an 21ú Aois. Beidh aoí-roghnóirí ar an seó ó am go ham ó Bhaile Átha Cliath, Éire agus níos faide i gcéin. Tá Firehouse Skank “ag cur an ‘Dub’ in Dublin” ó 1993. Tar éis a chéad bhunú chun seinm ag oícheanta carthanachta agus gníomhaíoch, thosaigh sé a chlub rialta Máirte, ar a bhfuil cáil anois, sa Parnell Mooney i samhradh na bliana sin – an chéad club reggae sa chathair! D’fhan sé ansin le breis is dhá bhliain roimh sheinnt in ionaid mórthimpeall BÁC agus Éireann, le hoíche mhíosúil i mBéal Feirste agus aoi-seinnt rialta ag oícheanta reggae i nGaillimh, Corcaigh, Luimneach, Dún Dealgan, Doire agus Cill Chainnigh. Thóg sé an chéad córas fuaime saincheaptha reggae sa tír atá cáil anois air dá chaighdeán glan fuaime le dordleibéalacha corraitheacha agus gach chineál éifeacht fuaime. Ta sé tar éis óstáil a dhéanamh ar mhór-ainmneacha Roots Reggae, ina measc Jah Shaka, Channel One, Disciples, Conscious Sounds, Revelation Sound, Vibronics, Rootical, Roots Ting, Manasseh, Zion Train, R.D.K., Brigadier Jerry (JA), Downbeat the Ruler (US) agus General Dotsie.",
+      "source_content_html": "<p>Tagann céad Roots Reggae Sound System na hÉireann ar an aer le scoth an Roots Reggae chuile seachtain. Curtha i láthair de réir uainíochta ag T-Woc, Tuathal, Enda Starr agus Dub Paul, beidh Firehouse Skank ag casadh togha an Reggae, ó Jamaican Foundation go stíleanna an 21ú Aois. Beidh aoí-roghnóirí ar an seó ó am go ham ó Bhaile Átha Cliath, Éire agus níos faide i gcéin.</p>\n<p>Tá Firehouse Skank &#8220;ag cur an ‘Dub’ in Dublin&#8221; ó 1993. Tar éis a chéad bhunú chun seinm ag oícheanta carthanachta agus gníomhaíoch, thosaigh sé a chlub rialta Máirte, ar a bhfuil cáil anois, sa Parnell Mooney i samhradh na bliana sin – an chéad club reggae sa chathair! D’fhan sé ansin le breis is dhá bhliain roimh sheinnt in ionaid mórthimpeall BÁC agus Éireann, le hoíche mhíosúil i mBéal Feirste agus aoi-seinnt rialta ag oícheanta reggae i nGaillimh, Corcaigh, Luimneach, Dún Dealgan, Doire agus Cill Chainnigh. Thóg sé an chéad córas fuaime saincheaptha reggae sa tír atá cáil anois air dá chaighdeán glan fuaime le dordleibéalacha corraitheacha agus gach chineál éifeacht fuaime. Ta sé tar éis óstáil a dhéanamh ar mhór-ainmneacha Roots Reggae, ina measc Jah Shaka, Channel One, Disciples, Conscious Sounds, Revelation Sound, Vibronics, Rootical, Roots Ting, Manasseh, Zion Train, R.D.K., Brigadier Jerry (JA), Downbeat the Ruler (US) agus General Dotsie.</p>\n",
+      "source_url": "https://www.raidionalife.ie/shows/teach-na-tine-firehouse-skank/",
+      "featured_media_id": 98,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/firehouse-skank-768x768.png",
+      "categories": [
+        {
+          "wordpress_id": 54,
+          "name": "Reggae / Dub"
+        }
+      ]
+    },
+    {
+      "wordpress_id": 3376,
+      "slug": "lasmuigh-den-aer",
+      "title": "Lasmuigh den aer",
+      "excerpt": "",
+      "description": "",
+      "source_content_html": "",
+      "source_url": "https://www.raidionalife.ie/shows/lasmuigh-den-aer/",
+      "featured_media_id": 3371,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/off-air.png",
+      "categories": []
+    }
+  ],
+  "schedule": [
+    {
+      "weekday": 1,
+      "programme_slug": "mall-iseal",
+      "title": "Mall Íseal",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "00:00:00",
+      "ends_at": "01:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/anton-ponomarev-vyzDsy5whUo-unsplash-760x507-1-756x504.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "electricitat",
+      "title": "Electricitat",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "01:00:00",
+      "ends_at": "02:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/electricitat-756x605.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "clair-choimisiunaithe",
+      "title": "Cláir Choimisiúnaithe",
+      "category": "Caint",
+      "starts_at": "02:30:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/micophone-purple-background-756x425.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "amhrain-aoibhin",
+      "title": "Amhráin Aoibhín",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "07:00:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/amhrain-aoibhin-756x756.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "category": "Caint & Ceol",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-756x362.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "pas-domhanda",
+      "title": "Pas Domhanda",
+      "category": "",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/20260805_170511-567x756.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "eadra",
+      "title": "Eadra",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-756x756.png"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "guth-aduaidh-scoth-raidio-failte",
+      "title": "Guth Aduaidh – Scoth na Seachtaine Raidió Fáilte",
+      "category": "News & Current Affairs",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/107FM-logo.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "feisteas-an-s-lae",
+      "title": "Feisteas An S-Lae",
+      "category": "Caint & Ceol",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "scoth-seachtaine",
+      "title": "Fios Feasa: Scoth na Seachtaine",
+      "category": "Caint",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "scealta-agus-beilte",
+      "title": "Scéalta agus Béilte",
+      "category": "Caint",
+      "starts_at": "14:00:00",
+      "ends_at": "14:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/scealta-beilte.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "snn-scribhneoiri-na-namhran",
+      "title": "SNN – Scríbhneoirí na nAmhrán",
+      "category": "Ceol",
+      "starts_at": "14:30:00",
+      "ends_at": "15:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/diane-picchiottino-CCTFUpja7mo-unsplash-scaled-1-1536x1024-1-756x504.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "an-meangadh-beag",
+      "title": "An Meangadh Beag",
+      "category": "Caint & Ceol",
+      "starts_at": "15:30:00",
+      "ends_at": "16:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/aron-visuals-bZZp1PmHI0E-unsplash-756x520.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "an-meangadh-mor",
+      "title": "An Meangadh Mór",
+      "category": "Caint & Ceol",
+      "starts_at": "16:30:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-bKESVqfxass-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "roth-breise",
+      "title": "Roth Breise",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "currach",
+      "title": "Currach",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "bfheidir",
+      "title": "B’fhéidir",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "21:00:00",
+      "ends_at": "22:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "ar-chruth-an-phiorra",
+      "title": "Ar Chruth an Phiorra",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "22:00:00",
+      "ends_at": "23:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Ar-Chruth-Phiorra.jpeg"
+    },
+    {
+      "weekday": 1,
+      "programme_slug": "brusanta-binn",
+      "title": "Brusanta Binn",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "23:00:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Garret-Dunne-1-756x504.jpeg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "on-ioslach",
+      "title": "Ón Íoslach",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "00:00:00",
+      "ends_at": "01:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/ÓnÍos-756x756.jpeg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "baile-func",
+      "title": "Baile Func",
+      "category": "Ceol Func",
+      "starts_at": "01:30:00",
+      "ends_at": "02:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/baile-func.jpeg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "scealta-agus-beilte",
+      "title": "Scéalta agus Béilte",
+      "category": "Caint",
+      "starts_at": "02:30:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/scealta-beilte.jpeg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "03:00:00",
+      "ends_at": "04:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "07:00:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "category": "Caint & Ceol",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-756x362.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "category": "Ceol Domhanda",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "eadra",
+      "title": "Eadra",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-756x756.png"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "roth-breise",
+      "title": "Roth Breise",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "bfheidir",
+      "title": "B’fhéidir",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "14:00:00",
+      "ends_at": "14:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "rogha-an-phiobaire",
+      "title": "Rogha an Phíobaire",
+      "category": "Ceol Traidisiúnta",
+      "starts_at": "14:30:00",
+      "ends_at": "15:30:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "an-meangadh-beag-le-katie",
+      "title": "An Meangadh Beag le Katie",
+      "category": "Caint & Ceol",
+      "starts_at": "15:30:00",
+      "ends_at": "16:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/copy_1660D9BA-42C3-4DCC-9F53-273074B7122A-e1760713511382-609x756.png"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "an-meangadh-mor",
+      "title": "An Meangadh Mór",
+      "category": "Caint & Ceol",
+      "starts_at": "16:30:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-bKESVqfxass-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "an-seomra-coire-2",
+      "title": "An Seomra Coire.",
+      "category": "Indie / Alternative",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/AnSeomraCoire-756x756.png"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "19:00:00",
+      "ends_at": "19:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "19:30:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "neuromantek",
+      "title": "Neuromantek",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "21:00:00",
+      "ends_at": "23:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/alexander-popov-JhYnL-BiP18-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 2,
+      "programme_slug": "mall-iseal",
+      "title": "Mall Íseal",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "23:00:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/anton-ponomarev-vyzDsy5whUo-unsplash-760x507-1-756x504.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "airnean",
+      "title": "Airneán",
+      "category": "Caint & Ceol",
+      "starts_at": "00:00:00",
+      "ends_at": "01:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/airnean-16-6-756x284.png"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "category": "Ceol Domhanda",
+      "starts_at": "01:30:00",
+      "ends_at": "02:30:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "02:30:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "03:00:00",
+      "ends_at": "04:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "roth-breise",
+      "title": "Roth Breise",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "07:00:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "category": "Caint & Ceol",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-756x362.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "ar-an-imeall",
+      "title": "Ar an Imeall",
+      "category": "Eicléictiúil",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6512RNALIFEcrop.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "eadra",
+      "title": "Eadra",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-756x756.png"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "ceol-clasaiceach-le-conal",
+      "title": "Ceol Clasaiceach le Conal",
+      "category": "",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Classic_music-756x473.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "gach-treo",
+      "title": "Gach Treo",
+      "category": "Ceol Domhanda",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/AnthonyCummins-1-413x756.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "14:00:00",
+      "ends_at": "14:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "mo-cheol-thu",
+      "title": "Mo Cheol Thú",
+      "category": "Caint & Ceol",
+      "starts_at": "14:30:00",
+      "ends_at": "15:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Mo-Cheol-Thú-Logo-1.png"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "an-meangadh-beag-le-cunla",
+      "title": "An Meangadh Beag le Cúnla",
+      "category": "",
+      "starts_at": "15:30:00",
+      "ends_at": "16:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_9863-scaled-e1760611811940-554x756.jpeg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "an-meangadh-mor",
+      "title": "An Meangadh Mór",
+      "category": "Caint & Ceol",
+      "starts_at": "16:30:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-bKESVqfxass-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "spiosra-an-tsaoil",
+      "title": "Spíosra an tSaoil",
+      "category": "Ceol Domhanda",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Spiosrai-567x756.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "truflais",
+      "title": "Truflais",
+      "category": "Ceol",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/truflais_beag-567x756.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "an-fhuaim",
+      "title": "An Fhuaim",
+      "category": "Druma agus Dord",
+      "starts_at": "21:00:00",
+      "ends_at": "22:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-ZE-a3E9aU3U-unsplash-1-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 3,
+      "programme_slug": "e-s-p",
+      "title": "E.S.P.",
+      "category": "Drum n’ Bass",
+      "starts_at": "22:30:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/pawel-czerwinski-fPN1w7bIuNU-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "pcp-ina-shui",
+      "title": "PCP ina Shuí",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "00:00:00",
+      "ends_at": "01:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/sandro-katalina-k1bO_VTiZSs-unsplash-scaled-1-1-756x460.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "01:30:00",
+      "ends_at": "02:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "02:30:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "03:00:00",
+      "ends_at": "04:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "lasmuigh-den-aer",
+      "title": "Lasmuigh den aer",
+      "category": "",
+      "starts_at": "04:00:00",
+      "ends_at": "07:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/off-air.png"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "failte-an-aingil",
+      "title": "Fáilte an Aingil",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "07:00:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6585RNALIFECcrop.jpeg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "category": "Caint & Ceol",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-756x362.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "rogha-an-phiobaire",
+      "title": "Rogha an Phíobaire",
+      "category": "Ceol Traidisiúnta",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "eadra",
+      "title": "Eadra",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-756x756.png"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "gach-treo",
+      "title": "Gach Treo",
+      "category": "Ceol Domhanda",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/AnthonyCummins-1-413x756.jpeg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "spiosra-an-tsaoil",
+      "title": "Spíosra an tSaoil",
+      "category": "Ceol Domhanda",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Spiosrai-567x756.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "14:00:00",
+      "ends_at": "14:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "taomtha-sa-traidisiun",
+      "title": "Taomtha Sa Traidisiún",
+      "category": "Ceol Traidisiúnta",
+      "starts_at": "14:30:00",
+      "ends_at": "15:30:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "an-meangadh-beag-le-roisin",
+      "title": "An Meangadh Beag le Róisín",
+      "category": "Caint & Ceol",
+      "starts_at": "15:30:00",
+      "ends_at": "16:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/001e8555-1200-756x425.webp"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "an-meangadh-mor-deardaoin",
+      "title": "An Meangadh Mór Déardaoin",
+      "category": "",
+      "starts_at": "16:30:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/senan-e1721306629155-756x568.png"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "category": "Ceol Domhanda",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "teach-na-tine-firehouse-skank",
+      "title": "Teach na Tine le Firehouse Skank",
+      "category": "Reggae / Dub",
+      "starts_at": "21:00:00",
+      "ends_at": "22:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/firehouse-skank-756x756.png"
+    },
+    {
+      "weekday": 4,
+      "programme_slug": "callan",
+      "title": "Callán",
+      "category": "",
+      "starts_at": "22:30:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/callan-meirge-756x378.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "electricitat",
+      "title": "Electricitat",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "00:00:00",
+      "ends_at": "01:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/electricitat-756x605.jpeg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "atticus-ceol-on-ailear",
+      "title": "Atticus – Ceol ón Áiléar",
+      "category": "Ceol Dioscó",
+      "starts_at": "01:30:00",
+      "ends_at": "02:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/record1-500x500-1.jpeg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "02:30:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "03:00:00",
+      "ends_at": "04:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "lasmuigh-den-aer",
+      "title": "Lasmuigh den aer",
+      "category": "",
+      "starts_at": "04:00:00",
+      "ends_at": "07:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/off-air.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "rithim-na-cathrach",
+      "title": "Rithim na Cathrach",
+      "category": "Caint & Ceol",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/oireachtas-2017-1-756x362.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "beo-beoga",
+      "title": "Beo Beoga",
+      "category": "",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/beobeoga-pamphleid-craol-605x756.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "eadra",
+      "title": "Eadra",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Untitled-design-2-756x756.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "blas-na-cathrach",
+      "title": "Blas na Cathrach",
+      "category": "Caint",
+      "starts_at": "11:00:00",
+      "ends_at": "11:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/BlasNaCathrach1200-600-756x454.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "11:30:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "fios-feasa",
+      "title": "Fios Feasa",
+      "category": "Caint",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/rossa-1-756x756.webp"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "ollchlar-eadra",
+      "title": "Ollchlár Eadra",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "14:00:00",
+      "ends_at": "15:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/EadraOllchlar-756x756.webp"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "clair-choimisiunaithe",
+      "title": "Cláir Choimisiúnaithe",
+      "category": "Caint",
+      "starts_at": "15:00:00",
+      "ends_at": "15:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/micophone-purple-background-756x425.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "an-meangadh-beag",
+      "title": "An Meangadh Beag",
+      "category": "Caint & Ceol",
+      "starts_at": "15:30:00",
+      "ends_at": "16:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/aron-visuals-bZZp1PmHI0E-unsplash-756x520.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "an-meangadh-mor",
+      "title": "An Meangadh Mór",
+      "category": "Caint & Ceol",
+      "starts_at": "16:30:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/gradienta-bKESVqfxass-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "failte-an-aingil",
+      "title": "Fáilte an Aingil",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6585RNALIFECcrop.jpeg"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "feisteas-an-s-lae",
+      "title": "Feisteas An S-Lae",
+      "category": "Caint & Ceol",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "scoth-seachtaine",
+      "title": "Fios Feasa: Scoth na Seachtaine",
+      "category": "Caint",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "seisiun-na-mban",
+      "title": "Seisiún na mBan",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "21:00:00",
+      "ends_at": "22:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/SnM-Logo-SoundCloud-001-2.png"
+    },
+    {
+      "weekday": 5,
+      "programme_slug": "airnean",
+      "title": "Airneán",
+      "category": "Caint & Ceol",
+      "starts_at": "22:30:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/airnean-16-6-756x284.png"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "currach",
+      "title": "Currach",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "00:00:00",
+      "ends_at": "01:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "bfheidir",
+      "title": "B’fhéidir",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "01:00:00",
+      "ends_at": "02:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "teach-na-tine-firehouse-skank",
+      "title": "Teach na Tine le Firehouse Skank",
+      "category": "Reggae / Dub",
+      "starts_at": "02:00:00",
+      "ends_at": "03:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/firehouse-skank-756x756.png"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "an-uair-is-fionnuaire",
+      "title": "An Uair is Fionnuaire",
+      "category": "Ceol Dioscó",
+      "starts_at": "03:30:00",
+      "ends_at": "05:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/gradient-16-9-756x284.png"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "roth-breise",
+      "title": "Roth Breise",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "05:00:00",
+      "ends_at": "06:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "truflais",
+      "title": "Truflais",
+      "category": "Ceol",
+      "starts_at": "06:00:00",
+      "ends_at": "07:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/truflais_beag-567x756.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "07:00:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "clair-choimisiunaithe",
+      "title": "Cláir Choimisiúnaithe",
+      "category": "Caint",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/micophone-purple-background-756x425.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "guth-aduaidh-scoth-raidio-failte",
+      "title": "Guth Aduaidh – Scoth na Seachtaine Raidió Fáilte",
+      "category": "News & Current Affairs",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/107FM-logo.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "scoth-seachtaine",
+      "title": "Fios Feasa: Scoth na Seachtaine",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "an-spota-dubh",
+      "title": "An Spota Dubh",
+      "category": "Caint",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/sporta-dubh-500.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "12:00:00",
+      "ends_at": "12:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "scealta-agus-beilte",
+      "title": "Scéalta agus Béilte",
+      "category": "Caint",
+      "starts_at": "12:30:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/scealta-beilte.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "ollchlar-eadra",
+      "title": "Ollchlár Eadra",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/EadraOllchlar-756x756.webp"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "roth-breise",
+      "title": "Roth Breise",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "14:00:00",
+      "ends_at": "15:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Roth_Emer-1.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "spiosra-an-tsaoil",
+      "title": "Spíosra an tSaoil",
+      "category": "Ceol Domhanda",
+      "starts_at": "16:00:00",
+      "ends_at": "17:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Spiosrai-567x756.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "amhrain-aoibhin",
+      "title": "Amhráin Aoibhín",
+      "category": "Neamhspleách / Ailtéarnach",
+      "starts_at": "17:00:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/amhrain-aoibhin-756x756.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "category": "Ceol Domhanda",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "ar-an-imeall",
+      "title": "Ar an Imeall",
+      "category": "Eicléictiúil",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/IMG_6512RNALIFEcrop.jpeg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "pcp-ina-shui",
+      "title": "PCP ina Shuí",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "21:00:00",
+      "ends_at": "22:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/sandro-katalina-k1bO_VTiZSs-unsplash-scaled-1-1-756x460.jpg"
+    },
+    {
+      "weekday": 6,
+      "programme_slug": "on-ioslach",
+      "title": "Ón Íoslach",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "22:30:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/ÓnÍos-756x756.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "an-taobh-eile",
+      "title": "An Taobh Eile",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "00:00:00",
+      "ends_at": "01:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Sam-O-Guibhne-1.png"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "brusanta-binn",
+      "title": "Brusanta Binn",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "01:00:00",
+      "ends_at": "02:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/Garret-Dunne-1-756x504.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "mall-iseal",
+      "title": "Mall Íseal",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "02:00:00",
+      "ends_at": "03:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/anton-ponomarev-vyzDsy5whUo-unsplash-760x507-1-756x504.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "neuromantek",
+      "title": "Neuromantek",
+      "category": "Ceol Leictreonach / Damhsa",
+      "starts_at": "03:00:00",
+      "ends_at": "05:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/alexander-popov-JhYnL-BiP18-unsplash-scaled-1-756x504.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "an-rud-is-annamh",
+      "title": "An Rud is Annamh",
+      "category": "Caint & Ceol",
+      "starts_at": "05:00:00",
+      "ends_at": "06:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/OisinMcCole-502x756.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "truflais",
+      "title": "Truflais",
+      "category": "Ceol",
+      "starts_at": "06:00:00",
+      "ends_at": "07:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/truflais_beag-567x756.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "tuairisc",
+      "title": "Tuairisc",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "07:00:00",
+      "ends_at": "07:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/liam4.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "fada-is-fairsing",
+      "title": "Fada is Fairsing",
+      "category": "Caint",
+      "starts_at": "07:30:00",
+      "ends_at": "08:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/LisaNic-756x756.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "ollchlar-eadra",
+      "title": "Ollchlár Eadra",
+      "category": "Nuacht & Cúrsaí Reatha",
+      "starts_at": "08:00:00",
+      "ends_at": "09:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/EadraOllchlar-756x756.webp"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "chuile-chearn",
+      "title": "Chuile Chearn",
+      "category": "Ceol Domhanda",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "scoth-seachtaine",
+      "title": "Fios Feasa: Scoth na Seachtaine",
+      "category": "Caint",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "guth-aduaidh-scoth-raidio-failte",
+      "title": "Guth Aduaidh – Scoth na Seachtaine Raidió Fáilte",
+      "category": "News & Current Affairs",
+      "starts_at": "11:00:00",
+      "ends_at": "12:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/107FM-logo.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "ceol-clasaiceach-le-conal",
+      "title": "Ceol Clasaiceach le Conal",
+      "category": "",
+      "starts_at": "12:00:00",
+      "ends_at": "13:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Classic_music-756x473.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "spiosra-an-tsaoil",
+      "title": "Spíosra an tSaoil",
+      "category": "Ceol Domhanda",
+      "starts_at": "13:00:00",
+      "ends_at": "14:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/Spiosrai-567x756.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "gach-treo",
+      "title": "Gach Treo",
+      "category": "Ceol Domhanda",
+      "starts_at": "14:00:00",
+      "ends_at": "15:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/AnthonyCummins-1-413x756.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "snn-scribhneoiri-na-namhran",
+      "title": "SNN – Scríbhneoirí na nAmhrán",
+      "category": "Ceol",
+      "starts_at": "15:00:00",
+      "ends_at": "16:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/diane-picchiottino-CCTFUpja7mo-unsplash-scaled-1-1536x1024-1-756x504.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "ceol-le-fear-an-phortaigh",
+      "title": "Ceol le Fear an Phortaigh",
+      "category": "Ceol",
+      "starts_at": "16:00:00",
+      "ends_at": "17:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/NaillOHurlin-605x756.png"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "pas-domhanda",
+      "title": "Pas Domhanda",
+      "category": "",
+      "starts_at": "17:00:00",
+      "ends_at": "18:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/20260805_170511-567x756.jpg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "baile-func",
+      "title": "Baile Func",
+      "category": "Ceol Func",
+      "starts_at": "18:00:00",
+      "ends_at": "19:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/baile-func.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "atticus-ceol-on-ailear",
+      "title": "Atticus – Ceol ón Áiléar",
+      "category": "Ceol Dioscó",
+      "starts_at": "19:00:00",
+      "ends_at": "20:00:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/record1-500x500-1.jpeg"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "rogha-an-phiobaire",
+      "title": "Rogha an Phíobaire",
+      "category": "Ceol Traidisiúnta",
+      "starts_at": "20:00:00",
+      "ends_at": "21:00:00",
+      "overnight": false,
+      "artwork_url": null
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "an-uair-is-fionnuaire",
+      "title": "An Uair is Fionnuaire",
+      "category": "Ceol Dioscó",
+      "starts_at": "21:00:00",
+      "ends_at": "22:30:00",
+      "overnight": false,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/gradient-16-9-756x284.png"
+    },
+    {
+      "weekday": 7,
+      "programme_slug": "firehouse-skank-ar-an-line",
+      "title": "Firehouse Skank ar an Líne.",
+      "category": "Reggae / Dub",
+      "starts_at": "22:30:00",
+      "ends_at": "00:00:00",
+      "overnight": true,
+      "artwork_url": "https://www.raidionalife.ie/wp-content/uploads/2022/05/firehouse-skank-756x756.png"
+    }
+  ],
+  "unmatched_schedule_slugs": [
+    "an-seomra-coire-2",
+    "firehouse-skank-ar-an-line"
+  ]
+}

@@ -1,0 +1,608 @@
+[
+  {
+    "wordpress_id": 4925,
+    "slug": "beo-beoga",
+    "title": "Beo Beoga",
+    "laravel_id": 1,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      1
+    ]
+  },
+  {
+    "wordpress_id": 4919,
+    "slug": "pas-domhanda",
+    "title": "Pas Domhanda",
+    "laravel_id": 19,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      19
+    ]
+  },
+  {
+    "wordpress_id": 4863,
+    "slug": "roth-breise",
+    "title": "Roth Breise",
+    "laravel_id": 3,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      3
+    ]
+  },
+  {
+    "wordpress_id": 4856,
+    "slug": "callan",
+    "title": "Callán",
+    "laravel_id": 23,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      23
+    ]
+  },
+  {
+    "wordpress_id": 4840,
+    "slug": "ceol-clasaiceach-le-conal",
+    "title": "Ceol Clasaiceach le Conal",
+    "laravel_id": 25,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      25
+    ]
+  },
+  {
+    "wordpress_id": 4735,
+    "slug": "an-meangadh-beag-le-cunla",
+    "title": "An Meangadh Beag le Cúnla",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 4729,
+    "slug": "an-meangadh-beag-le-katie",
+    "title": "An Meangadh Beag le Katie",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 4561,
+    "slug": "feisteas-an-s-lae",
+    "title": "Feisteas An S-Lae",
+    "laravel_id": 15,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      15
+    ]
+  },
+  {
+    "wordpress_id": 4172,
+    "slug": "an-meangadh-beag-le-roisin",
+    "title": "An Meangadh Beag le Róisín",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 3876,
+    "slug": "truflais",
+    "title": "Truflais",
+    "laravel_id": 24,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      24
+    ]
+  },
+  {
+    "wordpress_id": 3968,
+    "slug": "taomtha-sa-traidisiun",
+    "title": "Taomtha Sa Traidisiún",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 3945,
+    "slug": "ollchlar-eadra",
+    "title": "Ollchlár Eadra",
+    "laravel_id": 27,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      27
+    ]
+  },
+  {
+    "wordpress_id": 3939,
+    "slug": "bfheidir",
+    "title": "B’fhéidir",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 3934,
+    "slug": "currach",
+    "title": "Currach",
+    "laravel_id": 36,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      36
+    ]
+  },
+  {
+    "wordpress_id": 3929,
+    "slug": "spiosra-an-tsaoil",
+    "title": "Spíosra an tSaoil",
+    "laravel_id": 28,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      28
+    ]
+  },
+  {
+    "wordpress_id": 3871,
+    "slug": "an-rud-is-annamh",
+    "title": "An Rud is Annamh",
+    "laravel_id": 8,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      8
+    ]
+  },
+  {
+    "wordpress_id": 3915,
+    "slug": "an-meangadh-mor-deardaoin",
+    "title": "An Meangadh Mór Déardaoin",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 3862,
+    "slug": "blas-na-cathrach",
+    "title": "Blas na Cathrach",
+    "laravel_id": 6,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      6
+    ]
+  },
+  {
+    "wordpress_id": 3853,
+    "slug": "seisiun-na-mban",
+    "title": "Seisiún na mBan",
+    "laravel_id": 13,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      13
+    ]
+  },
+  {
+    "wordpress_id": 2506,
+    "slug": "airnean",
+    "title": "Airneán",
+    "laravel_id": 14,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      14
+    ]
+  },
+  {
+    "wordpress_id": 2360,
+    "slug": "rithim-na-cathrach",
+    "title": "Rithim na Cathrach",
+    "laravel_id": 5,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      5
+    ]
+  },
+  {
+    "wordpress_id": 2350,
+    "slug": "eadra",
+    "title": "Eadra",
+    "laravel_id": 4,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      4
+    ]
+  },
+  {
+    "wordpress_id": 2345,
+    "slug": "fios-feasa",
+    "title": "Fios Feasa",
+    "laravel_id": 2,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      2
+    ]
+  },
+  {
+    "wordpress_id": 250,
+    "slug": "an-uair-is-fionnuaire",
+    "title": "An Uair is Fionnuaire",
+    "laravel_id": 37,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      37
+    ]
+  },
+  {
+    "wordpress_id": 241,
+    "slug": "chuile-chearn",
+    "title": "Chuile Chearn",
+    "laravel_id": 33,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      33
+    ]
+  },
+  {
+    "wordpress_id": 238,
+    "slug": "scealta-agus-beilte",
+    "title": "Scéalta agus Béilte",
+    "laravel_id": 26,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      26
+    ]
+  },
+  {
+    "wordpress_id": 229,
+    "slug": "atticus-ceol-on-ailear",
+    "title": "Atticus – Ceol ón Áiléar",
+    "laravel_id": 17,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      17
+    ]
+  },
+  {
+    "wordpress_id": 217,
+    "slug": "rogha-an-phiobaire",
+    "title": "Rogha an Phíobaire",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 214,
+    "slug": "an-taobh-eile",
+    "title": "An Taobh Eile",
+    "laravel_id": 42,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      42
+    ]
+  },
+  {
+    "wordpress_id": 212,
+    "slug": "pcp-ina-shui",
+    "title": "PCP ina Shuí",
+    "laravel_id": 34,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      34
+    ]
+  },
+  {
+    "wordpress_id": 210,
+    "slug": "gach-treo",
+    "title": "Gach Treo",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 208,
+    "slug": "e-s-p",
+    "title": "E.S.P.",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 206,
+    "slug": "an-fhuaim",
+    "title": "An Fhuaim",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 202,
+    "slug": "mo-cheol-thu",
+    "title": "Mo Cheol Thú",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 191,
+    "slug": "failte-an-aingil",
+    "title": "Fáilte an Aingil",
+    "laravel_id": 12,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      12
+    ]
+  },
+  {
+    "wordpress_id": 195,
+    "slug": "ar-an-imeall",
+    "title": "Ar an Imeall",
+    "laravel_id": 32,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      32
+    ]
+  },
+  {
+    "wordpress_id": 182,
+    "slug": "ceol-le-fear-an-phortaigh",
+    "title": "Ceol le Fear an Phortaigh",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 173,
+    "slug": "an-spota-dubh",
+    "title": "An Spota Dubh",
+    "laravel_id": 22,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      22
+    ]
+  },
+  {
+    "wordpress_id": 168,
+    "slug": "snn-scribhneoiri-na-namhran",
+    "title": "SNN – Scríbhneoirí na nAmhrán",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 166,
+    "slug": "tuairisc",
+    "title": "Tuairisc",
+    "laravel_id": 20,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      20
+    ]
+  },
+  {
+    "wordpress_id": 164,
+    "slug": "brusanta-binn",
+    "title": "Brusanta Binn",
+    "laravel_id": 43,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      43
+    ]
+  },
+  {
+    "wordpress_id": 153,
+    "slug": "an-meangadh-mor",
+    "title": "An Meangadh Mór",
+    "laravel_id": 9,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      9
+    ]
+  },
+  {
+    "wordpress_id": 149,
+    "slug": "an-meangadh-beag",
+    "title": "An Meangadh Beag",
+    "laravel_id": 10,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      10
+    ]
+  },
+  {
+    "wordpress_id": 139,
+    "slug": "guth-aduaidh-scoth-raidio-failte",
+    "title": "Guth Aduaidh – Scoth na Seachtaine Raidió Fáilte",
+    "laravel_id": 39,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      39
+    ]
+  },
+  {
+    "wordpress_id": 133,
+    "slug": "ar-chruth-an-phiorra",
+    "title": "Ar Chruth an Phiorra",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 126,
+    "slug": "baile-func",
+    "title": "Baile Func",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 123,
+    "slug": "amhrain-aoibhin",
+    "title": "Amhráin Aoibhín",
+    "laravel_id": 31,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      31
+    ]
+  },
+  {
+    "wordpress_id": 120,
+    "slug": "mall-iseal",
+    "title": "Mall Íseal",
+    "laravel_id": 21,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      21
+    ]
+  },
+  {
+    "wordpress_id": 115,
+    "slug": "electricitat",
+    "title": "Electricitat",
+    "laravel_id": 16,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      16
+    ]
+  },
+  {
+    "wordpress_id": 112,
+    "slug": "scoth-seachtaine",
+    "title": "Fios Feasa: Scoth na Seachtaine",
+    "laravel_id": 41,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      41
+    ]
+  },
+  {
+    "wordpress_id": 109,
+    "slug": "clair-choimisiunaithe",
+    "title": "Cláir Choimisiúnaithe",
+    "laravel_id": 11,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      11
+    ]
+  },
+  {
+    "wordpress_id": 106,
+    "slug": "neuromantek",
+    "title": "Neuromantek",
+    "laravel_id": 44,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      44
+    ]
+  },
+  {
+    "wordpress_id": 103,
+    "slug": "on-ioslach",
+    "title": "Ón Íoslach",
+    "laravel_id": 35,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      35
+    ]
+  },
+  {
+    "wordpress_id": 100,
+    "slug": "fada-is-fairsing",
+    "title": "Fada is Fairsing",
+    "laravel_id": 7,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      7
+    ]
+  },
+  {
+    "wordpress_id": 97,
+    "slug": "teach-na-tine-firehouse-skank",
+    "title": "Teach na Tine le Firehouse Skank",
+    "laravel_id": null,
+    "status": "unmatched",
+    "method": null,
+    "candidate_ids": []
+  },
+  {
+    "wordpress_id": 3376,
+    "slug": "lasmuigh-den-aer",
+    "title": "Lasmuigh den aer",
+    "laravel_id": 18,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      18
+    ]
+  },
+  {
+    "wordpress_id": null,
+    "slug": "an-seomra-coire-2",
+    "title": "An Seomra Coire.",
+    "laravel_id": 29,
+    "status": "matched",
+    "method": "alias",
+    "candidate_ids": [
+      29
+    ]
+  },
+  {
+    "wordpress_id": null,
+    "slug": "firehouse-skank-ar-an-line",
+    "title": "Firehouse Skank ar an Líne.",
+    "laravel_id": 40,
+    "status": "matched",
+    "method": "slug",
+    "candidate_ids": [
+      40
+    ]
+  }
+]
