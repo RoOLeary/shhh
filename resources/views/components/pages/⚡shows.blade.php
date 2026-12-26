@@ -1,6 +1,7 @@
 <?php
 
 use App\Models\Programme;
+use Illuminate\Support\Facades\Storage;
 use Livewire\Component;
 use Livewire\WithPagination;
 
@@ -23,6 +24,11 @@ new class extends Component
 
     public function deleteProgramme(int $id): void
     {
+        abort_unless(
+            auth()->check() && auth()->user()->hasVerifiedEmail(),
+            403
+        );
+
         Programme::findOrFail($id)->delete();
         $this->resetPage();
     }
@@ -31,12 +37,18 @@ new class extends Component
     {
         return [
             'programmes' => Programme::query()
-                ->with('translations')
+                ->with(['translations', 'presenters', 'categories.translations'])
                 ->withCount('scheduleSlots')
                 ->when($this->search, fn ($query) =>
-                    $query->whereHas('translations', fn ($q) =>
-                        $q->where('title', 'like', '%' . $this->search . '%')
-                    )
+                    $query->where(function ($q) {
+                        $term = '%' . $this->search . '%';
+
+                        $q->whereHas('translations', fn ($translation) =>
+                            $translation->where('title', 'like', $term)
+                        )->orWhereHas('presenters', fn ($presenter) =>
+                            $presenter->where('name', 'like', $term)
+                        );
+                    })
                 )
                 ->when($this->status, fn ($query) =>
                     $query->where('status', $this->status)
@@ -98,6 +110,7 @@ new class extends Component
             <thead class="border-b border-zinc-200 dark:border-zinc-700">
                 <tr>
                     <th class="p-3">{{ __('Programme') }}</th>
+                    <th class="p-3">{{ __('Presenters') }}</th>
                     <th class="p-3">{{ __('Status') }}</th>
                     <th class="p-3">{{ __('Broadcast slots') }}</th>
                     <th class="p-3">{{ __('Updated') }}</th>
@@ -112,7 +125,15 @@ new class extends Component
                             <div class="flex items-center gap-3">
                                 <div class="flex size-12 shrink-0 items-center
                                     justify-center rounded-lg bg-zinc-100 dark:bg-zinc-800">
-                                    <flux:icon.musical-note class="size-5 text-zinc-400" />
+                                    @if($programme->artwork_path || $programme->cover_image_path)
+                                        <img
+                                            src="{{ Storage::disk(config('filesystems.media_disk', 'public'))->url($programme->artwork_path ?: $programme->cover_image_path) }}"
+                                            alt="{{ $programme->title }}"
+                                            loading="lazy"
+                                            class="size-12 rounded-lg object-cover" />
+                                    @else
+                                        <flux:icon.musical-note class="size-5 text-zinc-400" />
+                                    @endif
                                 </div>
 
                                 <div>
@@ -125,7 +146,61 @@ new class extends Component
                                     <flux:text size="sm">
                                         {{ $programme->translation()?->slug }}
                                     </flux:text>
+
+                                    @if($programme->categories->isNotEmpty())
+                                        <div class="mt-2 flex flex-wrap gap-1">
+                                            @foreach($programme->categories as $category)
+                                                <flux:badge size="sm">
+                                                    {{ $category->name }}
+                                                </flux:badge>
+                                            @endforeach
+                                        </div>
+                                    @endif
+
+                                    @if($programme->is_featured)
+                                        <div class="mt-1 flex items-center gap-1 text-xs text-rnal">
+                                            <flux:icon.star class="size-3" />
+                                            {{ __('Featured') }}
+                                        </div>
+                                    @endif
                                 </div>
+                            </div>
+                        </td>
+
+                        <td class="p-3">
+                            <div class="space-y-2">
+                                @forelse($programme->presenters as $presenter)
+                                    <a
+                                        href="{{ route('presenters.edit', $presenter) }}"
+                                        wire:navigate
+                                        class="flex items-center gap-2 hover:underline">
+
+                                        <div class="flex size-8 shrink-0 items-center
+                                            justify-center overflow-hidden rounded-full
+                                            bg-zinc-100 dark:bg-zinc-800">
+
+                                            @if($presenter->portrait_url)
+                                                <img
+                                                    src="{{ $presenter->portrait_url }}"
+                                                    alt="{{ $presenter->name }}"
+                                                    loading="lazy"
+                                                    class="size-full object-cover" />
+                                            @else
+                                                <flux:icon.user-circle
+                                                    class="size-5 text-zinc-400" />
+                                            @endif
+
+                                        </div>
+
+                                        <span class="whitespace-nowrap text-xs">
+                                            {{ $presenter->name }}
+                                        </span>
+                                    </a>
+                                @empty
+                                    <span class="text-xs text-zinc-400">
+                                        {{ __('No presenters assigned') }}
+                                    </span>
+                                @endforelse
                             </div>
                         </td>
 
@@ -144,7 +219,9 @@ new class extends Component
                                 <flux:button variant="ghost" size="sm"
                                     icon="pencil-square"
                                     :href="route('shows.edit', $programme)"
-                                    wire:navigate />
+                                    wire:navigate>
+                                    {{ __('Edit') }}
+                                </flux:button>
 
                                 <flux:button variant="ghost" size="sm"
                                     icon="trash"
@@ -155,7 +232,7 @@ new class extends Component
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="5" class="p-12 text-center text-zinc-500">
+                        <td colspan="6" class="p-12 text-center text-zinc-500">
                             {{ __('No programmes found') }}
                         </td>
                     </tr>

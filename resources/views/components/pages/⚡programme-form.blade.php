@@ -1,6 +1,7 @@
 <?php
 
 use App\Models\Programme;
+use App\Models\Presenter;
 use App\Models\ProgrammeCategory;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -12,6 +13,9 @@ new class extends Component
     public ?Programme $programme = null;
 
     public array $categoryIds = [];
+
+    public array $presenterIds = [];
+    public string $presenterSearch = '';
 
     public array $content = [
         'ga' => [
@@ -29,6 +33,9 @@ new class extends Component
     public bool $comments_enabled = false;
     public bool $messages_enabled = false;
 
+    public ?string $cover_image_path = null;
+    public ?string $artwork_path = null;
+
     public ?string $playlist_url = null;
     public ?string $podcast_url = null;
     public ?string $rss_url = null;
@@ -39,9 +46,14 @@ new class extends Component
             return;
         }
 
-        $this->programme = $programme->load('translations', 'categories');
+        $this->programme = $programme->load('translations', 'categories', 'presenters');
 
         $this->categoryIds = $programme->categories
+            ->pluck('id')
+            ->map(fn ($id) => (string) $id)
+            ->all();
+
+        $this->presenterIds = $programme->presenters
             ->pluck('id')
             ->map(fn ($id) => (string) $id)
             ->all();
@@ -62,6 +74,7 @@ new class extends Component
             'status', 'is_featured', 'comments_enabled',
             'messages_enabled', 'playlist_url',
             'podcast_url', 'rss_url',
+            'cover_image_path', 'artwork_path',
         ] as $field) {
             $this->{$field} = $programme->{$field};
         }
@@ -70,6 +83,23 @@ new class extends Component
     public function with(): array
     {
         return [
+            'presenters' => Presenter::query()
+                ->orderBy('name')
+                ->get()
+                ->filter(fn ($presenter) =>
+                    !$this->presenterSearch
+                    || Str::contains(
+                        $presenter->name,
+                        $this->presenterSearch,
+                        ignoreCase: true
+                    )
+                    || in_array(
+                        (string) $presenter->id,
+                        $this->presenterIds
+                    )
+                )
+                ->values(),
+
             'categories' => ProgrammeCategory::with('translations')
                 ->get()
                 ->sortBy('name')
@@ -94,6 +124,11 @@ new class extends Component
 
     protected function saveProgramme(string $status): void
     {
+        abort_unless(
+            auth()->check() && auth()->user()->hasVerifiedEmail(),
+            403
+        );
+
         $this->status = $status;
 
         foreach (['ga', 'en'] as $locale) {
@@ -109,10 +144,19 @@ new class extends Component
         $rules = [
             'status' => 'required|in:draft,published,archived',
             'categoryIds' => 'array',
+            'presenterIds' => 'array',
+            'presenterIds.*' => [
+                'integer',
+                'distinct',
+                Rule::exists('presenters', 'id')
+                    ->whereNull('deleted_at'),
+            ],
             'categoryIds.*' => 'integer|distinct|exists:programme_categories,id',
             'is_featured' => 'boolean',
             'comments_enabled' => 'boolean',
             'messages_enabled' => 'boolean',
+            'cover_image_path' => 'nullable|string|max:255',
+            'artwork_path' => 'nullable|string|max:255',
             'playlist_url' => 'nullable|url:http,https|max:2048',
             'podcast_url' => 'nullable|url:http,https|max:2048',
             'rss_url' => 'nullable|url:http,https|max:2048',
@@ -151,6 +195,31 @@ new class extends Component
 
         $this->validate($rules);
 
+        $disk = \Illuminate\Support\Facades\Storage::disk(
+            config('filesystems.media_disk', 'public')
+        );
+
+        foreach (['cover_image_path', 'artwork_path'] as $field) {
+            $path = $this->{$field};
+
+            if (!$path || $this->programme?->{$field} === $path) {
+                continue;
+            }
+
+            if (
+                str_starts_with($path, 'livewire-tmp/')
+                || !in_array(
+                    strtolower(pathinfo($path, PATHINFO_EXTENSION)),
+                    ['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif'],
+                    true
+                )
+                || !in_array($path, $disk->allFiles(), true)
+            ) {
+                $this->addError($field, __('Invalid media asset.'));
+                return;
+            }
+        }
+
         DB::transaction(function () {
             $programme = $this->programme ?? new Programme;
 
@@ -159,6 +228,8 @@ new class extends Component
                 'is_featured' => $this->is_featured,
                 'comments_enabled' => $this->comments_enabled,
                 'messages_enabled' => $this->messages_enabled,
+                'cover_image_path' => $this->cover_image_path ?: null,
+                'artwork_path' => $this->artwork_path ?: null,
                 'playlist_url' => $this->playlist_url ?: null,
                 'podcast_url' => $this->podcast_url ?: null,
                 'rss_url' => $this->rss_url ?: null,
@@ -178,6 +249,7 @@ new class extends Component
             }
 
             $programme->categories()->sync($this->categoryIds);
+            $programme->presenters()->sync($this->presenterIds);
 
             $this->programme = $programme;
         });
@@ -360,47 +432,162 @@ new class extends Component
 
 </div>
 <div x-show="activeTab === 'presenters'" x-cloak class="space-y-6">
-<flux:card class="space-y-4">
-                <flux:heading size="lg">{{ __('Presenters') }}</flux:heading>
 
-                <flux:input icon="magnifying-glass"
-                    :placeholder="__('Search presenters')" disabled />
+        <flux:card class="space-y-5">
 
-                <flux:text>{{ __('No presenters selected') }}</flux:text>
+            <div class="flex items-center justify-between gap-3">
+
+                <flux:heading size="lg">
+                    {{ __('Associated presenters') }}
+                </flux:heading>
+
+                <flux:badge>
+                    {{ count($presenterIds) }}
+                </flux:badge>
+
+            </div>
+
+            <flux:text>
+                {{ __('Select the presenters associated with this programme.') }}
+            </flux:text>
+
+            <flux:input
+                icon="magnifying-glass"
+                wire:model.live.debounce.300ms="presenterSearch"
+                :placeholder="__('Search presenters')" />
+
+            <div class="max-h-96 space-y-2 overflow-y-auto">
+
+                @forelse($presenters as $presenter)
+
+                    <label
+                        wire:key="programme-presenter-{{ $presenter->id }}"
+                        class="flex cursor-pointer items-center gap-4
+                            rounded-xl border border-zinc-200 p-3
+                            hover:bg-zinc-50 dark:border-zinc-700
+                            dark:hover:bg-zinc-800">
+
+                        <input
+                            type="checkbox"
+                            wire:model.live="presenterIds"
+                            value="{{ $presenter->id }}"
+                            class="size-4 shrink-0 accent-rnal" />
+
+                        <div class="flex size-14 shrink-0 items-center
+                            justify-center overflow-hidden rounded-lg
+                            bg-zinc-100 dark:bg-zinc-800">
+
+                            @if($presenter->portrait_url)
+
+                                <img
+                                    src="{{ $presenter->portrait_url }}"
+                                    alt="{{ $presenter->name }}"
+                                    loading="lazy"
+                                    class="size-full object-cover" />
+
+                            @else
+
+                                <flux:icon.user-circle
+                                    class="size-8 text-zinc-400" />
+
+                            @endif
+
+                        </div>
+
+                        <div class="min-w-0 flex-1">
+
+                            <div class="truncate text-sm font-medium">
+                                {{ $presenter->name }}
+                            </div>
+
+                            @if($presenter->role)
+
+                                <div class="truncate text-xs text-zinc-500">
+                                    {{ $presenter->role }}
+                                </div>
+
+                            @endif
+
+                        </div>
+
+                        <flux:badge size="sm">
+                            {{ __(ucfirst($presenter->status)) }}
+                        </flux:badge>
+
+                    </label>
+
+                @empty
+
+                    <div class="rounded-xl border border-dashed
+                        border-zinc-300 p-8 text-center
+                        dark:border-zinc-700">
+
+                        <flux:icon.users
+                            class="mx-auto mb-3 size-8 text-zinc-400" />
+
+                        <flux:text>
+                            {{ __('No presenters found') }}
+                        </flux:text>
+
+                    </div>
+
+                @endforelse
+
+            </div>
+
+            <flux:error name="presenterIds" />
+            <flux:error name="presenterIds.*" />
+
+            <flux:separator />
+
+            <div class="flex flex-wrap items-center justify-between gap-3">
+
+                <flux:text>
+                    {{ count($presenterIds) }}
+                    {{ __('Associated presenters') }}
+                </flux:text>
 
                 <flux:button icon="users" size="sm"
                     :href="route('presenters')" wire:navigate>
+
                     {{ __('Manage presenters') }}
-                </flux:button>
-            </flux:card>
-</div>
-<div x-show="activeTab === 'media'" x-cloak class="space-y-6">
-<flux:card class="space-y-5">
-                <flux:heading size="lg">
-                    {{ __('Programme images') }}
-                </flux:heading>
 
-                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    @foreach(['Cover image', 'Programme artwork'] as $label)
-                        <div class="space-y-3">
-                            <flux:label>{{ __($label) }}</flux:label>
-                            <div class="flex aspect-video items-center justify-center
-                                rounded-xl border border-dashed
-                                border-zinc-300 dark:border-zinc-700">
-                                <flux:icon.photo class="size-10 text-zinc-400" />
-                            </div>
-                            <flux:button icon="photo" class="w-full" disabled>
-                                {{ __('Select from media library') }}
-                            </flux:button>
-                        </div>
-                    @endforeach
-                </div>
-
-                <flux:button icon="plus" disabled>
-                    {{ __('Add image') }}
                 </flux:button>
-            </flux:card>
+
+            </div>
+
+        </flux:card>
+
+    </div>
+
+    <div x-show="activeTab === 'media'" x-cloak class="space-y-6">
+
+    <flux:card class="space-y-5">
+
+        <flux:heading size="lg">
+            {{ __('Programme images') }}
+        </flux:heading>
+
+        <div class="grid gap-6 md:grid-cols-2">
+
+            <livewire:media.picker
+                wire:model="cover_image_path"
+                label="Cover image"
+                directory="programmes/covers"
+                :key="'programme-cover-picker'" />
+
+            <livewire:media.picker
+                wire:model="artwork_path"
+                label="Programme artwork"
+                directory="programmes/artwork"
+                :key="'programme-artwork-picker'" />
+
+        </div>
+
+    </flux:card>
+
 </div>
+
 <div x-show="activeTab === 'listenback'" x-cloak class="space-y-6">
 <flux:card class="space-y-5">
                 <flux:heading size="lg">
