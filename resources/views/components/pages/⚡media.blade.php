@@ -1,10 +1,57 @@
 <?php
 
 use Livewire\Component;
+use Illuminate\Support\Facades\Storage;
+use Livewire\Attributes\Computed;
 
 new class extends Component
 {
-    //
+    #[Computed]
+    public function mediaFiles(): array
+    {
+        $disk = Storage::disk(
+            config('filesystems.media_disk', 'public')
+        );
+
+        return collect($disk->allFiles())
+            ->reject(fn ($path) =>
+                str_starts_with($path, 'livewire-tmp/')
+                || str_starts_with(basename($path), '.')
+            )
+            ->map(function ($path) use ($disk) {
+                $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+
+                $type = match (true) {
+                    in_array($ext, ['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif', 'svg']) => 'image',
+                    in_array($ext, ['mp3', 'wav', 'ogg', 'm4a', 'aac', 'flac']) => 'audio',
+                    in_array($ext, ['mp4', 'mov', 'webm', 'm4v']) => 'video',
+                    default => 'document',
+                };
+
+                $bytes = $disk->size($path);
+
+                $size = match (true) {
+                    $bytes >= 1073741824 => round($bytes / 1073741824, 1).' GB',
+                    $bytes >= 1048576 => round($bytes / 1048576, 1).' MB',
+                    $bytes >= 1024 => round($bytes / 1024, 1).' KB',
+                    default => $bytes.' B',
+                };
+
+                return [
+                    'id' => sha1($path),
+                    'name' => basename($path),
+                    'path' => $path,
+                    'folder' => dirname($path) === '.' ? '' : dirname($path),
+                    'type' => $type,
+                    'ext' => strtoupper($ext),
+                    'bytes' => $bytes,
+                    'size' => $size,
+                    'url' => $disk->url($path),
+                ];
+            })
+            ->values()
+            ->all();
+    }
 };
 ?>
 
@@ -17,20 +64,17 @@ new class extends Component
         view: 'grid',
         sort: 'name',
         selected: [],
-        files: [
-            {id: 1, name: 'studio.jpg', type: 'image', ext: 'JPG', size: '2.4 MB', bytes: 2400000},
-            {id: 2, name: 'logo.png', type: 'image', ext: 'PNG', size: '420 KB', bytes: 420000},
-            {id: 3, name: 'clár-01.mp3', type: 'audio', ext: 'MP3', size: '34.2 MB', bytes: 34200000},
-            {id: 4, name: 'agallamh.mp4', type: 'video', ext: 'MP4', size: '86 MB', bytes: 86000000},
-            {id: 5, name: 'sceideal.pdf', type: 'document', ext: 'PDF', size: '180 KB', bytes: 180000},
-            {id: 6, name: 'jingle.wav', type: 'audio', ext: 'WAV', size: '4.8 MB', bytes: 4800000},
-            {id: 7, name: 'láithreoir.jpg', type: 'image', ext: 'JPG', size: '1.8 MB', bytes: 1800000},
-            {id: 8, name: 'podchraoladh.mp3', type: 'audio', ext: 'MP3', size: '42 MB', bytes: 42000000},
-        ],
+        files: @js($this->mediaFiles),
+        folder: 'all',
+        get folders() {
+            return [...new Set(this.files.map(file => file.folder))]
+                .filter(Boolean).sort();
+        },
         get visible() {
             return this.files.filter(file =>
                 (this.filter === 'all' || file.type === this.filter)
-                && file.name.toLowerCase().includes(this.query.toLowerCase())
+                && (this.folder === 'all' || file.folder === this.folder)
+                && file.path.toLowerCase().includes(this.query.toLowerCase())
             ).sort((a, b) => this.sort === 'size'
                 ? b.bytes - a.bytes
                 : a.name.localeCompare(b.name));
@@ -103,6 +147,36 @@ new class extends Component
                 {{ __('Sort by size') }}
             </flux:select.option>
         </flux:select>
+    </div>
+
+    {{-- Storage folders --}}
+    <div class="flex flex-wrap items-center gap-2">
+        <flux:icon.folder class="size-5 text-zinc-400" />
+
+        <button
+            type="button"
+            @click="folder = 'all'"
+            :class="folder === 'all'
+                ? 'bg-zinc-200 dark:bg-zinc-700'
+                : 'hover:bg-zinc-100 dark:hover:bg-zinc-800'"
+            class="rounded-lg px-3 py-2 text-sm"
+        >
+            {{ __('All folders') }}
+        </button>
+
+        <template x-for="directory in folders" :key="directory">
+            <button
+                type="button"
+                @click="folder = directory"
+                :class="folder === directory
+                    ? 'bg-zinc-200 dark:bg-zinc-700'
+                    : 'hover:bg-zinc-100 dark:hover:bg-zinc-800'"
+                class="flex items-center gap-2 rounded-lg px-3 py-2 text-sm"
+            >
+                <flux:icon.folder class="size-4" />
+                <span x-text="directory"></span>
+            </button>
+        </template>
     </div>
 
     {{-- File type filters --}}
@@ -190,9 +264,23 @@ new class extends Component
                     ]"
                     class="relative flex items-center justify-center rounded-lg"
                 >
-                    <div x-show="file.type === 'image'">
-                        <flux:icon.photo class="size-10" />
-                    </div>
+                    <template x-if="file.type === 'image'">
+                        <div class="absolute inset-0 overflow-hidden rounded-lg">
+                            <img
+                                :src="file.url"
+                                :alt="file.name"
+                                loading="lazy"
+                                class="size-full object-contain"
+                                x-on:error="$el.style.display = 'none'; $el.nextElementSibling.style.display = 'flex'"
+                            />
+                            <div
+                                style="display: none"
+                                class="absolute inset-0 items-center justify-center"
+                            >
+                                <flux:icon.photo class="size-10" />
+                            </div>
+                        </div>
+                    </template>
                     <div x-show="file.type === 'audio'">
                         <flux:icon.musical-note class="size-10" />
                     </div>
@@ -212,6 +300,17 @@ new class extends Component
                 <div class="min-w-0 flex-1">
                     <div class="truncate text-sm font-medium" x-text="file.name"></div>
                     <div class="mt-1 text-xs text-zinc-500" x-text="file.size"></div>
+                    <div class="mt-1 truncate text-xs text-zinc-400"
+                        x-text="file.folder"></div>
+                    <a
+                        :href="file.url"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-2 inline-flex items-center gap-1 text-xs text-accent-content hover:underline"
+                    >
+                        {{ __('Open file') }}
+                        <flux:icon.arrow-top-right-on-square class="size-3" />
+                    </a>
                 </div>
 
                 <input
@@ -236,7 +335,10 @@ new class extends Component
         <span x-text="visible.length"></span>
         <span>{{ __('Files') }}</span>
         <span>·</span>
-        <span>{{ __('Sample data') }}</span>
+        <span>{{ __('Total storage') }}:</span>
+        <span x-text="(files.reduce((sum, file) => sum + file.bytes, 0) / 1048576).toFixed(2) + ' MB'"></span>
+        <span>·</span>
+        <span>{{ config('filesystems.media_disk', 'public') }}</span>
     </div>
 
     {{-- Upload placeholder --}}
@@ -262,7 +364,7 @@ new class extends Component
                 </flux:button>
             </div>
 
-            <flux:text>{{ __('File storage coming soon.') }}</flux:text>
+            <flux:text>{{ __('Media uploads are not yet enabled.') }}</flux:text>
 
             <div class="flex justify-end">
                 <flux:modal.close>
