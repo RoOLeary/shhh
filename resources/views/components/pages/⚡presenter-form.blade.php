@@ -9,7 +9,7 @@ new class extends Component
 ?>
 
 <div class="flex w-full flex-col gap-6"
-    x-data="{ activeTab: 'general', locale: 'ga' }">
+    x-data="{ activeTab: 'general' }">
 
     <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
@@ -103,35 +103,19 @@ new class extends Component
                 {{ __('Biography') }}
             </flux:heading>
 
-            <div class="flex gap-2">
-                @foreach(['ga' => 'Gaeilge', 'en' => 'English'] as $key => $label)
-                    <button type="button"
-                        x-on:click="locale = '{{ $key }}'"
-                        x-bind:class="locale === '{{ $key }}'
-                            ? 'bg-zinc-900 text-white dark:bg-white dark:text-black'
-                            : 'text-zinc-500'"
-                        class="rounded-lg px-4 py-2 text-sm">
-                        {{ $label }}
-                    </button>
-                @endforeach
+            <div class="space-y-4">
+
+                <flux:input :label="__('Role / subtitle')" />
+
+                <flux:textarea
+                    :label="__('Short biography')"
+                    rows="3" />
+
+                <flux:textarea
+                    :label="__('Full biography')"
+                    rows="8" />
+
             </div>
-
-            @foreach(['ga', 'en'] as $language)
-                <div x-show="locale === '{{ $language }}'"
-                    x-cloak class="space-y-4">
-
-                    <flux:input :label="__('Role / subtitle')" />
-
-                    <flux:textarea
-                        :label="__('Short biography')"
-                        rows="3" />
-
-                    <flux:textarea
-                        :label="__('Full biography')"
-                        rows="8" />
-
-                </div>
-            @endforeach
 
         </flux:card>
     </div>

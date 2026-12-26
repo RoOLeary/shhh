@@ -21,6 +21,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('shows', 'pages.shows')->name('shows');
     Route::livewire('presenters', 'pages.presenters')->name('presenters');
     Route::livewire('presenters/create', 'pages.presenter-form')->name('presenters.create');
+    Route::livewire('presenters/{presenter}/edit', 'pages.presenter-form')->name('presenters.edit');
     Route::livewire('podcasts', 'pages.podcasts')->name('podcasts');
     Route::livewire('news', 'pages.news')->name('news');
     Route::livewire('media', 'pages.media')->name('media');

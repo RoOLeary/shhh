@@ -61,4 +61,12 @@ class Programme extends Model
         return $this->translation()?->title
             ?? "Programme #{$this->id}";
     }
+    public function presenters(): BelongsToMany
+    {
+        return $this->belongsToMany(
+            Presenter::class,
+            'presenter_programme'
+        );
+    }
+
 }
