@@ -1,7 +1,7 @@
 {
     "format": "rnal-content",
     "version": 1,
-    "exported_at": "2026-12-25T11:33:50+00:00",
+    "exported_at": "2026-12-26T09:46:22+00:00",
     "tables": {
         "programmes": [
             {
@@ -1125,6 +1125,144 @@
                 "updated_by": null,
                 "created_at": "2026-12-25 08:50:23",
                 "updated_at": "2026-12-25 08:50:23"
+            }
+        ],
+        "presenters": [
+            {
+                "id": 1,
+                "name": "Cara Jane Nic Giolla Comhaill",
+                "slug": "cara-jane-nic-giolla-comhaill",
+                "email": "cara@raidionalife.com",
+                "role": "Láithreoir",
+                "short_bio": "Is as an Charraig Dhubh i gContae Bhaile Átha Cliath do Cara Jane. Tá sé ina chlár-reachtaire le Raidió na Life ó 2026 agus bíonn an clár Eadra á chur i láthair aige. Thosaigh Cara Jane sna meáin ar BLB (Bray Local Broadcasting) sna hochtóidí, faoi stiúir Rónáin Uí Dhubhthaigh (ceann de bhunaitheoirí Raidió na Life), ach is leis an teilifís a chaith sé formhór na mblianta ó shin i leith.",
+                "bio": "Mar stiúrthóir agus léiritheoir, tá an-chuid cláir déanta aige thar na blianta do TG4, RTÉ, Virgin Media agus an BBC. Ina measc bhí Horslips – Rotha Mór an tSaoil (TG4), Brendan Grace – Thanks for the Memories (RTÉ 1), Songs of Ireland (RTÉ 1), Uachtaráin (TG4), agus Rory Gallagher – Calling Card (BBC). Mar scríbhneoir, tá an tsraith Popcorn TV scríofa aige do TG4, Rí Rá do TG4, agus an iliomad alt iriseoireachta (Irish Tatler, RTÉ Guide, WHO Magazine, & iVenus). Mar aisteoir, tá roinnt mhaith drámaí stáitse déanta aige, agus páirteanna ar dhrámaí don teilifís chomh maith.\n\nGhnóthaigh Eadra gradam Órga ag an bhféile CRAOL anuraidh (2026) don chlár ag ceiliúradh Mí an Bhróid, agus fuair Cara Jane ainmniúchán mar Phearsa Raidió na Bliana ag Gradam na Meán san Oireachtas.",
+                "portrait_path": "presenters/vsybuHyGBGSq4vGkyy7P7UHIparVXfRfDUZ6h47F.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:24:58",
+                "updated_at": "2026-12-26 09:24:58",
+                "deleted_at": null
+            },
+            {
+                "id": 2,
+                "name": "Emer Nic Roibín",
+                "slug": "emer-nic-roibin",
+                "email": "emer@raidionalife.com",
+                "role": "Láithreoir",
+                "short_bio": "Is scríbhneoir, aisteoir agus craoltóir as Bhaile Átha Cliath í Emer. D’fhill sí ar ais ar an gcraoltóireacht mar dhuine fásta tar éis a taithí oibre a dhéanamh le Raidió na Life ar scoil. Tá sí gafa leis an gceol agus luíonn a clár Roth Breise isteach ar an gceol agus an stair. Ó 2026 ar aghaidh, tá sí ag obair mar Chúntoir Forbatha le Raidió na Life, ag cuidiú leis an mBainisteoir Forbatha agus Oiliúna chun cláir nua a fhorbairt.",
+                "bio": "Anuas ar an gcraoltóireacht, bíonn Emer gafa i saol na hamharclannaíochta Gaeilge, ag baint máistreacht amach ó The Gaiety School of Acting. Bíonn sí ag scríobh agus ag stiúiriú trí Ghaeilge, a cuid drámaí Córchuimhne (2025) agus Nasctha (2024) curtha ar stáitse i Smock Alley Theatre. Is aisteoir trí Ghaeilge chomh maith, ag aisteoireacht i bhféilte ar nós Scene and Heard Festival agus Féile na Bealtaine.",
+                "portrait_path": "presenters/v4rmhQK0ZwOBMGVx8IM9IFJGcJdxCTtebv2oy3ji.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:26:10",
+                "updated_at": "2026-12-26 09:26:10",
+                "deleted_at": null
+            },
+            {
+                "id": 3,
+                "name": "Judy Meg Ní Chinnéide",
+                "slug": "judy-meg-ni-chinneide",
+                "email": "judymeg@raidionlife.com",
+                "role": "Láithreoir",
+                "short_bio": "Is as Baile Átha Cliath do Judy-Meg. Bhuail sí isteach sa stiúideo in 2011 agus tá sí ann go fóill. Thosaigh sí mar chraoltóir le Raidió na Life an bhliain sin, mar léitheoir nuachta agus mar láithreoir ar chlár ealaín agus cultúr. Tá sí anois ag obair mar Bhainisteoir Forbartha agus Oiliúna leis an stáisiún. Forbraíonn agus léiríonn sí cláir nua, reachtálann sí ceardlanna, déanann sí comhordú ar obair fhor-rochtaine an stáisiúin agus is rannpháirtí rialta í ar an gclár chúrsaí reatha, Eadra.\n\n",
+                "bio": "Bíonn Judy-Meg ag obair mar léiritheoir neamhspleách agus scríbhneoir chomh maith agus tá gradaim bainte amach aici dá cuid saothair ar bhonn náisiúnta agus idirnáisiúnta. Bíonn a cuid saothair le cloisteáil ar RTÉjr, RTÉ Raidió 1, RTÉ1 Extra, RTÉ Raidió na Gaeltachta agus Newstalk.",
+                "portrait_path": "presenters/U2B2dmcR96sak5WWDNIgimsG4T8HC2RvgGAv1Tmi.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:27:47",
+                "updated_at": "2026-12-26 09:27:47",
+                "deleted_at": null
+            },
+            {
+                "id": 4,
+                "name": "Rossa Ó Sioradáin",
+                "slug": "rossa-o-sioradain",
+                "email": "rossa@raidionalife.com",
+                "role": "Láithreoir",
+                "short_bio": "   'Is as an Charraig Dhubh i gContae Bhaile Átha Cliath do Rossa. Tá sé ina chlár-reachtaire le Raidió na Life ó 2024 agus bíonn an clár Fios Feasa á chur i láthair aige. Thosaigh Rossa sna meáin ar BLB (Bray Local Broadcasting) sna hochtóidí, faoi stiúir Rónáin Uí Dhubhthaigh (ceann de bhunaitheoirí Raidió na Life), ach is leis an teilifís a chaith sé formhór na mblianta ó shin i leith.',\n      ",
+                "bio": "Mar stiúrthóir agus léiritheoir, tá an-chuid cláir déanta aige thar na blianta do TG4, RTÉ, Virgin Media agus an BBC. Ina measc bhí Horslips – Rotha Mór an tSaoil (TG4), Brendan Grace – Thanks for the Memories (RTÉ 1), Songs of Ireland (RTÉ 1), Uachtaráin (TG4), agus Rory Gallagher – Calling Card (BBC). Mar scríbhneoir, tá an tsraith Popcorn TV scríofa aige do TG4, Rí Rá do TG4, agus an iliomad alt iriseoireachta (Irish Tatler, RTÉ Guide, WHO Magazine, & iVenus). Mar aisteoir, tá roinnt mhaith drámaí stáitse déanta aige, agus páirteanna ar dhrámaí don teilifís chomh maith.\n\nGhnóthaigh Fios Feasa gradam Órga ag an bhféile CRAOL anuraidh (2024) don chlár ag ceiliúradh Mí an Bhróid, agus fuair Rossa ainmniúchán mar Phearsa Raidió na Bliana ag Gradam na Meán san Oireachtas.\n",
+                "portrait_path": "presenters/jImHb8PfGkKwZSl0wz5Uu58TMLH6XSlmHoe7U7yr.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:29:03",
+                "updated_at": "2026-12-26 09:29:03",
+                "deleted_at": null
+            },
+            {
+                "id": 5,
+                "name": "Róisín Ní Mhaoláin",
+                "slug": "roisin-ni-mhaolain",
+                "email": "roisin@raidionalife.com",
+                "role": "Láithreoir",
+                "short_bio": "Is cruthaitheoir ábhar í Róisín Ní Mhaoláin ó Cheantar na nOileán i gConamara a bhfuil dúil mhór aici sa chraoltóireacht, sa cheol agus sa scéalaíocht. Chuir sí tús lena gairm sa raidió le Raidió na Life i 2019 agus ó shin i leith tá sí tar éis a bheith ag craoladh le RTÉ Raidió na Gaeltachta, BBC Gaeilge, Newstalk, Galway Bay FM, agus RTÉ 2FM. In éineacht lena cairde, bíonn sí ina le cloisteáil ar Phodchraoladh na Gaelgals.",
+                "bio": "Chomh maith lena cuid oibre taobh thiar den mhicreafón, bíonn Róisín le feiceáil ar an scáileán mar Olivia Derrane sa sobaldráma Ros na Rún ar TG4.\n\nIs breá le Róisín scannáin, agus is minic gur féidir greim a fháil uirthi sa phictiúrlann, ag breathnú ar na scannáin nua nó clasaicí ón sean-am. Ó thaobh an cheoil de, tá an-spéis aici sa cheol damhsa óna 90í agus 00í, in éineacht le neart seánraí eile. Freastalaíonn sí ar ghigeanna agus ar fhéilte go rialta, bíonn blaiseadh den cheol seo le cloisteáil ina clár raidió seachtainiúil An Meangadh Beag, a chraoltar gach Déardaoin ó 15:30 go 16:30.\n",
+                "portrait_path": "presenters/Ge5v2o7y5YucHadkhxYr1fQrRxWWvskn9P3jbbti.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:30:29",
+                "updated_at": "2026-12-26 09:30:29",
+                "deleted_at": null
+            },
+            {
+                "id": 6,
+                "name": "Liam Mac Amhlaigh",
+                "slug": "liam-mac-amhlaigh",
+                "email": "liam@raidionalife.com",
+                "role": "Láithreoir",
+                "short_bio": null,
+                "bio": null,
+                "portrait_path": "presenters/YJFqBVDX3qt2KRzGt5pYCptrh3JigLoeUetGXK4g.jpg",
+                "social_links": "[]",
+                "status": "published",
+                "is_featured": 0,
+                "messages_enabled": 0,
+                "created_at": "2026-12-26 09:31:34",
+                "updated_at": "2026-12-26 09:31:34",
+                "deleted_at": null
+            }
+        ],
+        "presenter_programme": [
+            {
+                "presenter_id": 1,
+                "programme_id": 4
+            },
+            {
+                "presenter_id": 2,
+                "programme_id": 1
+            },
+            {
+                "presenter_id": 2,
+                "programme_id": 9
+            },
+            {
+                "presenter_id": 3,
+                "programme_id": 9
+            },
+            {
+                "presenter_id": 3,
+                "programme_id": 4
+            },
+            {
+                "presenter_id": 3,
+                "programme_id": 1
+            },
+            {
+                "presenter_id": 4,
+                "programme_id": 2
+            },
+            {
+                "presenter_id": 5,
+                "programme_id": 9
             }
         ]
     }

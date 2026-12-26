@@ -21,6 +21,8 @@ class ExportContent extends Command
         'programme_category',
         'schedule_slots',
         'app_tickers',
+        'presenters',
+        'presenter_programme',
     ];
 
     public function handle(): int

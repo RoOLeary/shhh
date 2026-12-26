@@ -93,9 +93,17 @@ class ImportContent extends Command
                         $row['updated_by'] = null;
                     }
 
-                    $keys = $table === 'programme_category'
-                        ? ['programme_id', 'programme_category_id']
-                        : ['id'];
+                    $keys = match ($table) {
+                        'programme_category' => [
+                            'programme_id',
+                            'programme_category_id',
+                        ],
+                        'presenter_programme' => [
+                            'presenter_id',
+                            'programme_id',
+                        ],
+                        default => ['id'],
+                    };
 
                     $identity = [];
 

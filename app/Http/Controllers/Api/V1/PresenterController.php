@@ -13,6 +13,11 @@ class PresenterController extends Controller
     {
         $presenters = Presenter::query()
             ->where('status', 'published')
+            ->with([
+                'programmes' => fn ($query) => $query
+                    ->where('programmes.status', 'published')
+                    ->with('translations'),
+            ])
             ->when(
                 $request->boolean('featured'),
                 fn ($query) => $query->where('is_featured', true)
