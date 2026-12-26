@@ -571,13 +571,13 @@ new class extends Component
         <div class="grid gap-6 md:grid-cols-2">
 
             <livewire:media.picker
-                wire:model="cover_image_path"
+                wire:model.live="cover_image_path"
                 label="Cover image"
                 directory="programmes/covers"
                 :key="'programme-cover-picker'" />
 
             <livewire:media.picker
-                wire:model="artwork_path"
+                wire:model.live="artwork_path"
                 label="Programme artwork"
                 directory="programmes/artwork"
                 :key="'programme-artwork-picker'" />

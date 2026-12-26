@@ -86,11 +86,14 @@ new class extends Component
 
     public function updatedUpload(): void
     {
+        $this->authorizeMedia();
         $this->resetValidation('upload');
 
-        $this->validateOnly('upload', [
-            'upload' => 'required|image|mimes:jpg,jpeg,png,webp|max:5120',
-        ]);
+        if (!$this->upload) {
+            return;
+        }
+
+        $this->uploadImage();
     }
 
     public function uploadImage(): void
@@ -101,18 +104,37 @@ new class extends Component
             'upload' => 'required|image|mimes:jpg,jpeg,png,webp|max:5120',
         ]);
 
-        $path = $this->upload->store(
-            $this->directory,
-            config('filesystems.media_disk', 'public')
-        );
+        try {
+            $disk = config('filesystems.media_disk', 'public');
 
-        if (!$path) {
-            $this->addError('upload', __('Image upload failed.'));
-            return;
+            $path = $this->upload->store(
+                $this->directory,
+                $disk
+            );
+
+            if (!$path || !Storage::disk($disk)->exists($path)) {
+                throw new \RuntimeException(
+                    'Permanent media storage failed.'
+                );
+            }
+
+            logger()->info('Media picker: image stored', [
+                'disk' => $disk,
+                'path' => $path,
+            ]);
+
+            $this->value = $path;
+            $this->reset('upload');
+            $this->isOpen = false;
+
+        } catch (\Throwable $exception) {
+            report($exception);
+
+            $this->addError(
+                'upload',
+                __('Unable to store image. Please try again.')
+            );
         }
-
-        $this->value = $path;
-        $this->closePicker();
     }
 
     public function with(): array
