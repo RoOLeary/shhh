@@ -84,6 +84,15 @@ new class extends Component
         $this->value = null;
     }
 
+    public function updatedUpload(): void
+    {
+        $this->resetValidation('upload');
+
+        $this->validateOnly('upload', [
+            'upload' => 'required|image|mimes:jpg,jpeg,png,webp|max:5120',
+        ]);
+    }
+
     public function uploadImage(): void
     {
         $this->authorizeMedia();
@@ -158,7 +167,12 @@ new class extends Component
         border-zinc-200 bg-zinc-50 dark:border-zinc-700
         dark:bg-zinc-900">
 
-        @if($previewUrl)
+        @if($upload && !$errors->has('upload'))
+            <img src="{{ $upload->temporaryUrl() }}"
+                alt="{{ __('Image preview') }}"
+                class="size-full object-contain" />
+
+        @elseif($previewUrl)
             <img src="{{ $previewUrl }}"
                 alt="{{ __($label) }}"
                 class="size-full object-contain" />
