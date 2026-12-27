@@ -13,12 +13,17 @@ new class extends Component
             config('filesystems.media_disk', 'public')
         );
 
-        return collect($disk->allFiles())
+        $paths = $disk->allFiles();
+        $existing = array_fill_keys($paths, true);
+        $thumbnails = app(\App\Services\Media\ThumbnailService::class);
+
+        return collect($paths)
             ->reject(fn ($path) =>
                 str_starts_with($path, 'livewire-tmp/')
+                || str_starts_with($path, '_thumbnails/')
                 || str_starts_with(basename($path), '.')
             )
-            ->map(function ($path) use ($disk) {
+            ->map(function ($path) use ($disk, $existing, $thumbnails) {
                 $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
 
                 $type = match (true) {
@@ -47,6 +52,10 @@ new class extends Component
                     'bytes' => $bytes,
                     'size' => $size,
                     'url' => $disk->url($path),
+                    'thumbnail_url' => $type === 'image'
+                        && isset($existing[$thumbnails->path($path)])
+                            ? $disk->url($thumbnails->path($path))
+                            : null,
                 ];
             })
             ->values()
@@ -267,7 +276,7 @@ new class extends Component
                     <template x-if="file.type === 'image'">
                         <div class="absolute inset-0 overflow-hidden rounded-lg">
                             <img
-                                :src="file.url"
+                                :src="file.thumbnail_url || file.url"
                                 :alt="file.name"
                                 loading="lazy"
                                 class="size-full object-contain"

@@ -1,3 +1,5 @@
+import './components/rich-text-editor';
+
 // Raidió na Life — coordinated navigation transitions
 
 let resumingNavigation = false;

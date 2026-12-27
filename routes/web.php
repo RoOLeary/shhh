@@ -10,6 +10,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('shows/{programme}/edit', 'pages.programme-form')->name('shows.edit');
     Route::livewire('analytics', 'pages.analytics')->name('analytics');
     Route::livewire('news/create', 'pages.post-form')->name('news.create');
+    Route::livewire('news/{post}/edit', 'pages.post-form')->name('news.edit');
     Route::livewire('pages/create', 'pages.page-form')->name('pages.create');
     Route::livewire('news-tags', 'pages.news-tags')->name('news-tags');
     Route::livewire('news-categories', 'pages.news-categories')->name('news-categories');
