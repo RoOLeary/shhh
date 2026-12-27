@@ -17,13 +17,43 @@ new class extends Component
         $existing = array_fill_keys($paths, true);
         $thumbnails = app(\App\Services\Media\ThumbnailService::class);
 
-        return collect($paths)
+        $files = collect($paths)
             ->reject(fn ($path) =>
                 str_starts_with($path, 'livewire-tmp/')
                 || str_starts_with($path, '_thumbnails/')
                 || str_starts_with(basename($path), '.')
             )
-            ->map(function ($path) use ($disk, $existing, $thumbnails) {
+            ->values();
+
+        $cacheKey = 'media-library:sizes:v1:'.
+            config('filesystems.media_disk', 'public');
+
+        $cached = \Illuminate\Support\Facades\Cache::get(
+            $cacheKey,
+            []
+        );
+
+        $sizes = array_intersect_key(
+            $cached,
+            array_fill_keys($files->all(), true)
+        );
+
+        foreach ($files as $path) {
+            if (! array_key_exists($path, $sizes)) {
+                $sizes[$path] = $disk->size($path);
+            }
+        }
+
+        if ($sizes !== $cached) {
+            \Illuminate\Support\Facades\Cache::put(
+                $cacheKey,
+                $sizes,
+                now()->addDay()
+            );
+        }
+
+        return $files
+            ->map(function ($path) use ($disk, $existing, $thumbnails, $sizes) {
                 $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
 
                 $type = match (true) {
@@ -33,7 +63,7 @@ new class extends Component
                     default => 'document',
                 };
 
-                $bytes = $disk->size($path);
+                $bytes = $sizes[$path];
 
                 $size = match (true) {
                     $bytes >= 1073741824 => round($bytes / 1073741824, 1).' GB',
