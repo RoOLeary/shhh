@@ -41,3 +41,18 @@ Route::prefix('v1')->group(function () {
         'show',
     ]);
 });
+
+
+// Raidió na Life — Public news API
+
+Route::prefix('v1')->group(function () {
+    Route::get('posts', [
+        \App\Http\Controllers\Api\V1\PostController::class,
+        'index',
+    ]);
+
+    Route::get('posts/{identifier}', [
+        \App\Http\Controllers\Api\V1\PostController::class,
+        'show',
+    ]);
+});
