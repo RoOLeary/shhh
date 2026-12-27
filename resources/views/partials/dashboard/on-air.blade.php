@@ -82,7 +82,7 @@
         </div>
     @endif
 
-    <div class="mt-6 flex items-center justify-between border-t border-zinc-800 pt-5">
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-zinc-800 pt-5">
         <div class="flex items-center gap-3">
             <flux:icon.users class="size-6 text-zinc-400" />
 
@@ -100,13 +100,103 @@
             </div>
         </div>
 
-        <flux:button
-            variant="ghost"
-            icon="play"
-            class="!text-white"
-            disabled>
-            {{ __('Listen live') }}
-        </flux:button>
+        <div
+            wire:ignore
+            x-data="{ playing: false, buffering: false, failed: false }"
+            class="flex items-center gap-3">
+
+            <audio
+                x-ref="stream"
+                preload="none"
+                src="https://streams.radiomast.io/71dd35ef-0299-44b5-a2dd-c35ca277d388"
+                x-on:play="playing = true; buffering = true; failed = false"
+                x-on:playing="playing = true; buffering = false"
+                x-on:waiting="buffering = playing"
+                x-on:pause="playing = false; buffering = false"
+                x-on:error="playing = false; buffering = false; failed = true">
+            </audio>
+
+            <button
+                type="button"
+                aria-label="{{ __('Play or pause live stream') }}"
+                x-bind:aria-pressed="playing"
+                x-on:click="
+                    if ($refs.stream.paused) {
+                        failed = false;
+                        $refs.stream.play().catch(() => {
+                            failed = true;
+                            playing = false;
+                            buffering = false;
+                        });
+                    } else {
+                        $refs.stream.pause();
+                    }
+                "
+                class="flex size-11 shrink-0 items-center
+                       justify-center rounded-full bg-rnal
+                       text-white transition-colors hover:opacity-80">
+
+                <span x-show="!playing">
+                    <flux:icon.play class="size-5" />
+                </span>
+
+                <span x-show="playing" x-cloak>
+                    <flux:icon.pause class="size-5" />
+                </span>
+
+            </button>
+
+            <div class="min-w-0">
+                <div class="text-sm font-semibold text-white">
+                    {{ __('Listen live') }}
+                </div>
+
+                <div class="flex items-center gap-1.5 text-xs">
+                    <span
+                        class="size-1.5 rounded-full"
+                        x-bind:class="playing && !buffering
+                            ? 'bg-rnal'
+                            : 'bg-zinc-500'">
+                    </span>
+
+                    <span x-show="!playing && !failed"
+                          class="text-zinc-400">
+                        Raidió na Life
+                    </span>
+
+                    <span x-show="playing && buffering"
+                          x-cloak class="text-zinc-400">
+                        {{ __('Connecting...') }}
+                    </span>
+
+                    <span x-show="playing && !buffering"
+                          x-cloak class="text-rnal">
+                        {{ __('Live stream') }}
+                    </span>
+
+                    <span x-show="failed"
+                          x-cloak class="text-red-400">
+                        {{ __('Stream unavailable') }}
+                    </span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 pl-3">
+                <flux:icon.speaker-wave class="size-4 text-zinc-400" />
+
+                <input
+                    type="range"
+                    min="0"
+                    max="1"
+                    step="0.05"
+                    value="1"
+                    aria-label="{{ __('Volume') }}"
+                    x-on:input="$refs.stream.volume = Number($event.target.value)"
+                    class="w-16 cursor-pointer accent-rnal"
+                />
+            </div>
+
+        </div>
     </div>
 
 </div>
