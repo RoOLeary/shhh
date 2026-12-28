@@ -17,7 +17,6 @@ new class extends Component
     #[Locked]
     public ?int $postId = null;
 
-    #[Locked]
     public ?string $featuredImagePath = null;
 
     #[Locked]
@@ -134,6 +133,40 @@ new class extends Component
             : null;
 
         $rules = [
+            'featuredImagePath' => [
+                'bail',
+                'nullable',
+                'string',
+                'max:255',
+                function ($attribute, $value, $fail) use ($existing) {
+                    if ($value === $existing?->featured_image_path) {
+                        return;
+                    }
+
+                    $extension = strtolower(
+                        pathinfo($value, PATHINFO_EXTENSION)
+                    );
+
+                    if (
+                        !in_array($extension, [
+                            'jpg', 'jpeg', 'png', 'webp', 'gif', 'avif',
+                        ], true)
+                        || str_starts_with($value, 'livewire-tmp/')
+                        || str_starts_with($value, '_thumbnails/')
+                        || str_contains($value, '\\')
+                        || collect(explode('/', $value))->contains(
+                            fn ($part) => $part === ''
+                                || str_starts_with($part, '.')
+                        )
+                        || !Storage::disk(
+                            config('filesystems.media_disk', 'public')
+                        )->exists($value)
+                    ) {
+                        $fail(__('Please select a valid media image.'));
+                    }
+                },
+            ],
+
             'status' => ['required', Rule::in([
                 'draft', 'published', 'scheduled',
             ])],
@@ -267,6 +300,7 @@ new class extends Component
                 'published_at' => $publishedAt,
                 'is_featured' => $this->isFeatured,
                 'no_index' => $this->noIndex,
+                'featured_image_path' => $this->featuredImagePath,
                 'image_credit' => $this->imageCredit ?: null,
                 'og_image_url' => $this->ogImageUrl ?: null,
             ]);
@@ -307,11 +341,6 @@ new class extends Component
             'tags' => PostTag::with('translations')
                 ->get()->sortBy('name'),
 
-            'featuredImageUrl' => $this->featuredImagePath
-                ? Storage::disk(
-                    config('filesystems.media_disk', 'public')
-                )->url($this->featuredImagePath)
-                : null,
         ];
     }
 };

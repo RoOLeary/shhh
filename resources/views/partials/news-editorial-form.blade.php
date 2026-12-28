@@ -197,25 +197,13 @@
             </flux:card>
 
             <flux:card class="space-y-4">
-                <flux:heading size="lg">
-                    {{ __('Featured image') }}
-                </flux:heading>
+                <livewire:media.picker
+                    wire:model.live="featuredImagePath"
+                    label="Featured image"
+                    directory="posts"
+                    :key="'post-featured-image-picker'" />
 
-                <div class="flex aspect-video items-center justify-center
-                    rounded-lg bg-zinc-100 dark:bg-zinc-800">
-
-                    @if($featuredImageUrl)
-        <img src="{{ $featuredImageUrl }}"
-            alt="{{ $translations['ga']['image_alt'] }}"
-            class="size-full rounded-lg object-cover" />
-    @else
-        <flux:icon.photo class="size-10 text-zinc-400" />
-    @endif
-                </div>
-
-                <flux:button icon="photo" class="w-full" disabled>
-                    {{ __('Select from media library') }}
-                </flux:button>
+                <flux:error name="featuredImagePath" />
 
                 @foreach(['ga', 'en'] as $locale)
         <div x-show="contentLocale === '{{ $locale }}'" x-cloak>
