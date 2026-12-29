@@ -1,45 +1,44 @@
 <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
 
     @foreach([
-        ['Listeners today', '1,284', '+12.4%'],
-        ['Website visitors', '842', '+8.2%'],
-        ['Podcast plays', '326', '+16.8%'],
-        ['App users', '412', '+5.2%'],
-    ] as [$label, $value, $change])
+        [
+            'Live playback starts',
+            $analytics['web']['live'] + $analytics['app']['live'],
+            'radio',
+        ],
+        [
+            'Website visitors',
+            $analytics['web']['visitors'],
+            'globe-alt',
+        ],
+        [
+            'Podcast plays',
+            $analytics['app']['podcasts'],
+            'microphone',
+        ],
+        [
+            'App users',
+            $analytics['app']['visitors'],
+            'device-phone-mobile',
+        ],
+    ] as [$label, $value, $icon])
 
         <flux:card class="space-y-3">
 
             <div class="flex items-center justify-between gap-2">
                 <flux:text>{{ __($label) }}</flux:text>
-
-                @switch($label)
-                    @case('Listeners today')
-                        <flux:icon.radio class="size-5 text-zinc-400" />
-                        @break
-                    @case('Website visitors')
-                        <flux:icon.globe-alt class="size-5 text-zinc-400" />
-                        @break
-                    @case('Podcast plays')
-                        <flux:icon.microphone class="size-5 text-zinc-400" />
-                        @break
-                    @default
-                        <flux:icon.device-phone-mobile class="size-5 text-zinc-400" />
-                @endswitch
+                <flux:icon :icon="$icon" class="size-5 text-zinc-400" />
             </div>
 
             <div class="text-3xl font-semibold tracking-tight tabular-nums">
-                {{ $value }}
+                {{ number_format($value) }}
             </div>
 
-            <div class="flex items-center gap-2 text-xs">
-                <span class="font-medium text-rnal-dark dark:text-rnal">
-                    {{ $change }}
-                </span>
-
-                <span class="text-zinc-500">
-                    {{ __('vs yesterday') }}
-                </span>
-            </div>
+            <flux:text size="sm">
+                {{ $days === 1
+                    ? __('Today')
+                    : __('Last :days days', ['days' => $days]) }}
+            </flux:text>
 
         </flux:card>
 

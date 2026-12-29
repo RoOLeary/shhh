@@ -16,7 +16,7 @@
 
             <div class="flex items-center gap-3">
                 <flux:badge color="zinc">
-                    {{ __('Demo data') }}
+                    {{ __('Includes demo metrics') }}
                 </flux:badge>
 
                 <flux:text>
@@ -36,19 +36,7 @@
         {{-- App ticker --}}
         <livewire:dashboard.ticker />
 
-        {{-- Key metrics --}}
-        @include('partials.dashboard.stats')
-
-        {{-- Audience and social activity --}}
-        <div class="grid items-start gap-6 xl:grid-cols-3">
-
-            <div class="xl:col-span-2">
-                @include('partials.dashboard.listening-trends')
-            </div>
-
-            @include('partials.dashboard.social-mentions')
-
-        </div>
+        <livewire:dashboard.audience lazy />
 
         {{-- Operational overview --}}
         <div class="grid items-start gap-6 md:grid-cols-2">

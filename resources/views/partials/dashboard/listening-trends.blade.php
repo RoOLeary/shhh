@@ -1,83 +1,118 @@
+@php
+    $series = $analytics['series'];
+
+    $webKey = $traffic ? 'web_views' : 'web_live';
+    $appKey = $traffic ? 'app_views' : 'app_live';
+
+    $maximum = max(
+        1,
+        collect($series)->max($webKey),
+        collect($series)->max($appKey)
+    );
+
+    $maximum = ceil($maximum / 4) * 4;
+    $count = count($series);
+
+    $x = fn ($index) => 42 + ($index / max(1, $count - 1)) * 578;
+    $y = fn ($value) => 185 - ($value / $maximum) * 165;
+
+    $points = fn ($key) => collect($series)
+        ->map(fn ($row, $index) =>
+            round($x($index), 2).','.round($y($row[$key]), 2)
+        )->implode(' ');
+
+    $labelInterval = max(1, (int) ceil($count / 7));
+@endphp
+
 <flux:card class="space-y-5">
 
     <div class="flex items-center justify-between gap-4">
         <div>
             <flux:heading size="lg">
-                {{ __('Online listeners today') }}
+                {{ $traffic
+                    ? __('Traffic and engagement')
+                    : __('Live playback starts') }}
             </flux:heading>
 
             <flux:subheading>
-                {{ __('Listeners by hour') }}
+                {{ $traffic
+                    ? __('Website page views and app screen views')
+                    : __('Playback starts by hour') }}
             </flux:subheading>
         </div>
 
         <flux:badge color="zinc">
-            {{ __('Today') }}
+            {{ $days === 1 ? __('Today') : __('Last :days days', ['days' => $days]) }}
         </flux:badge>
     </div>
 
-    <div class="flex flex-wrap gap-8">
-        <div>
-            <flux:text>{{ __('Peak listeners') }}</flux:text>
-            <div class="mt-1 text-2xl font-semibold tabular-nums">142</div>
-        </div>
+    <svg viewBox="0 0 640 230" class="w-full"
+        role="img"
+        aria-label="{{ $traffic ? __('Audience traffic') : __('Live playback starts') }}">
 
-        <div>
-            <flux:text>{{ __('Average listening time') }}</flux:text>
-            <div class="mt-1 text-2xl font-semibold tabular-nums">
-                24 <span class="text-sm text-zinc-500">min</span>
-            </div>
-        </div>
-    </div>
+        @for($i = 0; $i <= 4; $i++)
+            @php
+                $value = $maximum * $i / 4;
+                $position = $y($value);
+            @endphp
 
-    <svg viewBox="0 0 640 230" class="w-full" role="img"
-        aria-label="{{ __('Illustrative listener statistics') }}">
+            <line x1="42" x2="620"
+                y1="{{ $position }}" y2="{{ $position }}"
+                class="stroke-zinc-200 dark:stroke-zinc-800" />
 
-        <defs>
-            <linearGradient id="listener-fill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stop-color="#52a319" stop-opacity=".2"/>
-                <stop offset="100%" stop-color="#52a319" stop-opacity="0"/>
-            </linearGradient>
-        </defs>
+            <text x="34" y="{{ $position + 4 }}"
+                text-anchor="end"
+                class="fill-zinc-500" font-size="10">
+                {{ number_format($value) }}
+            </text>
+        @endfor
 
-        <g class="stroke-zinc-200 dark:stroke-zinc-800" stroke-width="1">
-            <line x1="42" y1="20" x2="620" y2="20"/>
-            <line x1="42" y1="75" x2="620" y2="75"/>
-            <line x1="42" y1="130" x2="620" y2="130"/>
-            <line x1="42" y1="185" x2="620" y2="185"/>
-        </g>
-
-        <g class="fill-zinc-500" font-size="10">
-            <text x="4" y="24">150</text>
-            <text x="4" y="79">100</text>
-            <text x="4" y="134">50</text>
-            <text x="4" y="189">0</text>
-        </g>
-
-        <path
-            d="M42 165 L106 172 L170 176 L234 178 L298 174 L362 160 L426 128 L490 90 L554 29 L618 44 L618 185 L42 185 Z"
-            fill="url(#listener-fill)"
-        />
-
-        <path
-            d="M42 165 L106 172 L170 176 L234 178 L298 174 L362 160 L426 128 L490 90 L554 29 L618 44"
+        <polyline
+            points="{{ $points($webKey) }}"
             fill="none"
             stroke="#52a319"
             stroke-width="2.5"
             stroke-linejoin="round"
-            stroke-linecap="round"
-        />
+            stroke-linecap="round" />
 
-        <circle cx="618" cy="44" r="4" fill="#52a319"/>
+        <polyline
+            points="{{ $points($appKey) }}"
+            fill="none"
+            stroke="#6366f1"
+            stroke-width="2.5"
+            stroke-linejoin="round"
+            stroke-linecap="round" />
 
-        <g class="fill-zinc-500" font-size="10">
-            <text x="42" y="211">00:00</text>
-            <text x="170" y="211">02:00</text>
-            <text x="298" y="211">04:00</text>
-            <text x="426" y="211">06:00</text>
-            <text x="554" y="211">08:00</text>
-        </g>
+        @foreach($series as $index => $row)
+            <circle cx="{{ $x($index) }}"
+                cy="{{ $y($row[$webKey]) }}"
+                r="2" fill="#52a319" />
+
+            <circle cx="{{ $x($index) }}"
+                cy="{{ $y($row[$appKey]) }}"
+                r="2" fill="#6366f1" />
+
+            @if($index % $labelInterval === 0)
+                <text x="{{ $x($index) }}" y="211"
+                    text-anchor="middle"
+                    class="fill-zinc-500" font-size="10">
+                    {{ $row['label'] }}
+                </text>
+            @endif
+        @endforeach
 
     </svg>
+
+    <div class="flex justify-center gap-6 text-sm">
+        <div class="flex items-center gap-2">
+            <span class="size-2 rounded-full bg-[#52a319]"></span>
+            {{ __('Website') }}
+        </div>
+
+        <div class="flex items-center gap-2">
+            <span class="size-2 rounded-full bg-indigo-500"></span>
+            {{ __('Mobile app') }}
+        </div>
+    </div>
 
 </flux:card>

@@ -2,6 +2,16 @@
 
 return [
 
+    'posthog' => [
+        'host' => env('POSTHOG_HOST', 'https://eu.posthog.com'),
+        'projects' => [
+            'web' => env('POSTHOG_WEB_PROJECT_ID'),
+            'app' => env('POSTHOG_APP_PROJECT_ID'),
+        ],
+        'api_key' => env('POSTHOG_PERSONAL_API_KEY'),
+    ],
+
+
     /*
     |--------------------------------------------------------------------------
     | Third Party Services
