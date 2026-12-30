@@ -31,8 +31,17 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('advertising/placements', 'pages.advertising-placements')->name('advertising.placements');
     Route::livewire('advertising/creatives', 'pages.advertising-creatives')->name('advertising.creatives');
 
-    Route::livewire('users', 'pages.users')->name('users');
-    Route::livewire('users/create', 'pages.user-form')->name('users.create');
+    Route::livewire('users', 'pages.users')
+    ->name('users');
+
+    Route::livewire('users/create', 'pages.user-form')
+        ->name('users.create');
+
+    Route::livewire('users/groups', 'pages.user-groups')
+        ->name('users.groups');
+
+    Route::livewire('users/{user}/edit', 'pages.user-form')
+        ->name('users.edit');
 });
 
 require __DIR__.'/settings.php';
