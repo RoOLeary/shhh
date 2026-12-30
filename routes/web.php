@@ -31,6 +31,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::livewire('advertising/placements', 'pages.advertising-placements')->name('advertising.placements');
     Route::livewire('advertising/creatives', 'pages.advertising-creatives')->name('advertising.creatives');
 
+    Route::livewire('site-settings', 'pages.site-settings')
+    ->middleware('can:manage-settings')
+    ->name('site-settings');
+    
     Route::livewire('users', 'pages.users')
     ->name('users');
 

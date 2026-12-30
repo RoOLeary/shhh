@@ -42,6 +42,14 @@
                     <div class="px-3 py-2 text-sm font-medium text-zinc-400 in-data-flux-sidebar-collapsed-desktop:hidden">
                         {{ __('Content') }}
                     </div>
+                    @can('manage-settings')
+                        <flux:sidebar.item
+                            icon="adjustments-horizontal"
+                            :href="route('site-settings')"
+                            :current="request()->routeIs('site-settings')"
+                            wire:navigate
+                        >{{ __('Website settings') }}</flux:sidebar.item>
+                    @endcan
                     <flux:sidebar.item icon="document-text" :href="route('pages')" :current="request()->routeIs('pages', 'pages.*')" wire:navigate>
                         {{ __('Pages') }}
                     </flux:sidebar.item>
