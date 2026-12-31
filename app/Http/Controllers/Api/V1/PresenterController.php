@@ -22,7 +22,7 @@ class PresenterController extends Controller
                 $request->boolean('featured'),
                 fn ($query) => $query->where('is_featured', true)
             )
-            ->orderBy('name')
+            ->orderBy('sort_order')
             ->get();
 
         return PresenterResource::collection($presenters);
