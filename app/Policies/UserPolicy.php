@@ -63,4 +63,5 @@ class UserPolicy
             && $actor->can('manage-staff-users')
             && ! $actor->is($target);
     }
+
 }

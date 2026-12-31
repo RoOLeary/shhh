@@ -4,6 +4,7 @@ use App\Models\Post;
 use App\Models\PostCategory;
 use Illuminate\Support\Facades\Storage;
 use Livewire\Component;
+use Illuminate\Support\Facades\Gate;
 
 new class extends Component
 {
@@ -51,6 +52,16 @@ new class extends Component
             'publishedPosts' => Post::published()->count(),
             'draftPosts' => Post::where('status', 'draft')->count(),
         ];
+    }
+
+    public function delete(int $id): void
+    {
+        $post = Post::findOrFail($id);
+
+        Gate::authorize('delete', $post);
+
+        // dd($post);
+        $post->delete();
     }
 };
 ?>
@@ -220,6 +231,19 @@ new class extends Component
                         :aria-label="__('Edit article')"
                         :href="route('news.edit', $post)"
                         wire:navigate />
+
+                    @if ($post?->exists)
+                        <flux:button
+                            variant="danger"
+                            :aria-label="__('Delete article')"
+                            icon="trash"
+                            type="button"
+                            wire:click="delete({{ $post->id }})"
+                            wire:confirm="An bhfuil tú cinnte gur mhaith leat an post seo a scriosadh?"
+                        >
+                            {{ __('Delete post') }}
+                        </flux:button>
+                    @endif
 
                 </div>
             </div>

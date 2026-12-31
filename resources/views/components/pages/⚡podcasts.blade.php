@@ -35,6 +35,8 @@ new class extends Component
 
         unset($this->feed, $this->episodes);
     }
+
+    
 };
 ?>
 
